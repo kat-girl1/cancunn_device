@@ -1,0 +1,8 @@
+//# Kat Nekosby Was Here!
+//# Motorola Cancunn Android.bp
+
+soong_namespace {
+    imports: [
+        "hardware/mediatek",
+    ],
+}

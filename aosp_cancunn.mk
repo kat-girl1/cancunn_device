@@ -1,0 +1,27 @@
+# Kat Nekosby Was Here!
+# aosp_cancun.mk
+
+$(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit.mk)
+$(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
+
+$(call inherit-product, device/motorola/cancunn/device.mk)
+
+$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+
+TARGET_BOOT_ANIMATION_RES := 1080
+
+PRODUCT_NAME := aosp_cancunn
+PRODUCT_DEVICE := cancunn
+PRODUCT_MANUFACTURER := motorola
+PRODUCT_BRAND := motorola
+PRODUCT_MODEL := moto g power 5G - 2024
+
+PRODUCT_SYSTEM_NAME := cancunn_g_sys
+
+PRODUCT_GMS_CLIENTID_BASE := android-motorola
+
+PRODUCT_BUILD_PROP_OVERRIDES += \
+    TARGET_PRODUCT=cancunn_g_sys \
+    PRIVATE_BUILD_DESC="cancunn_g_sys-user 14 U1UDS34M.16-92-4 b5240e release-keys"
+
+BUILD_FINGERPRINT := motorola/cancunn_g_sys/cancunn:14/U1UDS34M.16-92-4/b5240e:user/release-keys
