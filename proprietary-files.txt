@@ -256,7 +256,7 @@ vendor/bin/hw/motorola.hardware.camera.imgtuner@2.0-service
 vendor/etc/init/camerahalserver.rc
 vendor/etc/init/motorola.hardware.camera.imgtuner@2.0-service.rc
 vendor/etc/tetras/portrait_repair_composite.model
-vendor/etc/vintf/manifest/manifest_cameraprovider.xml
+# COLLISION: vendor/etc/vintf/manifest/manifest_cameraprovider.xml
 vendor/etc/default_pd_calibration.bin
 vendor/lib/hw/mt6855/vendor.mediatek.hardware.camera.atms@1.0-impl.so;SYMLINK=vendor/lib/hw/vendor.mediatek.hardware.camera.atms@1.0-impl.so
 vendor/lib/hw/mt6855/vendor.mediatek.hardware.camera.bgservice@1.1-impl.so;SYMLINK=vendor/lib/hw/vendor.mediatek.hardware.camera.bgservice@1.1-impl.so
@@ -879,14 +879,14 @@ vendor/firmware/soc2_2_ram_wifi_1c_1_hdr.bin
 vendor/lib/libconnfem.so
 vendor/lib64/libconnfem.so
 # Carrier Config
-system_ext/framework/mediatek-carrier-config-manager.jar
-system_ext/priv-app/CarrierConfig/CarrierConfig.apk
-system_ext/etc/permissions/com.android.carrierconfig.xml
+# COLLISION: system_ext/framework/mediatek-carrier-config-manager.jar
+# COLLISION: system_ext/priv-app/CarrierConfig/CarrierConfig.apk
+# system_ext/etc/permissions/com.android.carrierconfig.xml
 product/etc/permissions/privapp-permissions-com.motorola.carrierconfig.xml
 product/etc/default-permissions/default-permissions-com.motorola.carrierconfig.xml
 product/etc/sysconfig/hiddenapi-whitelist-com.motorola.carrierconfig.xml
-product/priv-app/CarrierSettings/CarrierSettings.apk
-product/priv-app/CarrierSettingsExt/CarrierSettingsExt.apk
+# COLLISION: product/priv-app/CarrierSettings/CarrierSettings.apk
+# COLLISION: product/priv-app/CarrierSettingsExt/CarrierSettingsExt.apk
 product/etc/CarrierSettings/carrier_list.pb
 product/etc/permissions/privapp-permissions-com.motorola.carriersettingsext.xml
 product/etc/default-permissions/default-permissions-com.motorola.carriersettingsext.xml
@@ -896,7 +896,7 @@ vendor/bin/hw/mt6855/android.hardware.graphics.allocator@4.0-service-mediatek.mt
 vendor/bin/hw/vendor.mediatek.hardware.pq@2.2-service
 vendor/etc/init/android.hardware.graphics.allocator@4.0-service-mediatek.rc
 vendor/etc/init/vendor.mediatek.hardware.pq@2.2-service.rc
-vendor/etc/vintf/manifest/manifest_hwcomposer.xml
+# COLLISION: vendor/etc/vintf/manifest/manifest_hwcomposer.xml
 vendor/etc/cust_color_0.xml
 vendor/etc/cust_color_1.xml
 vendor/etc/cust_color_2.xml
@@ -1024,16 +1024,14 @@ vendor/lib64/vendor.dolby.hardware.dms@2.0.so
 # DRM
 vendor/bin/hw/android.hardware.drm@1.4-service.widevine
 vendor/etc/init/android.hardware.drm@1.4-service.widevine.rc
-vendor/etc/vintf/manifest/manifest_android.hardware.drm@1.4-service.widevine.xml
-vendor/lib64/mediadrm/libmockdrmcryptoplugin.so
+# COLLISION: vendor/etc/vintf/manifest/manifest_android.hardware.drm@1.4-service.widevine.xml
+# COLLISION: vendor/lib64/mediadrm/libmockdrmcryptoplugin.so
 vendor/lib64/mediadrm/libwvdrmengine.so
 vendor/lib64/liboemcrypto.so
 vendor/lib64/libtlcWidevineModularDrm.so
 vendor/lib64/liburee_meta_drmkeyinstall.so
 vendor/lib64/libwvhidl.so
 # eSim
-product/priv-app/EuiccGoogle/EuiccGoogle.apk
-product/app/EuiccPartnerApp/EuiccPartnerApp.apk
 product/etc/permissions/android.hardware.telephony.euicc.xml
 product/etc/default-permissions/default-permissions-com.google.android.euicc.xml
 product/etc/permissions/privapp-permissions-com.google.android.euicc.xml
@@ -1060,8 +1058,8 @@ product/etc/enable-disable-packages/enable-disable-com.oem.euiccpartnerapp.overl
 product/etc/enable-disable-packages/enable-disable-com.oem.euiccpartnerapp.overlay.cc.xml
 product/etc/enable-disable-packages/enable-disable-com.oem.euiccpartnerapp.overlay.att.xml
 # eUICC
-product/app/EuiccPartnerApp/EuiccPartnerApp.apk;PRESIGNED
-product/priv-app/EuiccGoogle/EuiccGoogle.apk;PRESIGNED
+# COLLISION: product/app/EuiccPartnerApp/EuiccPartnerApp.apk;PRESIGNED
+# COLLISION: product/priv-app/EuiccGoogle/EuiccGoogle.apk;PRESIGNED
 # Fingerprint
 vendor/bin/hw/android.hardware.biometrics.fingerprint@2.1-goodixservice
 vendor/bin/hw/android.hardware.biometrics.fingerprint@2.1-service-fpc
@@ -1071,11 +1069,11 @@ vendor/bin/fpc_tee_test
 vendor/etc/init/android.hardware.biometrics.fingerprint@2.1-goodixservice.rc
 vendor/etc/init/android.hardware.biometrics.fingerprint@2.1-service-fpc2.rc
 vendor/etc/init/init.gf_ident.rc
-vendor/etc/vintf/manifest/manifest_IMoto_Fingerprint.xml
-vendor/framework/com.fingerprints.extension.jar
+# COLLISION: vendor/etc/vintf/manifest/manifest_IMoto_Fingerprint.xml
+# COLLISION: vendor/framework/com.fingerprints.extension.jar
 vendor/lib64/hw/fingerprint.goodix.default.so
 vendor/lib64/com.fingerprints.extension@1.0.so
-vendor/lib64/com.motorola.hardware.biometric.fingerprint@1.0.so
+# COLLISION: vendor/lib64/com.motorola.hardware.biometric.fingerprint@1.0.so
 vendor/lib64/libfpc.sensortest.hal.so
 vendor/lib64/libgf_ca.so
 vendor/lib64/libgf_hal.so
@@ -1153,7 +1151,7 @@ vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_nTelos.xml
 vendor/etc/gnss/agps_profiles_conf2.xml
 vendor/etc/init/android.hardware.gnss-service.mediatek.rc
 vendor/etc/init/mtk_agpsd_p.rc
-vendor/etc/vintf/manifest/lbs_hidl_service@1.0.xml
+# COLLISION: vendor/etc/vintf/manifest/lbs_hidl_service@1.0.xml
 vendor/etc/slp_conf
 vendor/lib64/hw/android.hardware.gnss-impl-mediatek.so
 vendor/lib64/hw/android.hardware.gnss@2.1-impl-mediatek.so
@@ -1197,12 +1195,12 @@ vendor/bin/fuelgauged
 vendor/etc/init/fuelgauged_init.rc
 vendor/lib64/libfgauge_gm30.so
 # HotwordEnrollment
-product/priv-app/HotwordEnrollmentOKGoogleRISCV/HotwordEnrollmentOKGoogleRISCV.apk
-product/priv-app/HotwordEnrollmentXGoogleRISCV/HotwordEnrollmentXGoogleRISCV.apk
+# COLLISION: product/priv-app/HotwordEnrollmentOKGoogleRISCV/HotwordEnrollmentOKGoogleRISCV.apk
+# COLLISION: product/priv-app/HotwordEnrollmentXGoogleRISCV/HotwordEnrollmentXGoogleRISCV.apk
 system_ext/etc/permissions/com.android.hotwordenrollment.common.util.xml
-system_ext/framework/com.android.hotwordenrollment.common.util.jar
+# COLLISION: system_ext/framework/com.android.hotwordenrollment.common.util.jar
 # IMS (System)
-system_ext/priv-app/ImsService/ImsService.apk
+# COLLISION: system_ext/priv-app/ImsService/ImsService.apk
 # IMS (Vendor)
 vendor/bin/lbs_hidl_service
 vendor/bin/rcs_volte_stack
@@ -1251,9 +1249,9 @@ vendor/lib64/hw/sound_trigger.primary.default.so
 # MDDP
 vendor/bin/hw/tetheroffloadservice
 vendor/etc/init/tetheroffloadservice.rc
-vendor/lib64/android.hardware.tetheroffload.control@1.0.so
-vendor/lib64/android.hardware.tetheroffload.control@1.1.so
-vendor/lib64/android.hardware.tetheroffload.config@1.0.so
+# COLLISION: vendor/lib64/android.hardware.tetheroffload.control@1.0.so
+# COLLISION: vendor/lib64/android.hardware.tetheroffload.control@1.1.so
+# COLLISION: vendor/lib64/android.hardware.tetheroffload.config@1.0.so
 # Media
 vendor/bin/hw/android.hardware.media.c2@1.2-mediatek
 vendor/bin/hw/android.hardware.media.c2@1.2-mediatek-64b
@@ -1376,7 +1374,7 @@ vendor/lib64/libmvpuop_mtk_nn.so
 # Memtrack
 vendor/bin/hw/android.hardware.memtrack-service.mediatek
 vendor/etc/init/memtrack-mediatek.rc
-vendor/etc/vintf/manifest/memtrack-mediatek.xml
+# COLLISION: vendor/etc/vintf/manifest/memtrack-mediatek.xml
 vendor/lib64/mt6855/libmemtrack_GL.so;SYMLINK=vendor/lib64/libmemtrack_GL.so
 # Misc
 vendor/bin/sns_mot_client
@@ -1447,9 +1445,9 @@ vendor/lib64/libifcutils_mtk.so
 vendor/lib64/vendor.mediatek.hardware.netdagent@1.0.so
 vendor/bin/hw/android.hardware.neuralnetworks-shim-service-mtk
 vendor/etc/init/android.hardware.neuralnetworks-shim-service-mtk.rc
-vendor/etc/vintf/manifest/manifest_apuware_apusys.xml
-vendor/etc/vintf/manifest/manifest_apuware_hmp.xml
-vendor/etc/vintf/manifest/manifest_apuware_utils.xml
+# COLLISION: vendor/etc/vintf/manifest/manifest_apuware_apusys.xml
+# COLLISION: vendor/etc/vintf/manifest/manifest_apuware_hmp.xml
+# COLLISION: vendor/etc/vintf/manifest/manifest_apuware_utils.xml
 vendor/etc/nnapi_powerhal.json
 vendor/lib/mt6855/libneuralnetworks_sl_driver_mtk_prebuilt.so;SYMLINK=vendor/lib/libneuralnetworks_sl_driver_mtk_prebuilt.so
 vendor/lib/mt6855/libneuron_adapter_mgvi.so;SYMLINK=vendor/lib/libneuron_adapter_mgvi.so
@@ -1735,7 +1733,7 @@ vendor/lib64/vendor.trustonic.tee@1.1.so
 # USB
 vendor/bin/hw/android.hardware.usb@1.2-service-mediatekv2
 vendor/etc/init/android.hardware.usb@1.2-service-mediatekv2.rc
-vendor/etc/vintf/manifest/android.hardware.usb@1.2-service-mediatekv2.xml
+# COLLISION: vendor/etc/vintf/manifest/android.hardware.usb@1.2-service-mediatekv2.xml
 # Vibrator
 vendor/bin/hw/motorola.hardware.vibrator@1.0-service
 vendor/etc/init/motorola.hardware.vibrator@1.0-service.rc
@@ -1743,8 +1741,8 @@ vendor/lib64/motorola.hardware.vibrator@1.0.so
 vendor/lib64/hw/motorola.hardware.vibrator@1.0-impl.so
 vendor/lib64/libvibrator.so
 # VND
-vendor/bin/vndservicemanager
-vendor/etc/init/vndservicemanager.rc
+# vendor/bin/vndservicemanager
+# COLLISION: vendor/etc/init/vndservicemanager.rc
 # WiFi
 vendor/bin/stp_dump3
 vendor/bin/wifi_dump
@@ -1771,13 +1769,13 @@ vendor/lib64/mt6855/mot_cancunn_ov50d_mipi_raw_IdxMgr.so
 vendor/lib64/mt6855/mot_cancunn_ov50d_mipi_raw_tuning.so
 vendor/lib64/mt6855/mot_cancunn_s5k4h7_mipi_raw_IdxMgr.so
 vendor/lib64/mt6855/mot_cancunn_s5k4h7_mipi_raw_tuning.so
-vendor/app/GoogleNetworkStackResOverlay/GoogleNetworkStackResOverlay.apk
-vendor/app/GoogleTetheringResOverlay/GoogleTetheringResOverlay.apk
-vendor/app/InProcessTetheringResOverlay/InProcessTetheringResOverlay.apk
+# COLLISION: vendor/app/GoogleNetworkStackResOverlay/GoogleNetworkStackResOverlay.apk
+# COLLISION: vendor/app/GoogleTetheringResOverlay/GoogleTetheringResOverlay.apk
+# COLLISION: vendor/app/InProcessTetheringResOverlay/InProcessTetheringResOverlay.apk
 vendor/app/mcRegistry/cricket_6716af0c135559728ae9e9754da47ccd.tabin
-vendor/app/NetworkStackInProcessResOverlay/NetworkStackInProcessResOverlay.apk
-vendor/app/NetworkStackResOverlay/NetworkStackResOverlay.apk
-vendor/app/TetheringResOverlay/TetheringResOverlay.apk
+# COLLISION: vendor/app/NetworkStackInProcessResOverlay/NetworkStackInProcessResOverlay.apk
+# COLLISION: vendor/app/NetworkStackResOverlay/NetworkStackResOverlay.apk
+# COLLISION: vendor/app/TetheringResOverlay/TetheringResOverlay.apk
 vendor/bin/apanic_annotate.sh
 vendor/bin/apanic_copy.sh
 vendor/bin/apanic_mtk.sh
@@ -1799,10 +1797,10 @@ vendor/etc/audio_policy_configuration_bluetooth_legacy_hal.xml
 vendor/etc/bluetooth_audio_policy_configuration.xml
 vendor/etc/bluetooth_offload_audio_policy_configuration.xml
 vendor/etc/dual_golden_depth.bin
-vendor/etc/init/android.hardware.nfc@1.2-service.st.rc
+# vendor/etc/init/android.hardware.nfc@1.2-service.st.rc
 vendor/etc/init/android.hardware.sensors@2.0-service.multihal-mediatek.rc
 vendor/etc/init/android.hardware.wifi@1.0-service-lazy.rc
-vendor/etc/init/android.hardware.wifi.supplicant-service.rc
+# vendor/etc/init/android.hardware.wifi.supplicant-service.rc
 vendor/etc/init/com.motorola.hardware.display.panel@1.2-service.rc
 vendor/etc/init/com.motorola.hardware.display.touch@1.2-service.rc
 vendor/etc/init/hw/init.vendor.st21nfc.rc
@@ -1911,15 +1909,15 @@ vendor/firmware/st21nfc_fw7.bin
 vendor/firmware/st21nfc_fw.bin
 vendor/lib64/android.hardware.power-service-mediatek.so
 vendor/lib64/hw/android.hardware.boot@1.0-impl-1.2-mtkimpl.so
-vendor/lib64/hw/android.hardware.health@2.0-impl-2.1.so
-vendor/lib64/libprotobuf-cpp-full-3.9.1.so
-vendor/lib64/libprotobuf-cpp-lite-3.9.1.so
+# COLLISION: vendor/lib64/hw/android.hardware.health@2.0-impl-2.1.so
+# COLLISION: vendor/lib64/libprotobuf-cpp-full-3.9.1.so
+# COLLISION: vendor/lib64/libprotobuf-cpp-lite-3.9.1.so
 vendor/lib64/libreference-ril.so
 vendor/lib64/libril.so
 vendor/lib/hw/android.hardware.boot@1.0-impl-1.2-mtkimpl.so
-vendor/lib/hw/android.hardware.health@2.0-impl-2.1.so
-vendor/lib/libprotobuf-cpp-full-3.9.1.so
-vendor/lib/libprotobuf-cpp-lite-3.9.1.so
+# COLLISION: vendor/lib/hw/android.hardware.health@2.0-impl-2.1.so
+# COLLISION: vendor/lib/libprotobuf-cpp-full-3.9.1.so
+# COLLISION: vendor/lib/libprotobuf-cpp-lite-3.9.1.so
 vendor/lib/libreference-ril.so
 vendor/lib/libril.so
 vendor/overlay/MtkSettingsResOverlay/MtkSettingsResOverlay.apk

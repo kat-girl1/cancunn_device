@@ -22,6 +22,8 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/userspace_reboot.mk)
 include $(LOCAL_PATH)/configs/properties/vendor_log_tags.mk
 
 # A/B
+AB_OTA_UPDATER := true
+
 PRODUCT_PACKAGES += \
     update_engine \
     update_engine_sideload \
@@ -201,6 +203,7 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     android.hardware.health-service.mediatek \
     android.hardware.health-service.mediatek-recovery
+
 # HIDL
 PRODUCT_PACKAGES += \
     libhidltransport \
@@ -385,6 +388,8 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     PowerOffAlarm
 
+# RIL?
+BOARD_PROVIDES_LIBRIL := true
 
 # Radio
 PRODUCT_PACKAGES += \
