@@ -1,52 +1,25 @@
-==================================================================
-Proprietary / Soong Collision Report
-==================================================================
+============================================================
+Motorola Proprietary Collision Report
+============================================================
 
-Device                      : cancunn
-Product                     : aosp_cancunn
+Device:
+  cancunn
 
-Proprietary destinations    : 1851
-Soong destinations          : 74763
-Collisions                  : 39
+Product:
+  aosp_cancunn
 
-------------------------------------------------------------------
+------------------------------------------------------------
+Counts
+------------------------------------------------------------
+Unique proprietary destinations:
+1806
 
-product/app/EuiccPartnerApp/EuiccPartnerApp.apk
-product/priv-app/CarrierSettings/CarrierSettings.apk
-product/priv-app/CarrierSettingsExt/CarrierSettingsExt.apk
-product/priv-app/EuiccGoogle/EuiccGoogle.apk
-product/priv-app/HotwordEnrollmentOKGoogleRISCV/HotwordEnrollmentOKGoogleRISCV.apk
-product/priv-app/HotwordEnrollmentXGoogleRISCV/HotwordEnrollmentXGoogleRISCV.apk
-system_ext/framework/com.android.hotwordenrollment.common.util.jar
-system_ext/framework/mediatek-carrier-config-manager.jar
-system_ext/priv-app/CarrierConfig/CarrierConfig.apk
-system_ext/priv-app/ImsService/ImsService.apk
-vendor/app/GoogleNetworkStackResOverlay/GoogleNetworkStackResOverlay.apk
-vendor/app/GoogleTetheringResOverlay/GoogleTetheringResOverlay.apk
-vendor/app/InProcessTetheringResOverlay/InProcessTetheringResOverlay.apk
-vendor/app/NetworkStackInProcessResOverlay/NetworkStackInProcessResOverlay.apk
-vendor/app/NetworkStackResOverlay/NetworkStackResOverlay.apk
-vendor/app/TetheringResOverlay/TetheringResOverlay.apk
-vendor/etc/init/vndservicemanager.rc
-vendor/etc/vintf/manifest/android.hardware.usb@1.2-service-mediatekv2.xml
-vendor/etc/vintf/manifest/lbs_hidl_service@1.0.xml
-vendor/etc/vintf/manifest/manifest_IMoto_Fingerprint.xml
-vendor/etc/vintf/manifest/manifest_android.hardware.drm@1.4-service.widevine.xml
-vendor/etc/vintf/manifest/manifest_apuware_apusys.xml
-vendor/etc/vintf/manifest/manifest_apuware_hmp.xml
-vendor/etc/vintf/manifest/manifest_apuware_utils.xml
-vendor/etc/vintf/manifest/manifest_cameraprovider.xml
-vendor/etc/vintf/manifest/manifest_hwcomposer.xml
-vendor/etc/vintf/manifest/memtrack-mediatek.xml
-vendor/framework/com.fingerprints.extension.jar
-vendor/lib/hw/android.hardware.health@2.0-impl-2.1.so
-vendor/lib/libprotobuf-cpp-full-3.9.1.so
-vendor/lib/libprotobuf-cpp-lite-3.9.1.so
-vendor/lib64/android.hardware.tetheroffload.config@1.0.so
-vendor/lib64/android.hardware.tetheroffload.control@1.0.so
-vendor/lib64/android.hardware.tetheroffload.control@1.1.so
-vendor/lib64/com.motorola.hardware.biometric.fingerprint@1.0.so
-vendor/lib64/hw/android.hardware.health@2.0-impl-2.1.so
-vendor/lib64/libprotobuf-cpp-full-3.9.1.so
-vendor/lib64/libprotobuf-cpp-lite-3.9.1.so
-vendor/lib64/mediadrm/libmockdrmcryptoplugin.so
+Duplicate proprietary destinations:
+0
+
+Soong collisions:
+0
+
+Vendor makefile collisions:
+0
+

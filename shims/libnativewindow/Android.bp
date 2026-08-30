@@ -1,0 +1,23 @@
+cc_library_shared {
+    name: "libnativewindow_shim",
+
+    vendor: true,
+
+    srcs: [
+        "libnativewindow_shim.c",
+    ],
+
+    version_script: "nativewindow.map",
+
+    shared_libs: [
+        "libnativewindow",
+        "libcutils",
+        "libdl",
+    ],
+
+    cflags: [
+        "-Wno-unused-parameter",
+    ],
+
+    export_include_dirs: [],
+}

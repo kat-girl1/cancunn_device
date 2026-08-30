@@ -1,0 +1,171 @@
+// Kat_Nekosby was here!
+// Project: Initial crDroid 10.14 Bring-Up
+// Make: Motorola | Model: XT-2415-1 | Codename: CancunN
+// Device: Moto G Power 5G (2024)
+// Edited: 29 July 2026 
+
+// ==============================================================================
+// GROUP A: MEDIATEK TELEPHONY & IMS PREBUILTS
+// ==============================================================================
+
+dex_import {
+    name: "mediatek-common",
+    owner: "mtk",
+    jars: ["mediatek-common.jar"],
+    product_specific: true,
+}
+
+dex_import {
+    name: "mediatek-framework",
+    owner: "mtk",
+    jars: ["mediatek-framework.jar"],
+    product_specific: true,
+}
+
+dex_import {
+    name: "mediatek-ims-base",
+    owner: "mtk",
+    jars: ["mediatek-ims-base.jar"],
+    product_specific: true,
+}
+
+dex_import {
+    name: "mediatek-ims-oem-plugin",
+    owner: "mtk",
+    jars: ["mediatek-ims-oem-plugin.jar"],
+    product_specific: true,
+}
+
+dex_import {
+    name: "mtk-telephony-common",
+    owner: "mtk",
+    jars: ["mtk-telephony-common.jar"],
+    product_specific: true,
+}
+
+//dex_import {
+//    name: "mediatek-carrier-config-manager",
+//    owner: "mtk",
+//    jars: ["mediatek-carrier-config-manager.jar"],
+//    product_specific: true,
+//}
+
+dex_import {
+    name: "mtk-moto-telephony-ext",
+    owner: "motorola",
+    jars: ["mtk-moto-telephony-ext.jar"],
+    product_specific: true,
+}
+
+dex_import {
+    name: "mtk-moto-ims-ext",
+    owner: "motorola",
+    jars: ["mtk-moto-ims-ext.jar"],
+    product_specific: true,
+}
+
+// ==============================================================================
+// GROUP B: MOTOROLA & MTK ADDONS
+// ==============================================================================
+
+dex_import {
+    name: "moto-telephony",
+    owner: "motorola",
+    jars: ["moto-telephony.jar"],
+    product_specific: true,
+}
+
+dex_import {
+    name: "moto-ims-ext",
+    owner: "motorola",
+    jars: ["moto-ims-ext.jar"],
+    product_specific: true,
+}
+
+/*dex_import {
+    name: "moto-core_services",
+    owner: "motorola",
+    jars: ["moto-core_services.jar"],
+    product_specific: true,
+}*/
+
+dex_import {
+    name: "com.motorola.frameworks.core.addon",
+    owner: "motorola",
+    jars: ["com.motorola.frameworks.core.addon.jar"],
+    product_specific: true,
+}
+
+dex_import {
+    name: "com.mediatek.ims.rcsua",
+    owner: "mtk",
+    jars: ["com.mediatek.ims.rcsua.jar"],
+    product_specific: true,
+}
+
+dex_import {
+    name: "CapCtrlInterface",
+    owner: "mtk",
+    jars: ["CapCtrlInterface.jar"],
+    product_specific: true,
+}
+
+dex_import {
+    name: "CustomPropInterface",
+    owner: "mtk",
+    jars: ["CustomPropInterface.jar"],
+    product_specific: true,
+}
+
+dex_import {
+    name: "com.verizon.phone",
+    owner: "verizon",
+    jars: ["com.verizon.phone.jar"],
+    product_specific: true,
+}
+
+// ==============================================================================
+// GROUP C: HARDWARE & UTILITY LIBRARIES
+// ==============================================================================
+
+dex_import {
+    name: "com.motorola.hardware.camera.desktop",
+    owner: "motorola",
+    jars: ["com.motorola.hardware.camera.desktop.jar"],
+    product_specific: true,
+}
+
+dex_import {
+    name: "com.motorola.imager.u",
+    owner: "motorola",
+    jars: ["com.motorola.imager.u.jar"],
+    product_specific: true,
+}
+
+dex_import {
+    name: "com.motorola.libimgTuner",
+    owner: "motorola",
+    jars: ["com.motorola.libimgTuner.jar"],
+    product_specific: true,
+}
+
+dex_import {
+    name: "moto-active-stylus",
+    owner: "motorola",
+    jars: ["moto-active-stylus.jar"],
+    product_specific: true,
+}
+
+dex_import {
+    name: "motoaudioeffectsdk",
+    owner: "motorola",
+    jars: ["motoaudioeffectsdk.jar"],
+    product_specific: true,
+}
+
+dex_import {
+    name: "mediatek-services",
+    owner: "mtk",
+    jars: ["mediatek-services.jar"],
+    system_ext_specific: true,
+}

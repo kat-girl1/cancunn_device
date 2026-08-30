@@ -23,12 +23,20 @@ if [ ! -f "${HELPER}" ]; then
 fi
 source "${HELPER}"
 
+# Allow MotCamera modules to resolve dependencies from the main cancunn vendor namespace
+function vendor_imports() {
+    cat <<EOF >>"$1"
+        "vendor/motorola/cancunn",
+EOF
+}
+
 # Initialize the helper
 setup_vendor "${DEVICE}" "${VENDOR}" "${ANDROID_ROOT}"
 
 # Warning headers and guards
 write_headers
 
+TARGET_ENABLE_CHECKELF=true
 write_makefiles "${MY_DIR}/proprietary-files-motcamera.txt" true
 
 # Finish

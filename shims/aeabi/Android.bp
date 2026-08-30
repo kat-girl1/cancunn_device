@@ -1,0 +1,39 @@
+cc_library_shared {
+    name: "libc_aeabi_shim",
+
+    vendor: true,
+
+    srcs: [
+        "libc_aeabi_shim.c",
+    ],
+
+    shared_libs: [
+        "libc",
+        "libdl",
+    ],
+
+    arch: {
+        arm: {
+            enabled: true,
+        },
+        arm64: {
+            enabled: false,
+        },
+        x86: {
+            enabled: false,
+        },
+        x86_64: {
+            enabled: false,
+        },
+    },
+
+    version_script: "aeabi.map",
+
+    stl: "none",
+
+    cflags: [
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+    ],
+}

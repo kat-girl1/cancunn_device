@@ -47,7 +47,7 @@ TARGET_SCREEN_DENSITY := 400
 # HIDL - make sure these get here
 DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += \
     hardware/mediatek/vintf/mediatek_framework_compatibility_matrix.xml \
-#    $(DEVICE_PATH)/configs/vintf/device_framework_compatibility_matrix.xml
+    $(DEVICE_PATH)/configs/vintf/device_framework_compatibility_matrix.xml
 DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/configs/vintf/manifest.xml
 DEVICE_MATRIX_FILE := $(DEVICE_PATH)/configs/vintf/compatibility_matrix.xml
 
@@ -224,3 +224,8 @@ WIFI_HAL_INTERFACE_COMBINATIONS += ,{{{STA}, 1}, {{AP}, 1}}
 WIFI_HAL_INTERFACE_COMBINATIONS += ,{{{STA}, 1}, {{P2P}, 1}}
 WIFI_HAL_INTERFACE_COMBINATIONS += ,{{{STA}, 1}, {{NAN}, 1}}
 WIFI_HIDL_UNIFIED_SUPPLICANT_SERVICE_RC_ENTRY := true
+
+# Provide the vendor init implementation used by system/core/init.
+# The vendor_init static library supplies vendor_load_properties(), which is
+# required by Android init when loading vendor-specific properties.
+TARGET_INIT_VENDOR_LIB := vendor_init

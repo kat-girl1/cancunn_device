@@ -244,11 +244,12 @@ PRODUCT_PACKAGES += \
     android.hardware.security.secureclock-V1-ndk.vendor \
     android.hardware.security.sharedsecret-V1-ndk.vendor \
     android.hardware.security.rkp-V1-ndk.vendor \
-    libkeymaster_messages.vendor \
-    libkeymaster_portable.vendor \
-    libkeymint.vendor \
-    libnetutils.vendor \
-    libpuresoftkeymasterdevice.vendor
+	libnetutils.vendor
+	# Culled in the battle between Motorola and AOSP
+    # libkeymaster_messages.vendor \
+    # libkeymaster_portable.vendor \
+    # libpuresoftkeymasterdevice.vendor
+	# libkeymint.vendor
 
 # Keystore
 PRODUCT_PACKAGES += \
@@ -377,11 +378,11 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_PACKAGES += \
     android.hardware.power@1.2.vendor \
-    libmtkperf_client_vendor \
     libmtkperf_client \
     libpowerhalwrap_vendor \
     vendor.mediatek.hardware.mtkpower@1.2-service.stub \
     vendor.mediatek.hardware.mtkpower@1.2.vendor
+# Multiple Definitions >> libmtkperf_client_vendor
 
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/powerhint.json:$(TARGET_COPY_OUT_VENDOR)/etc/powerhint.json
@@ -436,8 +437,8 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/props/carrier.vzw.prop:$(TARGET_COPY_OUT_PRODUCT)/etc/motorola/props/carrier.vzw.prop
 
 # Sensors
-PRODUCT_PACKAGES += \
-    android.hardware.sensors@2.0-service.multihal
+# PRODUCT_PACKAGES += \
+#     android.hardware.sensors@2.0-service.multihal
 
 PRODUCT_PACKAGES += \
     android.hardware.sensors@1.0.vendor \
@@ -454,6 +455,11 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_COPY_FILES += \
     $(call find-copy-subdir-files,*,$(LOCAL_PATH)/configs/sensors/,$(TARGET_COPY_OUT_VENDOR)/etc/sensors)
+
+# Shim?
+PRODUCT_PACKAGES += \
+    libc_aeabi_shim \
+	libnativewindow_shim
 
 # Shipping API level
 PRODUCT_SHIPPING_API_LEVEL := 33
@@ -494,9 +500,9 @@ PRODUCT_PACKAGES += \
     vndservicemanager
 
 # Not found in cancunn stock-files
-# PRODUCT_PACKAGES += \
+PRODUCT_PACKAGES += \
+	libutils-v32
 #     libstagefright_foundation-v33 \
-#     libutils-v32
 
 PRODUCT_PACKAGES += \
     libui_shim
@@ -527,3 +533,4 @@ PRODUCT_COPY_FILES += \
 # Proprietary File Inheritance
 $(call inherit-product, vendor/motorola/cancunn/cancunn-vendor.mk)
 $(call inherit-product, vendor/motorola/cancunn-motcamera/cancunn-motcamera-vendor.mk)
+$(call inherit-product, vendor/motorola/cancunn-ims/cancunn-ims-vendor.mk)
