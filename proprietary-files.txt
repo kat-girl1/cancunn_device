@@ -1809,7 +1809,7 @@ vendor/lib/libnpagent.so
 vendor/lib/liboem_specific.so
 # Moved to IMS >> vendor/lib/libOpenCL.so
 vendor/lib/libpixelflinger.so
-vendor/lib/libpkip.so
+# Remove to get rid of keymint V1 >> vendor/lib/libpkip.so
 # Clashes with lib version >> vendor/lib/libportrait_repair_ppl3_ocl.so
 vendor/lib/libpqframework.so
 # vendor/lib/librcs_interface.so
@@ -1828,7 +1828,7 @@ vendor/lib/libstagefrighthw.so
 vendor/lib/libstorage_otp.so
 vendor/lib/libsysenv.so
 vendor/lib/libtflite_mtk.so
-vendor/lib/libtpa.so
+# Remove to get rid of keymint V1 >> vendor/lib/libtpa.so
 vendor/lib/libudf.so
 vendor/lib/libvcodecdrv_header_stub.so
 vendor/lib/libvcodec_oal.so;DISABLE_CHECKELF

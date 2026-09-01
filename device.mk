@@ -401,9 +401,6 @@ PRODUCT_PACKAGES += \
 
 # Rootdir
 PRODUCT_PACKAGES += \
-    fstab.mt6855 \
-    fstab.mt6855.ramdisk \
-    fstab.mt6855.vendor_ramdisk \
     init_connectivity.rc \
     init.connectivity.common.rc \
     init.mmi.chipset.rc \
@@ -418,6 +415,9 @@ PRODUCT_PACKAGES += \
     init.project.rc \
     init.sensor_2_0.rc \
     ueventd.mt6855.rc
+    # fstab.mt6855 \
+    # fstab.mt6855.ramdisk \
+    # fstab.mt6855.vendor_ramdisk 
 
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/rootdir/etc/fstab.mt6855:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/first_stage_ramdisk/fstab.mt6855 \
