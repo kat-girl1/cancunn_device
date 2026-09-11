@@ -1,1 +1,5 @@
+# Graphics
+ro.hardware.egl=meow
 
+# hwcomposer
+ro.hardware.hwcomposer=mtk_common

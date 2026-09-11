@@ -390,6 +390,22 @@ function blob_fixup {
 
 
         #
+        # MTK HWC needs LIBNATIVEWINDOW compatibility shim
+        #
+        vendor/lib64/hw/hwcomposer.mtk_common.so)
+
+            [ "$2" = "" ] && return 0
+
+            if ! "${PATCHELF}" --print-needed "${2}" | \
+                grep -Fxq "libnativewindow_shim.so"; then
+
+                "${PATCHELF}" --add-needed \
+                    "libnativewindow_shim.so" \
+                    "${2}"
+            fi
+            ;;
+
+        #
         # MTK Vulkan needs missing LIBNATIVEWINDOW symbols
         #
         vendor/lib/hw/mt6855/vulkan.mtk.so)

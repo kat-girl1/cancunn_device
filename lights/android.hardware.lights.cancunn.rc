@@ -1,4 +1,9 @@
+# ===============================================
+# Kat_Nekosby Was Here!
+# 09/06/26 14:56 added line > interface aidl ...
+# ===============================================
 service vendor.light /vendor/bin/hw/android.hardware.lights-service.cancunn
+    interface aidl android.hardware.light.ILights/default
     class hal
     user system
     group system

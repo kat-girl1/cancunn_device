@@ -4,7 +4,7 @@
 # Device: Motorola Moto G Power 5G (2024) [Cancunn / XT2415-1]
 # Firmware Source: CANCUNN_G_SYS_U1UDS34.16-92-4 (Android 14 RETUS)
 # Target Project: crDroid 10.14 Port
-# Initial Setup: 24 June 2026 | Last Edited: 04 August 2026
+# Initial Setup: 24 June 2026 | Last Edited: 06 September 2026
 # Target File: BoardConfig.mk
 # ========================================================================
 #
@@ -42,13 +42,23 @@ TARGET_BOARD_INFO_FILE := $(DEVICE_PATH)/board-info.txt
 TARGET_SCREEN_DENSITY := 400
 
 # Filesystem
-#TARGET_FS_CONFIG_GEN := $(DEVICE_PATH)/configs/mot_aids.fs
+TARGET_FS_CONFIG_GEN := $(DEVICE_PATH)/configs/mot_aids.fs
 
 # HIDL - make sure these get here
 DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += \
     hardware/mediatek/vintf/mediatek_framework_compatibility_matrix.xml \
     $(DEVICE_PATH)/configs/vintf/device_framework_compatibility_matrix.xml
-DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/configs/vintf/manifest.xml
+
+DEVICE_MANIFEST_FILE += \
+	$(DEVICE_PATH)/configs/vintf/manifest.xml \
+	$(DEVICE_PATH)/configs/vintf/manifest/com.motorola.hardware.display.panel@1.2-service.xml \
+	$(DEVICE_PATH)/configs/vintf/manifest/lbs_hidl_service@1.0.xml \
+	$(DEVICE_PATH)/configs/vintf/manifest/manifest_android.hardware.drm@1.4-service.widevine.xml \
+	$(DEVICE_PATH)/configs/vintf/manifest/manifest_clientapi.xml \
+	$(DEVICE_PATH)/configs/vintf/manifest/manifest_media_c2_V1_1_dolbydax39.xml
+	# $(DEVICE_PATH)/configs/vintf/manifest/android.hardware.usb@1.2-service-mediatekv2.xml \
+	# $(DEVICE_PATH)/configs/vintf/manifest/power-default.xml \
+
 DEVICE_MATRIX_FILE := $(DEVICE_PATH)/configs/vintf/compatibility_matrix.xml
 
 BOARD_BOOT_HEADER_VERSION := 4
@@ -171,7 +181,7 @@ TARGET_USERIMAGES_USE_F2FS := true
 ENABLE_VENDOR_RIL_SERVICE := true
 
 # Security patch level
-BOOT_SECURITY_PATCH := 2024-10-01
+BOOT_SECURITY_PATCH := 2026-07-01
 VENDOR_SECURITY_PATCH := $(BOOT_SECURITY_PATCH)
 
 # Sepolicy

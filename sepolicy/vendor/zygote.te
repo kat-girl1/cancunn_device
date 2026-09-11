@@ -1,0 +1,7 @@
+# ==================================
+# Kat_Nekosby Was Here!
+# 09/06/2026 23:18 > get_prop(zygote, vendor_mot_prop)
+# ==================================
+
+# Motorola
+get_prop(zygote, vendor_mot_prop)

@@ -118,7 +118,8 @@ PRODUCT_PACKAGES += \
 # Boot
 PRODUCT_PACKAGES += \
     com.android.hardware.boot \
-    android.hardware.boot-service.default_recovery
+    android.hardware.boot-service.default_recovery \
+    android.hardware.boot@1.2-service
 
 # Camera
 PRODUCT_PACKAGES += \
@@ -185,8 +186,8 @@ PRODUCT_PACKAGES += \
 # Gatekeeper
 PRODUCT_PACKAGES += \
     android.hardware.gatekeeper@1.0.vendor \
-    android.hardware.gatekeeper@1.0-impl \
-    android.hardware.gatekeeper@1.0-service
+    # android.hardware.gatekeeper@1.0-impl \
+    # android.hardware.gatekeeper@1.0-service
 
 PRODUCT_PACKAGES += \
     libgatekeeper.vendor
@@ -229,6 +230,13 @@ PRODUCT_BOOT_JARS += \
     mediatek-framework \
     mediatek-ims-base \
     mediatek-ims-oem-plugin
+
+# Tell system to install these into the product
+PRODUCT_PACKAGES += \
+	mediatek-common \
+	mediatek-framework \
+	mediatek-ims-base \
+	mediatek-ims-oem-plugin
 
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/permissions/privapp-permissions-com.mediatek.ims.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/privapp-permissions-com.mediatek.ims.xml
@@ -374,7 +382,7 @@ TARGET_BOARD_PLATFORM := mt6855
 
 # Power
 PRODUCT_PACKAGES += \
-    android.hardware.power-service.lineage-libperfmgr
+   android.hardware.power-service.lineage-libperfmgr
 
 PRODUCT_PACKAGES += \
     android.hardware.power@1.2.vendor \
@@ -401,28 +409,26 @@ PRODUCT_PACKAGES += \
 
 # Rootdir
 PRODUCT_PACKAGES += \
-    init_connectivity.rc \
-    init.connectivity.common.rc \
+    fstab.mt6855 \
+	fstab.enableswap \
     init.mmi.chipset.rc \
     init.mmi.overlay.rc \
     init.mmi.rc \
     init.modem.rc \
     init.mt6855.rc \
-    init.mt6855.power.rc \
     init.mt6855.usb.rc \
     init.mtkgki.rc \
     init.oem.hw.sh \
     init.project.rc \
     init.sensor_2_0.rc \
-    ueventd.mt6855.rc
-    # fstab.mt6855 \
-    # fstab.mt6855.ramdisk \
-    # fstab.mt6855.vendor_ramdisk 
+	ueventd.mt6855.rc
+	# init.android.hardware.graphics.composer@2.1-service.rc \
 
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/rootdir/etc/fstab.mt6855:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/first_stage_ramdisk/fstab.mt6855 \
     $(LOCAL_PATH)/rootdir/etc/init.recovery.mt6855.rc:$(TARGET_COPY_OUT_RECOVERY)/root/init.recovery.mt6855.rc \
     $(LOCAL_PATH)/rootdir/etc/init.recovery.mt6855.rc:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/init.recovery.mt6855.rc
+	# $(LOCAL_PATH)/rootdir/etc/init.cancunn.composer.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.cancunn.composer.rc
 
 # Motorola properties
 
@@ -476,19 +482,23 @@ PRODUCT_SOONG_NAMESPACES += \
 
 # Thermal
 PRODUCT_PACKAGES += \
-    android.hardware.thermal@1.0-impl
+	android.hardware.thermal-service.mediatek
+	# 09/11/26 00:30 > Shift Direction to Mediatek Aidl
+    # android.hardware.thermal@1.0-impl \
+    # android.hardware.thermal@2.0.vendor \
+    # android.hardware.thermal@2.0-service.mtk
 
-PRODUCT_PACKAGES += \
-    android.hardware.thermal@2.0.vendor
-
-PRODUCT_PACKAGES += \
-    android.hardware.thermal@2.0-service.mtk
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/thermal/thermal_info_config.json:$(TARGET_COPY_OUT_VENDOR)/etc/thermal_info_config.json
 
 # USB
 $(call soong_config_set,android_hardware_mediatek_usb,audio_accessory_supported,true)
 
+# 09/10/2026 21:34 > Shifting gears toward the mediatek aidl build
 PRODUCT_PACKAGES += \
-	android.hardware.usb@1.2-service-mediatekv2
+	android.hardware.usb-service.mediatek \
+	android.hardware.usb.gadget-service.mediatek
+	# android.hardware.usb@1.2-service-mediatekv2
 
 # Vibrator
 TARGET_VIBRATOR_SUPPORTS_EFFECTS := true
@@ -534,3 +544,5 @@ PRODUCT_COPY_FILES += \
 $(call inherit-product, vendor/motorola/cancunn/cancunn-vendor.mk)
 $(call inherit-product, vendor/motorola/cancunn-motcamera/cancunn-motcamera-vendor.mk)
 $(call inherit-product, vendor/motorola/cancunn-ims/cancunn-ims-vendor.mk)
+
+include hardware/mediatek/aidl/power-mediatek/Android.mk

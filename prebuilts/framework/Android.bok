@@ -12,28 +12,26 @@ dex_import {
     name: "mediatek-common",
     owner: "mtk",
     jars: ["mediatek-common.jar"],
-    product_specific: true,
+    //product_specific: true,
 }
 
 dex_import {
     name: "mediatek-framework",
     owner: "mtk",
     jars: ["mediatek-framework.jar"],
-    product_specific: true,
+    //product_specific: true,
 }
 
-dex_import {
-    name: "mediatek-ims-base",
-    owner: "mtk",
-    jars: ["mediatek-ims-base.jar"],
-    product_specific: true,
-}
+dex_import { 
+    name: "mediatek-ims-base", 
+    owner: "mtk", 
+    jars: ["mediatek-ims-base.jar"], 
+} 
 
-dex_import {
-    name: "mediatek-ims-oem-plugin",
-    owner: "mtk",
-    jars: ["mediatek-ims-oem-plugin.jar"],
-    product_specific: true,
+dex_import { 
+    name: "mediatek-ims-oem-plugin", 
+    owner: "mtk", 
+    jars: ["mediatek-ims-oem-plugin.jar"], 
 }
 
 dex_import {
@@ -43,24 +41,10 @@ dex_import {
     product_specific: true,
 }
 
-//dex_import {
-//    name: "mediatek-carrier-config-manager",
-//    owner: "mtk",
-//    jars: ["mediatek-carrier-config-manager.jar"],
-//    product_specific: true,
-//}
-
 dex_import {
     name: "mtk-moto-telephony-ext",
     owner: "motorola",
     jars: ["mtk-moto-telephony-ext.jar"],
-    product_specific: true,
-}
-
-dex_import {
-    name: "mtk-moto-ims-ext",
-    owner: "motorola",
-    jars: ["mtk-moto-ims-ext.jar"],
     product_specific: true,
 }
 
@@ -72,13 +56,6 @@ dex_import {
     name: "moto-telephony",
     owner: "motorola",
     jars: ["moto-telephony.jar"],
-    product_specific: true,
-}
-
-dex_import {
-    name: "moto-ims-ext",
-    owner: "motorola",
-    jars: ["moto-ims-ext.jar"],
     product_specific: true,
 }
 
@@ -97,13 +74,6 @@ dex_import {
 }
 
 dex_import {
-    name: "com.mediatek.ims.rcsua",
-    owner: "mtk",
-    jars: ["com.mediatek.ims.rcsua.jar"],
-    product_specific: true,
-}
-
-dex_import {
     name: "CapCtrlInterface",
     owner: "mtk",
     jars: ["CapCtrlInterface.jar"],
@@ -114,13 +84,6 @@ dex_import {
     name: "CustomPropInterface",
     owner: "mtk",
     jars: ["CustomPropInterface.jar"],
-    product_specific: true,
-}
-
-dex_import {
-    name: "com.verizon.phone",
-    owner: "verizon",
-    jars: ["com.verizon.phone.jar"],
     product_specific: true,
 }
 

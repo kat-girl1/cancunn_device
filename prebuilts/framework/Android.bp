@@ -9,20 +9,6 @@
 // ==============================================================================
 
 dex_import {
-    name: "mediatek-common",
-    owner: "mtk",
-    jars: ["mediatek-common.jar"],
-    product_specific: true,
-}
-
-dex_import {
-    name: "mediatek-framework",
-    owner: "mtk",
-    jars: ["mediatek-framework.jar"],
-    product_specific: true,
-}
-
-dex_import {
     name: "mtk-telephony-common",
     owner: "mtk",
     jars: ["mtk-telephony-common.jar"],

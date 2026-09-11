@@ -24,6 +24,10 @@ DEVICE=cancunn
 VENDOR=motorola
 
 
+echo "======================================"
+echo " Setting Up Makefiles, Kat!"
+echo "======================================"
+
 #
 # Locate helper
 #
@@ -181,7 +185,6 @@ function fix_libIMGegl() {
 }
 
 
-
 #
 # Initialize helper
 #
@@ -213,7 +216,6 @@ write_makefiles \
 # Apply generated Android.bp adjustments
 #
 fix_libIMGegl
-
 
 
 #

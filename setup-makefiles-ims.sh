@@ -57,6 +57,7 @@ setup_vendor "${DEVICE}" "${VENDOR}" "${ANDROID_ROOT}"
 write_headers
 
 TARGET_ENABLE_CHECKELF=true
+
 write_makefiles "${MY_DIR}/proprietary-files-ims.txt" true
 
 # Generated Android.bp

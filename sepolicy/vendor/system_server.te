@@ -1,0 +1,7 @@
+# ==================================
+# Kat_Nekosby Was Here!
+# 09/06/2026 23:20 > get_prop(system_server, vendor_mot_prop)
+# ==================================
+
+# Motorola
+get_prop(system_server, vendor_mot_prop)

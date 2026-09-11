@@ -1,0 +1,7 @@
+# ==================================
+# Kat_Nekosby Was Here!
+# Cancunn Vendor Sepolicy
+# ==================================
+
+# Lights
+/vendor/bin/hw/android\.hardware\.lights-service\.cancunn    u:object_r:hal_light_default_exec:s0
