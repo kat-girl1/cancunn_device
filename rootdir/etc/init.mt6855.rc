@@ -1,7 +1,10 @@
 # MTK platform .rc configure
 
 import ${ro.vendor.rc}init.connectivity.rc
+# 09/11/26 13:56 > Uncommented to import init.mt6855.usb.rc
 # import ${ro.vendor.rc}init.mt6855.usb.rc
+# 09/11/26 14:14 Replaced above with direct path to init.mt6855.usb.rc
+import /vendor/etc/init/hw/init.mt6855.usb.rc
 import /vendor/etc/init/hw/init.project.rc
 import /system_ext/etc/init/hw/init.aee.rc
 import /FWUpgradeInit.rc
