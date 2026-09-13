@@ -166,18 +166,19 @@ function blob_fixup {
             ;;
 
 
-        vendor/lib*/hw/mt6855/vendor.mediatek.hardware.pq@2.15-impl.so \
-        |vendor/lib64/mt6855/libmtkcam_stdutils.so \
-        |vendor/lib64/hw/mt6855/android.hardware.camera.provider@2.6-impl-mediatek.so \
-        |vendor/lib64/hw/android.hardware.thermal@2.0-impl.so)
+        # 09/12/26 18:00 Commented Section Out > Do any of these need libutils-v32
+        # vendor/lib*/hw/mt6855/vendor.mediatek.hardware.pq@2.15-impl.so \
+        # |vendor/lib64/mt6855/libmtkcam_stdutils.so \
+        # |vendor/lib64/hw/mt6855/android.hardware.camera.provider@2.6-impl-mediatek.so \
+        # |vendor/lib64/hw/android.hardware.thermal@2.0-impl.so)
 
-            [ "$2" = "" ] && return 0
+            # [ "$2" = "" ] && return 0
 
-            "${PATCHELF}" --replace-needed \
-                "libutils.so" \
-                "libutils-v32.so" \
-                "${2}"
-            ;;
+            # "${PATCHELF}" --replace-needed \
+                # "libutils.so" \
+                # "libutils-v32.so" \
+                # "${2}"
+            # ;;
 
 
         vendor/lib64/mt6855/libmnl.so)

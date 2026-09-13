@@ -1,3 +1,16 @@
+/* Kat_Nekosby Was Here!
+ * 09/12/26 17:16
+ * Patched the copied libutils.so files attached here
+ * to correct for soname: libutils-v32
+ * If this works, it'll needs be manually done.
+ *
+ * patchelf --set-soname libutils-v32.so \
+ *  vndk/v32/arm64/arch-arm64-armv8-a/shared/vndk-sp/libutils.so
+ * patchelf --set-soname libutils-v32.so \
+ *  vndk/v32/arm64/arch-arm-armv8-a/shared/vndk-sp/libutils.so
+ */
+
+
 cc_prebuilt_library_shared {
     name: "libutils-v32",
     vendor: true,

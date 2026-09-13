@@ -46,8 +46,22 @@ on post-fs-data
     mkdir /config/usb_gadget/g1/functions/via_atc.gs0
 
 on boot
-    setprop sys.usb.configfs 1
+    # 09/11/26 12:24 > setprop sys.usb.configfs 1
+    setprop sys.usb.configfs 2
     setprop sys.usb.controller "musb-hdrc"
+
+    # Set permissions for USB service
+    chown root system /sys/class/typec/port0/power_role
+    chown root system /sys/class/typec/port0/data_role
+    chown root system /sys/class/typec/port0/port_type
+    chown root system /sys/class/udc/${sys.usb.controller}/device/mode
+    chown root system /sys/class/udc/${sys.usb.controller}/device/saving
+    chmod 664 /sys/class/typec/port0/power_role
+    chmod 664 /sys/class/typec/port0/data_role
+    chmod 664 /sys/class/typec/port0/port_type
+    chmod 664 /sys/class/udc/${sys.usb.controller}/device/mode
+    chmod 664 /sys/class/udc/${sys.usb.controller}/device/saving
+
     setprop vendor.usb.controller "musb-hdrc"
     setprop sys.usb.ffs.aio_compat 0
     setprop vendor.usb.acm_cnt 0

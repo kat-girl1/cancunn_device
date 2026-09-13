@@ -156,21 +156,21 @@ product/etc/permissions/privapp-permissions-com.motorola.carriersettingsext.xml
 product/etc/sysconfig/hiddenapi-whitelist-com.motorola.carrierconfig.xml
 product/etc/sysconfig/hiddenapi-whitelist-com.motorola.carriersettingsext.xml
 product/etc/sysconfig/unavail.android.hardware.telephony.euicc-esim.xml
-product/overlay/ConfigDisplayBlanksAfterDozeCancunn.apk
-product/overlay/EuiccPartnerAppATTRRO.apk
-product/overlay/EuiccPartnerAppBRRRO.apk
-product/overlay/EuiccPartnerAppCCRRO.apk
-product/overlay/EuiccPartnerAppDISHRRO.apk
-product/overlay/EuiccPartnerAppNARRO.apk
-product/overlay/EuiccPartnerAppRETCARRO.apk
-product/overlay/EuiccPartnerAppTMORRO.apk
-product/overlay/EuiccPartnerAppUSCRRO.apk
-product/overlay/EuiccPartnerAppVZWRRO.apk
-product/overlay/MotoCoreSettingsExtCancunnOverlay.apk
-product/overlay/MotoSetupWizardExtOverlayPrimaryEsim.apk
-product/overlay/MotoWiFiSSIDOverlayDeviceConfigCancunn.apk
+# product/overlay/ConfigDisplayBlanksAfterDozeCancunn.apk
+# product/overlay/EuiccPartnerAppATTRRO.apk
+# product/overlay/EuiccPartnerAppBRRRO.apk
+# product/overlay/EuiccPartnerAppCCRRO.apk
+# product/overlay/EuiccPartnerAppDISHRRO.apk
+# product/overlay/EuiccPartnerAppNARRO.apk
+# product/overlay/EuiccPartnerAppRETCARRO.apk
+# product/overlay/EuiccPartnerAppTMORRO.apk
+# product/overlay/EuiccPartnerAppUSCRRO.apk
+# product/overlay/EuiccPartnerAppVZWRRO.apk
+# product/overlay/MotoCoreSettingsExtCancunnOverlay.apk
+# product/overlay/MotoSetupWizardExtOverlayPrimaryEsim.apk
+# product/overlay/MotoWiFiSSIDOverlayDeviceConfigCancunn.apk
 # product/priv-app/ImsServiceEntitlement/ImsServiceEntitlement.apk
-product/priv-app/MotoActions/MotoActions.apk
+ product/priv-app/MotoActions/MotoActions.apk
 # Promotion statuses: EXACT, FOUND, NORMALIZED
 # Radio
 # Sensors
@@ -287,7 +287,7 @@ vendor/bin/init.mmi.modem-rfs.sh
 vendor/bin/init.mmi.modules.sh
 vendor/bin/init.mmi.shutdown.sh
 vendor/bin/init.mmi.touch.sh
-vendor/bin/init.mmi.usb.sh
+# vendor/bin/init.mmi.usb.sh
 vendor/bin/init.oem.fingerprint2.sh
 vendor/bin/ipsec_mon
 vendor/bin/kpgather
@@ -1981,9 +1981,9 @@ vendor/lib/vendor.mediatek.hardware.pq@2.8.so
 vendor/lib/vendor.mediatek.hardware.pq@2.9.so
 # vendor/lib/vendor.mediatek.hardware.rcs@2.0.so
 vendor/lib/VP9SecureVdecCA.so
-vendor/overlay/MtkSettingsResOverlay/MtkSettingsResOverlay.apk
-vendor/overlay/WifiResMainlineOverlay/WifiResMainlineOverlay.apk
-vendor/overlay/WifiResOverlay/WifiResOverlay.apk
+# vendor/overlay/MtkSettingsResOverlay/MtkSettingsResOverlay.apk
+# vendor/overlay/WifiResMainlineOverlay/WifiResMainlineOverlay.apk
+# vendor/overlay/WifiResOverlay/WifiResOverlay.apk
 # Conflict with MTK tree >> vendor/lib/vendor.mediatek.hardware.mtkpower@1.0.so
 # Conflict with MTK tree >> vendor/lib/vendor.mediatek.hardware.mtkpower@1.1.so
 # Conflict with MTK tree >> vendor/lib/vendor.mediatek.hardware.mtkpower@1.2.so
