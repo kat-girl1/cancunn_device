@@ -1,12 +1,13 @@
-# ========================================================================
+# =========================================================
 # Kat_Nekosby was here
-# ROM Porting Metadata
-# Device: Motorola Moto G Power 5G (2024) [Cancunn / XT2415-1]
-# Firmware Source: CANCUNN_G_SYS_U1UDS34.16-92-4 (Android 14 RETUS)
+# Device:
+#     Motorola Moto G Power 5G (2024) [Cancunn / XT2415-1]
+# Firmware Source:
+#     CANCUNN_G_SYS_U1UDS34.16-92-4 (Android 14 RETUS)
 # Target Project: crDroid 10.14 Port
-# Initial Setup: 24 June 2026 | Last Edited: 06 September 2026
+# Initial Setup: 24 June 2026
 # Target File: BoardConfig.mk
-# ========================================================================
+# ========================================================
 #
 # Copyright (C) 2024 The LineageOS Project
 #
@@ -55,7 +56,8 @@ DEVICE_MANIFEST_FILE += \
 	$(DEVICE_PATH)/configs/vintf/manifest/lbs_hidl_service@1.0.xml \
 	$(DEVICE_PATH)/configs/vintf/manifest/manifest_android.hardware.drm@1.4-service.widevine.xml \
 	$(DEVICE_PATH)/configs/vintf/manifest/manifest_clientapi.xml \
-	$(DEVICE_PATH)/configs/vintf/manifest/manifest_media_c2_V1_1_dolbydax39.xml
+	$(DEVICE_PATH)/configs/vintf/manifest/manifest_media_c2_V1_1_dolbydax39.xml \
+	$(DEVICE_PATH)/configs/vintf/manifest/vendor.dolby.hardware.dms.xml
 	# $(DEVICE_PATH)/configs/vintf/manifest/android.hardware.usb@1.2-service-mediatekv2.xml \
 	# $(DEVICE_PATH)/configs/vintf/manifest/power-default.xml \
 
@@ -68,8 +70,13 @@ BOARD_KERNEL_PAGESIZE := 0x00001000
 BOARD_TAGS_OFFSET := 0x47c80000
 BOARD_RAMDISK_OFFSET := 0x66f00000
 BOARD_RAMDISK_USE_LZ4 := true
-BOARD_KERNEL_CMDLINE += \
-    bootopt=64S3,32N2,64N2
+
+# 09/14/26 19:19 > Replaced BOARD_KERNEL_CMDLINE with GENERIC_KERNEL_CMDLINE
+# 09/17/26 20:58 > Changed selinux to permissive
+GENERIC_KERNEL_CMDLINE += \
+    bootopt=64S3,32N2,64N2 \
+    androidboot.adb_early=1 \
+    androidboot.selinux=permissive
 
 BOARD_MKBOOTIMG_ARGS += \
     --dtb_offset $(BOARD_TAGS_OFFSET) \

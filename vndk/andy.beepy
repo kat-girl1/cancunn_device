@@ -8,6 +8,9 @@
  *  vndk/v32/arm64/arch-arm64-armv8-a/shared/vndk-sp/libutils.so
  * patchelf --set-soname libutils-v32.so \
  *  vndk/v32/arm64/arch-arm-armv8-a/shared/vndk-sp/libutils.so
+ *
+ * 09/12/26 22:46
+ * Changed to python extraction > relocated sources to ~/android/prebuilts
  */
 
 
@@ -19,12 +22,12 @@ cc_prebuilt_library_shared {
     arch: {
         arm: {
             srcs: [
-                "v32/arm64/arch-arm-armv8-a/shared/vndk-sp/libutils.so",
+                "../../../../prebuilts/vndk/v32/arm64/arch-arm-armv8-a/shared/vndk-sp/libutils.so",
             ],
         },
         arm64: {
             srcs: [
-                "v32/arm64/arch-arm64-armv8-a/shared/vndk-sp/libutils.so",
+                "../../../../prebuilts/vndk/v32/arm64/arch-arm64-armv8-a/shared/vndk-sp/libutils.so",
             ],
         },
     },

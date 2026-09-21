@@ -184,10 +184,11 @@ PRODUCT_PACKAGES += \
     android.hardware.biometrics.fingerprint@2.1.vendor
 
 # Gatekeeper
+# 09/17/26 22:27 > Uncommented gatekeeper impl and service
 PRODUCT_PACKAGES += \
     android.hardware.gatekeeper@1.0.vendor \
-    # android.hardware.gatekeeper@1.0-impl \
-    # android.hardware.gatekeeper@1.0-service
+    android.hardware.gatekeeper@1.0-impl \
+    android.hardware.gatekeeper@1.0-service
 
 PRODUCT_PACKAGES += \
     libgatekeeper.vendor
@@ -238,8 +239,10 @@ PRODUCT_PACKAGES += \
 	mediatek-ims-base \
 	mediatek-ims-oem-plugin
 
+# 09/14/26 20:50 > Added moto_telephony
 PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/configs/permissions/privapp-permissions-com.mediatek.ims.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/privapp-permissions-com.mediatek.ims.xml
+    $(LOCAL_PATH)/configs/permissions/privapp-permissions-com.mediatek.ims.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/privapp-permissions-com.mediatek.ims.xml \
+	$(LOCAL_PATH)/configs/permissions/moto-telephony.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/moto-telephony.xml \
 
 # Keylayouts
 PRODUCT_COPY_FILES += \
@@ -266,6 +269,9 @@ PRODUCT_PACKAGES += \
     libcppbor_external.vendor \
     libkeystore-wifi-hidl \
     libkeystore-engine-wifi-hidl
+
+# Attempt to Remove AOSP Keystore 2
+PRODUCT_PACKAGES -= keystore2
 
 # Light
 PRODUCT_PACKAGES += \
@@ -443,10 +449,13 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/props/carrier.vzw.prop:$(TARGET_COPY_OUT_PRODUCT)/etc/motorola/props/carrier.vzw.prop
 
 # Sensors
+# 09/19/26 19:33 > Commented everything, added multi-hal
 # PRODUCT_PACKAGES += \
 #     android.hardware.sensors@2.0-service.multihal
 
 PRODUCT_PACKAGES += \
+	android.hardware.sensors@2.1-service.cancunf-multihal \
+	sensors.dynamic_sensor_hal \
     android.hardware.sensors@1.0.vendor \
     android.hardware.sensors@2.0-ScopedWakelock.vendor \
     android.hardware.sensors@2.1.vendor \
@@ -456,11 +465,11 @@ PRODUCT_PACKAGES += \
     libpower.vendor \
     libsensorndkbridge
 
-PRODUCT_PACKAGES += \
-    libshim_sensors
+# PRODUCT_PACKAGES += \
+    # libshim_sensors
 
-PRODUCT_COPY_FILES += \
-    $(call find-copy-subdir-files,*,$(LOCAL_PATH)/configs/sensors/,$(TARGET_COPY_OUT_VENDOR)/etc/sensors)
+# PRODUCT_COPY_FILES += \
+    # $(call find-copy-subdir-files,*,$(LOCAL_PATH)/configs/sensors/,$(TARGET_COPY_OUT_VENDOR)/etc/sensors)
 
 # Shim?
 PRODUCT_PACKAGES += \
@@ -478,7 +487,16 @@ PRODUCT_SOONG_NAMESPACES += \
     hardware/mediatek/libmtkperf_client \
     hardware/lineage/interfaces/power-libperfmgr \
 	packages/apps/FMRadio/jni/fmr \
-    $(LOCAL_PATH)
+    $(LOCAL_PATH) \
+    $(LOCAL_PATH)/vndk \
+	$(LOCAL_PATH)/shims/sensors \
+	$(LOCAL_PATH)/shims/libnativewindow \
+	$(LOCAL_PATH)/shims/aeabi \
+	$(LOCAL_PATH)/prebuilts/framework \
+	$(LOCAL_PATH)/libpowerhalwrap_vendor \
+	$(LOCAL_PATH)/rootdir \
+	$(LOCAL_PATH)/lights \
+	$(LOCAL_PATH)/app/DolbyManager
 
 # Thermal
 PRODUCT_PACKAGES += \

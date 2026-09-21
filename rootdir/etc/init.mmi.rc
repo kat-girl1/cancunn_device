@@ -7,7 +7,7 @@ import /vendor/etc/init/hw/init.mmi.chipset.rc
 # Target-specific file
 import /vendor/etc/init/hw/init.mmi.overlay.rc
 #USB rc
-import /vendor/etc/init/hw/init.mmi.usb.configfs.rc
+# 09/20/26 18:48 > Bring in line with AIDL and Cancunf15 > import /vendor/etc/init/hw/init.mmi.usb.configfs.rc
 # Add debug specific - currently used for install attestation keys on userdebug builds
 import /vendor/etc/init/hw/init.mmi.debug.rc
 

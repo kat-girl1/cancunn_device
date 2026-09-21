@@ -2,7 +2,12 @@
 #
 # Kat_Nekosby Was Here!
 # 09/12/26 21:37 > Begin conversion from shell to python extraction
-#
+# 09/13/26 21:26 > Removed second addition of araebi_shim for vulkan 32
+# 09/13/26 21:33 > Added vendor/lib/libh264dec_se.ca7.so to aerabi_shim
+# 09/16/26 20:36 > Removed libIMGegl.so from aerabi_shim
+# 09/19/26 15:34 > Removed from libutils-v32 'vendor/lib64/hw/mt6855/android.hardware.camera.provider@2.6-impl-mediatek.so',
+# 09/19/26 19:03 > Removed Sensors from libshim_sensors.so fixup
+# 09/19/26 21:08 > Added new sensor fixup
 # SPDX-FileCopyrightText: 2024 The LineageOS Project
 # SPDX-License-Identifier: Apache-2.0
 #
@@ -29,7 +34,7 @@ from extract_utils.utils import (
 )
 
 import re
-
+import subprocess
 
 #
 # Namespace imports
@@ -37,6 +42,9 @@ import re
 namespace_imports = [
     'hardware/mediatek',
     'hardware/mediatek/libmtkperf_client',
+    'vendor/motorola/cancunn-ims',
+    'vendor/motorola/cancunn-motcamera',
+    'device/motorola/cancunn',
 ]
 
 
@@ -200,18 +208,6 @@ blob_fixups: blob_fixups_user_type = {
 
 
     #
-    # MediaTek sensors
-    #
-    (
-        'vendor/bin/mnld',
-        'vendor/lib64/hw/android.hardware.sensors@2.X-subhal-mediatek.so',
-        'vendor/lib64/mt6855/libcam.utils.sensorprovider.so',
-    ):
-        blob_fixup()
-        .add_needed('libshim_sensors.so'),
-
-
-    #
     # WiFi HAL SONAME
     #
     'vendor/lib64/libwifi-hal-mtk.so':
@@ -283,6 +279,11 @@ blob_fixups: blob_fixups_user_type = {
         blob_fixup()
         .replace_needed('libutils.so', 'libutils-v32.so'),
 
+    (
+        'vendor/bin/mnld',
+        'vendor/lib64/hw/android.hardware.sensors@2.X-subhal-mediatek.so',
+         'vendor/lib64/mt6855/libcam.utils.sensorprovider.so'): blob_fixup()
+        .add_needed('android.hardware.sensors@1.0-convert-shared.so'),
 
     #
     # system_ext source library
@@ -356,9 +357,8 @@ blob_fixups: blob_fixups_user_type = {
     #
     'vendor/lib/hw/mt6855/vulkan.mtk.so':
         blob_fixup()
-        .add_needed('libnativewindow_shim.so')
-        .add_needed('libc_aeabi_shim.so'),
-
+        .add_needed('libc_aeabi_shim.so')
+        .add_needed('libnativewindow_shim.so'),
 
     #
     # MTK Vulkan 64-bit
@@ -366,36 +366,6 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/lib64/hw/mt6855/vulkan.mtk.so':
         blob_fixup()
         .add_needed('libnativewindow_shim.so'),
-
-
-    #
-    # ARM EABI compatibility
-    #
-    (
-        'vendor/lib/libh264dec_sa.ca7.so',
-        'vendor/lib/libh264enc_sa.ca7.so',
-        'vendor/lib/libhevce_sb.ca7.android.so',
-        'vendor/lib/libHEVCdec_sa.ca7.android.so',
-        'vendor/lib/libvp8enc_sa.ca7.so',
-        'vendor/lib/mt6855/libIMGegl.so',
-        'vendor/lib/mt6855/lib3a.ae.so',
-        'vendor/lib/mt6855/lib3a.awb.core.so',
-        'vendor/lib/mt6855/libusc.so',
-        'vendor/lib/mt6855/libsrv_um.so',
-        'vendor/lib/mt6855/libgpudataproducer.so',
-        'vendor/lib/hw/mt6855/gralloc.rogue.so',
-        'vendor/lib/hw/mt6855/vulkan.mtk.so',
-        'vendor/lib/egl/mt6855/libGLESv2_mtk.so',
-        'vendor/lib/egl/mt6855/libGLESv1_CM_mtk.so',
-        'vendor/lib/libvp9dec_sa.ca7.so',
-        'vendor/lib/libmp4enc_sa.ca7.so',
-        'vendor/lib/libmp4enc_xa.ca7.so',
-        'vendor/lib/libvp8dec_sa.ca7.so',
-        'vendor/lib/libthha.so',
-        'vendor/lib/libvcodec_oal.so',
-    ):
-        blob_fixup()
-        .add_needed('libc_aeabi_shim.so'),
 
 
     #
@@ -412,7 +382,6 @@ blob_fixups: blob_fixups_user_type = {
     (
         'vendor/lib64/hw/mt6855/vendor.mediatek.hardware.pq@2.15-impl.so',
         'vendor/lib64/mt6855/libmtkcam_stdutils.so',
-        'vendor/lib64/hw/mt6855/android.hardware.camera.provider@2.6-impl-mediatek.so',
     ):
         blob_fixup()
         .replace_needed('libutils.so', 'libutils-v32.so'),
@@ -433,5 +402,11 @@ module = ExtractUtilsModule(
 
 
 if __name__ == '__main__':
+    import sys
+    import subprocess
+
+    if len(sys.argv) == 1:
+        sys.argv.append('/home/kat/android/stock-tree-cancunn')
+
     utils = ExtractUtils.device(module)
     utils.run()

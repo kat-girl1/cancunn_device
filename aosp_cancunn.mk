@@ -8,6 +8,9 @@ $(call inherit-product, device/motorola/cancunn/device.mk)
 
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
+PRODUCT_PACKAGES += \
+    moto-telephony
+
 TARGET_BOOT_ANIMATION_RES := 1080
 
 PRODUCT_NAME := aosp_cancunn

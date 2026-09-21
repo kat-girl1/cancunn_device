@@ -2,8 +2,10 @@
 // Project: Initial crDroid 10.14 Bring-Up
 // Make: Motorola | Model: XT-2415-1 | Codename: CancunN
 // Device: Moto G Power 5G (2024)
-// Edited: 29 July 2026 
-
+// Built: 29 July 2026
+// 09/14/26 20:46 > Removed product_specific: true from moto-telephony 
+// 09/14/26 21:11 > added system_specific: true to moto-telephony
+// 09/14/26 21:13 > removed system_specific: true (unrecognized property)
 // ==============================================================================
 // GROUP A: MEDIATEK TELEPHONY & IMS PREBUILTS
 // ==============================================================================
@@ -30,7 +32,6 @@ dex_import {
     name: "moto-telephony",
     owner: "motorola",
     jars: ["moto-telephony.jar"],
-    product_specific: true,
 }
 
 /*dex_import {

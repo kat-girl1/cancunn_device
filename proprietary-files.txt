@@ -526,7 +526,7 @@ vendor/etc/init/android.hardware.neuralnetworks-shim-service-mtk.rc
 # vendor/etc/init/android.hardware.nfc@1.2-service.st.rc
 vendor/etc/init/android.hardware.secure_element@1.2-service-mediatek.rc
 vendor/etc/init/android.hardware.security.keymint-service.trustonic.rc
-vendor/etc/init/android.hardware.sensors@2.0-service.multihal-mediatek.rc
+# Update to match cancunf15 > vendor/etc/init/android.hardware.sensors@2.0-service.multihal-mediatek.rc
 # Shift to Aidl > vendor/etc/init/android.hardware.thermal@2.0-service.mtk.rc
 # Shift to Aidl > vendor/etc/init/android.hardware.usb@1.2-service-mediatekv2.rc
 vendor/etc/init/android.hardware.wifi@1.0-service-lazy.rc
@@ -783,7 +783,7 @@ vendor/lib64/hw/android.hardware.gnss@2.1-impl-mediatek.so
 vendor/lib64/hw/android.hardware.gnss-impl-mediatek.so
 vendor/lib64/hw/android.hardware.sensors@2.X-subhal-mediatek.so
 # Switch to Mediatek Aidl > vendor/lib64/hw/android.hardware.thermal@2.0-impl.so
-vendor/lib64/hw/audio.primary.mediatek.so;SYMLINK=vendor/lib64/hw/audio.primary.mt6855.so
+vendor/lib64/hw/audio.primary.mediatek.so;SYMLINK=vendor/lib64/hw/audio.primary.mt6855.so;DISABLE_DEPS
 vendor/lib64/hw/audio.r_submix.mediatek.so;SYMLINK=vendor/lib64/hw/audio.r_submix.mt6855.so
 vendor/lib64/hw/displaypanel.default.so
 vendor/lib64/hw/fingerprint.goodix.default.so
@@ -794,7 +794,7 @@ vendor/lib64/hw/libMcGatekeeper.so;SYMLINK=vendor/lib64/hw/gatekeeper.trustonic.
 vendor/lib64/hw/libSoftGatekeeper.so;SYMLINK=vendor/lib64/hw/gatekeeper.default.so
 vendor/lib64/hw/motorola.hardware.camera.imgtuner@2.0-impl.so
 vendor/lib64/hw/motorola.hardware.vibrator@1.0-impl.so
-vendor/lib64/hw/mt6855/android.hardware.camera.provider@2.6-impl-mediatek.so;SYMLINK=vendor/lib64/hw/android.hardware.camera.provider@2.6-impl-mediatek.so
+vendor/lib64/hw/mt6855/android.hardware.camera.provider@2.6-impl-mediatek.so;SYMLINK=vendor/lib64/hw/android.hardware.camera.provider@2.6-impl-mediatek.so;DISABLE_DEPS
 vendor/lib64/hw/mt6855/android.hardware.graphics.mapper@4.0-impl-mediatek.so;SYMLINK=vendor/lib64/hw/android.hardware.graphics.mapper@4.0-impl-mediatek.so
 vendor/lib64/hw/mt6855/gralloc.rogue.so;SYMLINK=vendor/lib64/hw/gralloc.rogue.so;DISABLE_CHECKELF
 vendor/lib64/hw/mt6855/vendor.mediatek.hardware.camera.atms@1.0-impl.so;SYMLINK=vendor/lib64/hw/vendor.mediatek.hardware.camera.atms@1.0-impl.so
@@ -803,7 +803,7 @@ vendor/lib64/hw/mt6855/vendor.mediatek.hardware.camera.ccap@1.0-impl.so;SYMLINK=
 vendor/lib64/hw/mt6855/vendor.mediatek.hardware.camera.isphal@1.0-impl.so;SYMLINK=vendor/lib64/hw/vendor.mediatek.hardware.camera.isphal@1.0-impl.so
 vendor/lib64/hw/mt6855/vendor.mediatek.hardware.camera.isphal@1.1-impl.so;SYMLINK=vendor/lib64/hw/vendor.mediatek.hardware.camera.isphal@1.1-impl.so
 vendor/lib64/hw/mt6855/vendor.mediatek.hardware.camera.lomoeffect@1.0-impl.so;SYMLINK=vendor/lib64/hw/vendor.mediatek.hardware.camera.lomoeffect@1.0-impl.so
-vendor/lib64/hw/mt6855/vendor.mediatek.hardware.pq@2.15-impl.so;SYMLINK=vendor/lib64/hw/vendor.mediatek.hardware.pq@2.15-impl.so
+vendor/lib64/hw/mt6855/vendor.mediatek.hardware.pq@2.15-impl.so;SYMLINK=vendor/lib64/hw/vendor.mediatek.hardware.pq@2.15-impl.so;DISABLE_DEPS
 vendor/lib64/hw/mt6855/vulkan.mtk.so;SYMLINK=vendor/lib64/hw/vulkan.mtk.so
 vendor/lib64/hw/sensors.mediatek.V2.0.so;SYMLINK=vendor/lib64/hw/sensors.mt6855.so
 vendor/lib64/hw/sound_trigger.primary.default.so
@@ -1391,7 +1391,7 @@ vendor/lib64/mt6855/libmtkcam_pipeline.so;SYMLINK=vendor/lib64/libmtkcam_pipelin
 vendor/lib64/mt6855/libmtkcam_prerelease.so;SYMLINK=vendor/lib64/libmtkcam_prerelease.so
 vendor/lib64/mt6855/libmtkcam_rsc.so;SYMLINK=vendor/lib64/libmtkcam_rsc.so
 vendor/lib64/mt6855/libmtkcam_scenariorecorder.so;SYMLINK=vendor/lib64/libmtkcam_scenariorecorder.so
--vendor/lib64/mt6855/libmtkcam_stdutils.so;SYMLINK=vendor/lib64/libmtkcam_stdutils.so
+-vendor/lib64/mt6855/libmtkcam_stdutils.so;SYMLINK=vendor/lib64/libmtkcam_stdutils.so;DISABLE_DEPS
 vendor/lib64/mt6855/libmtkcam_streamutils.so;SYMLINK=vendor/lib64/libmtkcam_streamutils.so
 vendor/lib64/mt6855/libmtkcam_synchelper.so;SYMLINK=vendor/lib64/libmtkcam_synchelper.so
 vendor/lib64/mt6855/libmtkcam_sysutils.so;SYMLINK=vendor/lib64/libmtkcam_sysutils.so
@@ -1438,7 +1438,7 @@ vendor/lib64/mt6855/mot_cancunn_s5k4h7_mipi_raw_IdxMgr.so
 vendor/lib64/mt6855/mtk000_mipi_raw_IdxMgr.so;SYMLINK=vendor/lib64/mtk000_mipi_raw_IdxMgr.so
 vendor/lib64/mt6855/mtk000_mipi_raw_tuning.so;SYMLINK=vendor/lib64/mtk000_mipi_raw_tuning.so
 vendor/lib64/mtkcam/mt6855/libmtkcam_streaminfo_plugin-p1stt.so;SYMLINK=vendor/lib64/mtkcam/libmtkcam_streaminfo_plugin-p1stt.so
-vendor/lib64/sensors.moto.so
+vendor/lib64/sensors.moto.so;DISABLE_DEPS
 vendor/lib64/soundfx/libdlbvol.so
 vendor/lib64/soundfx/libswdap.so
 vendor/lib64/soundfx/libswgamedap.so
@@ -1519,14 +1519,14 @@ vendor/lib/egl/libMEOW_gift.so
 vendor/lib/egl/libMEOW_qt.so
 vendor/lib/egl/libMEOW_trace.so
 vendor/lib/egl/mt6855/libEGL_mtk.so;SYMLINK=vendor/lib/egl/libEGL_mtk.so
-vendor/lib/egl/mt6855/libGLESv1_CM_mtk.so;SYMLINK=vendor/lib/egl/libGLESv1_CM_mtk.so
-vendor/lib/egl/mt6855/libGLESv2_mtk.so;SYMLINK=vendor/lib/egl/libGLESv2_mtk.so
+vendor/lib/egl/mt6855/libGLESv1_CM_mtk.so;SYMLINK=vendor/lib/egl/libGLESv1_CM_mtk.so;DISABLE_CHECKELF
+vendor/lib/egl/mt6855/libGLESv2_mtk.so;SYMLINK=vendor/lib/egl/libGLESv2_mtk.so;DISABLE_CHECKELF
 vendor/lib/HEVCSecureVdecCA.so
 vendor/lib/hw/android.hardware.audio@6.0-impl-mediatek.so
 vendor/lib/hw/android.hardware.audio@7.0-impl-mediatek.so
 vendor/lib/hw/android.hardware.bluetooth@1.1-impl-mediatek.so
 vendor/lib/hw/android.hardware.boot@1.0-impl-1.2-mtkimpl.so
-vendor/lib/hw/audio.primary.mediatek.so;SYMLINK=vendor/lib/hw/audio.primary.mt6855.so
+vendor/lib/hw/audio.primary.mediatek.so;SYMLINK=vendor/lib/hw/audio.primary.mt6855.so;DISABLE_DEPS
 vendor/lib/hw/audio.r_submix.mediatek.so;SYMLINK=vendor/lib/hw/audio.r_submix.mt6855.so
 vendor/lib/hw/displaypanel.default.so
 vendor/lib/hw/motorola.hardware.camera.imgtuner@2.0-impl.so
@@ -1534,8 +1534,8 @@ vendor/lib/hw/mt6855/android.hardware.graphics.mapper@4.0-impl-mediatek.so;SYMLI
 vendor/lib/hw/mt6855/gralloc.rogue.so;SYMLINK=vendor/lib/hw/gralloc.rogue.so;DISABLE_CHECKELF
 vendor/lib/hw/mt6855/vendor.mediatek.hardware.camera.atms@1.0-impl.so;SYMLINK=vendor/lib/hw/vendor.mediatek.hardware.camera.atms@1.0-impl.so
 vendor/lib/hw/mt6855/vendor.mediatek.hardware.camera.bgservice@1.1-impl.so;SYMLINK=vendor/lib/hw/vendor.mediatek.hardware.camera.bgservice@1.1-impl.so
-vendor/lib/hw/mt6855/vendor.mediatek.hardware.pq@2.15-impl.so;SYMLINK=vendor/lib/hw/vendor.mediatek.hardware.pq@2.15-impl.so
-vendor/lib/hw/mt6855/vulkan.mtk.so;SYMLINK=vendor/lib/hw/vulkan.mtk.so
+vendor/lib/hw/mt6855/vendor.mediatek.hardware.pq@2.15-impl.so;SYMLINK=vendor/lib/hw/vendor.mediatek.hardware.pq@2.15-impl.so;DISABLE_DEPS
+vendor/lib/hw/mt6855/vulkan.mtk.so;SYMLINK=vendor/lib/hw/vulkan.mtk.so;DISABLE_CHECKELF
 vendor/lib/hw/sound_trigger.primary.default.so
 vendor/lib/hw/vendor.mediatek.hardware.bluetooth.audio@2.2-impl.so
 vendor/lib/hw/vendor.mediatek.hardware.mms@1.6-impl.so
@@ -1748,13 +1748,13 @@ vendor/lib/libgralloc_extra.so
 vendor/lib/libgralloc_metadata.so
 vendor/lib/libgralloctypes_mtk.so
 vendor/lib/libh264dec_customize.so
-vendor/lib/libh264dec_sa.ca7.so
-vendor/lib/libh264dec_sd.ca7.so
-vendor/lib/libh264dec_se.ca7.so
-vendor/lib/libh264enc_sa.ca7.so
+vendor/lib/libh264dec_sa.ca7.so;DISABLE_CHECKELF
+vendor/lib/libh264dec_sd.ca7.so;DISABLE_CHECKELF
+vendor/lib/libh264dec_se.ca7.so;DISABLE_CHECKELF
+vendor/lib/libh264enc_sa.ca7.so;DISABLE_CHECKELF
 vendor/lib/libhdrvideo.so
-vendor/lib/libHEVCdec_sa.ca7.android.so
-vendor/lib/libhevce_sb.ca7.android.so
+vendor/lib/libHEVCdec_sa.ca7.android.so;DISABLE_CHECKELF
+vendor/lib/libhevce_sb.ca7.android.so;DISABLE_CHECKELF
 vendor/lib/libicd_decoder.so
 vendor/lib/lib_iir.so
 vendor/lib/libimgsensorca.so
@@ -1773,8 +1773,8 @@ vendor/lib/libmml.so
 vendor/lib/libmmprofile.so
 vendor/lib/libmnetlink_v104.so
 vendor/lib/libmp3dec_mtk.so
-vendor/lib/libmp4enc_sa.ca7.so
-vendor/lib/libmp4enc_xa.ca7.so
+vendor/lib/libmp4enc_sa.ca7.so;DISABLE_CHECKELF
+vendor/lib/libmp4enc_xa.ca7.so;DISABLE_CHECKELF
 vendor/lib/libmsbc_mtk.so
 vendor/lib/libMtkAinrEnh.so
 vendor/lib/libmtkares.so
@@ -1848,17 +1848,17 @@ vendor/lib/libvcodec_oal.so;DISABLE_CHECKELF
 vendor/lib/libvcodec_utility_plat.mt6789.so
 vendor/lib/libvcodec_utility_plat.mt6855.so
 vendor/lib/libvcodec_utility_plat.mt6879.so
-vendor/lib/libvp8dec_sa.ca7.so
-vendor/lib/libvp8enc_sa.ca7.so
-vendor/lib/libvp9dec_sa.ca7.so
+vendor/lib/libvp8dec_sa.ca7.so;DISABLE_CHECKELF
+vendor/lib/libvp8enc_sa.ca7.so;DISABLE_CHECKELF
+vendor/lib/libvp9dec_sa.ca7.so;DISABLE_CHECKELF
 vendor/lib/libvpu5.so
 vendor/lib/libvpud_vcodec.so
 vendor/lib/meta_wifi_data.so
 vendor/lib/motorola.hardware.camera.imgtuner@1.0.so
 vendor/lib/motorola.hardware.camera.imgtuner@2.0.so
 vendor/lib/mt6855/lib3a.ae.core.so;SYMLINK=vendor/lib/lib3a.ae.core.so
-vendor/lib/mt6855/lib3a.ae.so;SYMLINK=vendor/lib/lib3a.ae.so
-vendor/lib/mt6855/lib3a.awb.core.so;SYMLINK=vendor/lib/lib3a.awb.core.so
+vendor/lib/mt6855/lib3a.ae.so;SYMLINK=vendor/lib/lib3a.ae.so;DISABLE_CHECKELF
+vendor/lib/mt6855/lib3a.awb.core.so;SYMLINK=vendor/lib/lib3a.awb.core.so;DISABLE_CHECKELF
 vendor/lib/mt6855/lib3a.log.so;SYMLINK=vendor/lib/lib3a.log.so
 vendor/lib/mt6855/libaiawb_moon_model.so;SYMLINK=vendor/lib/libaiawb_moon_model.so
 vendor/lib/mt6855/libaiawb_sun_model.so;SYMLINK=vendor/lib/libaiawb_sun_model.so
@@ -1889,7 +1889,7 @@ vendor/lib/mt6855/libCamera_mtk000mipiraw_Video_4k.so;SYMLINK=vendor/lib/libCame
 vendor/lib/mt6855/libcam.hal3a.log.so;SYMLINK=vendor/lib/libcam.hal3a.log.so
 vendor/lib/mt6855/libcam.halsensor.hwintegration.so;SYMLINK=vendor/lib/libcam.halsensor.hwintegration.so
 -vendor/lib/mt6855/libdpframework.so;SYMLINK=vendor/lib/libdpframework.so
-vendor/lib/mt6855/libgpudataproducer.so;SYMLINK=vendor/lib/libgpudataproducer.so
+vendor/lib/mt6855/libgpudataproducer.so;SYMLINK=vendor/lib/libgpudataproducer.so;DISABLE_CHECKELF
 # 22:53 8/26/26 libIMGegl.so >> added ;DISABLE_CHECKELF
 vendor/lib/mt6855/libIMGegl.so;SYMLINK=vendor/lib/libIMGegl.so;DISABLE_CHECKELF
 vendor/lib/mt6855/libmpvr.so;SYMLINK=vendor/lib/libmpvr.so
@@ -1898,7 +1898,7 @@ vendor/lib/mt6855/libmtkcam_debugutils.so;SYMLINK=vendor/lib/libmtkcam_debugutil
 vendor/lib/mt6855/libmtkcam.eventcallback.so;SYMLINK=vendor/lib/libmtkcam.eventcallback.so
 vendor/lib/mt6855/libmtkcam_metadata.so;SYMLINK=vendor/lib/libmtkcam_metadata.so
 vendor/lib/mt6855/libmtkcam_modulehelper.so;SYMLINK=vendor/lib/libmtkcam_modulehelper.so
--vendor/lib/mt6855/libmtkcam_stdutils.so;SYMLINK=vendor/lib/libmtkcam_stdutils.so
+-vendor/lib/mt6855/libmtkcam_stdutils.so;SYMLINK=vendor/lib/libmtkcam_stdutils.so;DISABLE_DEPS
 vendor/lib/mt6855/libmtkcam_sysutils.so;SYMLINK=vendor/lib/libmtkcam_sysutils.so
 vendor/lib/mt6855/libmtkcam_tuning_utils.so;SYMLINK=vendor/lib/libmtkcam_tuning_utils.so
 vendor/lib/mt6855/libmtkcam_ulog.so;SYMLINK=vendor/lib/libmtkcam_ulog.so
@@ -2015,7 +2015,7 @@ vendor/etc/vintf/manifest/android.hardware.security.keymint-service.trustonic.xm
 vendor/etc/vintf/manifest/android.hardware.security.secureclock-service.trustonic.xml:vendor/etc/vintf/manifest/manifest_android.hardware.security.secureclock-service.trustonic.xml
 vendor/etc/vintf/manifest/android.hardware.security.sharedsecret-service.trustonic.xml:vendor/etc/vintf/manifest/manifest_android.hardware.security.sharedsecret-service.trustonic.xml
 # Motorola Keystack - Vendor
-vendor/bin/hw/android.hardware.gatekeeper@1.0-service
+# vendor/bin/hw/android.hardware.gatekeeper@1.0-service
 # Further ceding ground to ASOP >> vendor/etc/init/android.hardware.gatekeeper@1.0-service.rc
 # AOSP Provided >> vendor/lib/android.hardware.gatekeeper@1.0.so
 vendor/lib/hw/android.hardware.gatekeeper@1.0-impl.so
@@ -2043,7 +2043,7 @@ vendor/lib64/vendor.trustonic.tee.tui@1.0.so
 # vendor/etc/vintf/manifest/android.hardware.usb@1.2-service-mediatekv2.xml
 # vendor/bin/hw/android.hardware.usb@1.2-service-mediatekv2
 # vendor/etc/init/android.hardware.usb@1.2-service-mediatekv2.rc
-vendor/bin/init.mmi.usb.sh
+# vendor/bin/init.mmi.usb.sh
 
 # Required USB HIDL Shared Libraries
 # vendor/lib64/android.hardware.usb@1.0.so
@@ -2053,9 +2053,14 @@ vendor/bin/init.mmi.usb.sh
 # vendor/lib64/android.hardware.usb.gadget@1.0.so
 # vendor/lib64/android.hardware.usb.gadget@1.1.so
 
+vendor/lib64/libwifi-hal.so:vendor/lib64/libwifi-hal-mtk.so;FIX_SONAME
+
 # Hardware Permissions
 vendor/etc/permissions/android.hardware.usb.host.xml
 vendor/etc/permissions/android.hardware.usb.accessory.xml
+
+# 9/13/26 23:43 > Added Missing init.mmi.usb.configfs.rc
+# 9/20/26 18:43 > vendor/etc/init/hw/init.mmi.usb.configfs.rc
 
 # Graphics - Fire the Stack Up
 # vendor/bin/hw/android.hardware.graphics.composer@2.1-service
