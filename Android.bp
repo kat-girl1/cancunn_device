@@ -6,3 +6,17 @@ soong_namespace {
         "hardware/mediatek",
     ],
 }
+
+cc_library_shared {
+    name: "ril_no_tbi_test",
+    srcs: ["ril_no_tbi_test.c"],
+    vendor: true,
+    compile_multilib: "64",
+}
+
+cc_library_shared {
+    name: "ril_free_trace",
+    srcs: ["ril_free_trace.c"],
+    vendor: true,
+    compile_multilib: "64",
+}

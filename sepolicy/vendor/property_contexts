@@ -1,7 +1,11 @@
 # ==================================
 # Kat_Nekosby Was Here!
 # 09/06/2026 23:14 > Created, added # FPS and # Motorola
+# 09/27/2026 19:33 > Added # Camera
 # ==================================
+
+# Camera
+vendor.mot_ota_tuning.valid       u:object_r:vendor_mot_camera_prop:s0
 
 # FPS
 vendor.hw\.fingerprint.status    u:object_r:vendor_mot_prop:s0

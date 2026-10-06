@@ -1,1 +1,3 @@
-
+# system.prop — Radio  
+vendor.rild.libargs=-d /dev/ttyC0  
+vendor.rild.libpath=mtk-ril.so

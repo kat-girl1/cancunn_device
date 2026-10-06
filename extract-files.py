@@ -8,6 +8,17 @@
 # 09/19/26 15:34 > Removed from libutils-v32 'vendor/lib64/hw/mt6855/android.hardware.camera.provider@2.6-impl-mediatek.so',
 # 09/19/26 19:03 > Removed Sensors from libshim_sensors.so fixup
 # 09/19/26 21:08 > Added new sensor fixup
+# 09/23/26 22:53 > Added libutils-v32 to mtkfusionrild (match Evolution-X cancunf)
+# 09/26/26 19:42 > Removed replace libutils with libutils-v32 from 5 fixups
+# 09/26/26 21:39 > Testing libutils-v34 for PQ
+# 09/26/26 22:45 > Bring back v32 fixes
+# 09/27/26 16:46 > Try libutils-v34 for PQ again, replaced libsensorndkbridge.so to android.hardware.sensors@1.0-convert-shared.so
+# 09/28/26 22:00 > Disable libutils fixup
+# 09/28/26 23:13 > Restore libutils fixup to -v31
+# 09/28/26 23:49 > Set Everything to libutils-v31? Cause why the fuck not?!
+# 09/29/26 19:12 > The build used to boot to system when everything was v32
+# 09/29/26 23:20 > Comment out ril v32 fixup. Try for boot!
+# 10/03/26 00:41 > mtkfuionrild needs v32 fixup in A16, not 14-15
 # SPDX-FileCopyrightText: 2024 The LineageOS Project
 # SPDX-License-Identifier: Apache-2.0
 #
@@ -273,17 +284,25 @@ blob_fixups: blob_fixups_user_type = {
 
 
     #
-    # Sensors
+    # Sensors / camera compatibility
     #
-    'vendor/lib64/sensors.moto.so':
+    (
+        # 'vendor/lib64/hw/mt6855/android.hardware.camera.provider@2.6-impl-mediatek.so',
+        # 'vendor/lib64/mt6855/libmtkcam_stdutils.so',
+        'vendor/lib64/sensors.moto.so',
+    ):
         blob_fixup()
         .replace_needed('libutils.so', 'libutils-v32.so'),
+        # .add_needed('libbase_shim.so'),
 
     (
         'vendor/bin/mnld',
         'vendor/lib64/hw/android.hardware.sensors@2.X-subhal-mediatek.so',
-         'vendor/lib64/mt6855/libcam.utils.sensorprovider.so'): blob_fixup()
+        'vendor/lib64/mt6855/libcam.utils.sensorprovider.so',
+    ):
+        blob_fixup()
         .add_needed('android.hardware.sensors@1.0-convert-shared.so'),
+
 
     #
     # system_ext source library
@@ -377,14 +396,23 @@ blob_fixups: blob_fixups_user_type = {
 
 
     #
-    # MTK PQ / camera compatibility
+    # MTKFUSIONRILD
+    #
+    # 'vendor/bin/hw/mtkfusionrild':
+    #     blob_fixup()
+    #     .add_needed('libutils-v32.so'),
+
+
+    #
+    # MTK PQ compatibility
     #
     (
-        'vendor/lib64/hw/mt6855/vendor.mediatek.hardware.pq@2.15-impl.so',
         'vendor/lib64/mt6855/libmtkcam_stdutils.so',
-    ):
-        blob_fixup()
-        .replace_needed('libutils.so', 'libutils-v32.so'),
+        'vendor/lib64/hw/mt6855/vendor.mediatek.hardware.pq@2.15-impl.so',
+    ):        
+            blob_fixup()
+            # .replace_needed('libsensorndkbridge.so', 'android.hardware.sensors@1.0-convert-shared.so')
+            .replace_needed('libutils.so', 'libutils-v32.so'),
 
 }  # fmt: skip
 
@@ -410,3 +438,4 @@ if __name__ == '__main__':
 
     utils = ExtractUtils.device(module)
     utils.run()
+

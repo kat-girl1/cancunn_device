@@ -11,24 +11,52 @@
  *
  * 09/12/26 22:46
  * Changed to python extraction > relocated sources to ~/android/prebuilts
+ *
+ * 09/26/26 17:52 > Resurrected this file
+ * 09/26/26 21:47 > Created libutils-v34
+ * 09/27/26 17:07 > Added vendor_available: true, to both libraries
+ * 09/27/26 18:00 > Removed vendor_available nonsense from both
+ * 09/28/26 23:11 > changed libutils-v34 to -v31 (inline with stock)
+ * 09/29/26 19:10 > But everythin worked when it was all libutils-v32
  */
-
 
 cc_prebuilt_library_shared {
     name: "libutils-v32",
+    vendor: true,
+    compile_multilib: "both",
+    check_elf_files: false,
+
+    arch: {
+        arm: {
+            srcs: [
+                "v32/arm64/arch-arm-armv8-a/shared/vndk-sp/libutils.so",
+            ],
+        },
+        arm64: {
+            srcs: [
+                "v32/arm64/arch-arm64-armv8-a/shared/vndk-sp/libutils.so",
+            ],
+        },
+    },
+}
+
+/*
+cc_prebuilt_library_shared {
+    name: "libutils-v31",
     vendor: true,
     check_elf_files: false,
 
     arch: {
         arm: {
             srcs: [
-                "../../../../prebuilts/vndk/v32/arm64/arch-arm-armv8-a/shared/vndk-sp/libutils.so",
+                "v31/arm/arch-arm-armv7-a-neon/shared/vndk-sp/libutils.so",
             ],
         },
         arm64: {
             srcs: [
-                "../../../../prebuilts/vndk/v32/arm64/arch-arm64-armv8-a/shared/vndk-sp/libutils.so",
+                "v31/arm64/arch-arm64-armv8-a/shared/vndk-sp/libutils.so",
             ],
         },
-    },
+    },  
 }
+*/

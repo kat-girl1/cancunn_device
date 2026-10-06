@@ -408,6 +408,10 @@ PRODUCT_PACKAGES += \
 # RIL?
 BOARD_PROVIDES_LIBRIL := true
 
+PRODUCT_PACKAGES += \
+	ril_no_tbi_test \
+	ril_free_trace
+
 # Radio
 PRODUCT_PACKAGES += \
     android.hardware.radio.config@1.3.vendor \
@@ -420,6 +424,8 @@ PRODUCT_PACKAGES += \
     init.mmi.chipset.rc \
     init.mmi.overlay.rc \
     init.mmi.rc \
+    init_connectivity.rc \
+    init.connectivity.common.rc \
     init.modem.rc \
     init.mt6855.rc \
     init.mt6855.usb.rc \
@@ -529,8 +535,9 @@ PRODUCT_PACKAGES += \
 
 # Not found in cancunn stock-files
 PRODUCT_PACKAGES += \
-	libutils-v32
-#     libstagefright_foundation-v33 \
+	libutils-v32 \
+	libutils-v31
+	# libstagefright_foundation-v33 \
 
 PRODUCT_PACKAGES += \
     libui_shim

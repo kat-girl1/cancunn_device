@@ -3,9 +3,17 @@
 # Cancunn Vendor Sepolicy
 # ==================================
 
+# Camera
+/data/vendor/misc/imager(/.*)?    u:object_r:vendor_imager_data_file:s0
+/data/vendor/misc/imager          u:object_r:vendor_camera_data_file:s0
+/data/vendor/camera(/.*)?         u:object_r:vendor_camera_data_file:s0
+/mnt/vendor/persist/camera(/.*)?    u:object_r:vendor_persist_camera_file:s0
+/data/vendor/misc/imager/metadata(/.*)?    u:object_r:vendor_imager_metadata_file:s0
+
 # Dolby
 /data/vendor/dolby(/.*)?    u:object_r:vendor_data_file:s0
 /vendor/bin/hw/vendor\.dolby\.hardware\.dms\@2\.0-service    u:object_r:hal_dms_default_exec:s0
 
 # Lights
 /vendor/bin/hw/android\.hardware\.lights-service\.cancunn    u:object_r:hal_light_default_exec:s0
+

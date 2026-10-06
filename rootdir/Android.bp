@@ -44,6 +44,7 @@ prebuilt_etc {
 prebuilt_etc {
     name: "init.modem.rc",
     src: "etc/init.modem.rc",
+    sub_dir: "init/hw",
     vendor: true,
 }
 
