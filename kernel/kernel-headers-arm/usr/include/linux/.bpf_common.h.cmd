@@ -1,0 +1,1 @@
+cmd_usr/include/linux/bpf_common.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/bpf_common.h usr/include/linux/bpf_common.h

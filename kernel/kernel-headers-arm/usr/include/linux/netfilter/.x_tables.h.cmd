@@ -1,0 +1,1 @@
+cmd_usr/include/linux/netfilter/x_tables.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/netfilter/x_tables.h usr/include/linux/netfilter/x_tables.h

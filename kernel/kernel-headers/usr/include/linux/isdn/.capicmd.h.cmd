@@ -1,0 +1,1 @@
+cmd_usr/include/linux/isdn/capicmd.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/isdn/capicmd.h usr/include/linux/isdn/capicmd.h

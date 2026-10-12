@@ -1,0 +1,1 @@
+cmd_usr/include/linux/qemu_fw_cfg.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/qemu_fw_cfg.h usr/include/linux/qemu_fw_cfg.h

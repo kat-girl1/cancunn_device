@@ -1,0 +1,1 @@
+cmd_usr/include/linux/smiapp.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/smiapp.h usr/include/linux/smiapp.h

@@ -1,0 +1,1 @@
+cmd_usr/include/linux/coresight-stm.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/coresight-stm.h usr/include/linux/coresight-stm.h

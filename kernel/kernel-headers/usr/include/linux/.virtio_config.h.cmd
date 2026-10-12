@@ -1,0 +1,1 @@
+cmd_usr/include/linux/virtio_config.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/virtio_config.h usr/include/linux/virtio_config.h

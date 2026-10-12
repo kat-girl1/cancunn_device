@@ -13,13 +13,10 @@ vendor/lib64/libaedv.so
 # Audio
 
 vendor/bin/audiocmdservice_atci
-vendor/bin/hw/vendor.dolby.hardware.dms@2.0-service
 vendor/bin/mt6660_calibration
 vendor/bin/rt5512_calibration
 vendor/etc/ap_gain.bin
 vendor/etc/ap_gain_mmul.bin
-vendor/etc/apdb/APDB_MT6855___W2341
-vendor/etc/apdb/APDB_MT6855___W2341_ENUM
 vendor/etc/aualgo/aualgo_comp_azpp.conf
 vendor/etc/audio_device.xml
 vendor/etc/audio_effects.xml
@@ -230,7 +227,6 @@ vendor/lib64/libspeechparser_vendor.so
 vendor/lib64/soundfx/libdlbvol.so
 vendor/lib64/soundfx/libswdap.so
 vendor/lib64/soundfx/libswgamedap.so
-vendor/lib64/vendor.dolby.hardware.dms@2.0-impl.so
 vendor/lib64/vendor.dolby.hardware.dms@2.0.so
 vendor/lib64/vendor.mediatek.hardware.audio@6.1.so
 vendor/lib64/vendor.mediatek.hardware.audio@7.1.so
@@ -269,7 +265,6 @@ vendor/lib64/vendor.mediatek.hardware.bluetooth.audio@2.2.so
 
 -vendor/lib64/mt6855/libmtkcam_imem.so;SYMLINK=vendor/lib64/libmtkcam_imem.so
 vendor/bin/hw/com.motorola.hardware.display.panel@1.2-service
-vendor/bin/hw/motorola.hardware.camera.imgtuner@2.0-service
 vendor/bin/hw/mt6855/camerahalserver;SYMLINK=vendor/bin/hw/camerahalserver
 vendor/bin/mt6855/jpegtool;SYMLINK=vendor/bin/jpegtool
 vendor/etc/AbnormalDisplayLog_dynamic.xml
@@ -277,7 +272,6 @@ vendor/etc/dual_golden_depth.bin
 vendor/etc/tetras/portrait_repair_composite.model
 vendor/lib/com.motorola.hardware.display.panel@1.0.so
 vendor/lib/hw/displaypanel.default.so
-vendor/lib/hw/motorola.hardware.camera.imgtuner@2.0-impl.so
 vendor/lib/hw/mt6855/vendor.mediatek.hardware.camera.atms@1.0-impl.so;SYMLINK=vendor/lib/hw/vendor.mediatek.hardware.camera.atms@1.0-impl.so
 vendor/lib/hw/mt6855/vendor.mediatek.hardware.camera.bgservice@1.1-impl.so;SYMLINK=vendor/lib/hw/vendor.mediatek.hardware.camera.bgservice@1.1-impl.so
 vendor/lib/libcamalgo.utility.so
@@ -423,8 +417,6 @@ vendor/lib/libCamera_motcancunns5k4h7mipiraw_Zoom_Preview_8X.so
 vendor/lib/libimgsensorca.so
 vendor/lib/libispcameraca.so
 vendor/lib/libMtkAinrEnh.so
-vendor/lib/motorola.hardware.camera.imgtuner@1.0.so
-vendor/lib/motorola.hardware.camera.imgtuner@2.0.so
 vendor/lib/mt6855/lib3a.ae.core.so;SYMLINK=vendor/lib/lib3a.ae.core.so
 vendor/lib/mt6855/lib3a.ae.so;SYMLINK=vendor/lib/lib3a.ae.so;DISABLE_CHECKELF
 vendor/lib/mt6855/lib3a.awb.core.so;SYMLINK=vendor/lib/lib3a.awb.core.so;DISABLE_CHECKELF
@@ -477,7 +469,6 @@ vendor/lib64/com.motorola.hardware.display.panel@1.0.so
 vendor/lib64/com.motorola.hardware.display.panel@1.1.so
 vendor/lib64/com.motorola.hardware.display.panel@1.2.so
 vendor/lib64/hw/displaypanel.default.so
-vendor/lib64/hw/motorola.hardware.camera.imgtuner@2.0-impl.so
 vendor/lib64/hw/mt6855/android.hardware.camera.provider@2.6-impl-mediatek.so;SYMLINK=vendor/lib64/hw/android.hardware.camera.provider@2.6-impl-mediatek.so;DISABLE_DEPS
 vendor/lib64/hw/mt6855/vendor.mediatek.hardware.camera.atms@1.0-impl.so;SYMLINK=vendor/lib64/hw/vendor.mediatek.hardware.camera.atms@1.0-impl.so
 vendor/lib64/hw/mt6855/vendor.mediatek.hardware.camera.bgservice@1.1-impl.so;SYMLINK=vendor/lib64/hw/vendor.mediatek.hardware.camera.bgservice@1.1-impl.so
@@ -653,8 +644,6 @@ vendor/lib64/libmtkisp_metadata.so
 vendor/lib64/libmtkisp_metadata_v2.so
 vendor/lib64/libportrait_repair_ppl3_ocl.so
 vendor/lib64/libundistort_impl.so
-vendor/lib64/motorola.hardware.camera.imgtuner@1.0.so
-vendor/lib64/motorola.hardware.camera.imgtuner@2.0.so
 vendor/lib64/mt6855/lib3a.ae.core.so;SYMLINK=vendor/lib64/lib3a.ae.core.so
 vendor/lib64/mt6855/lib3a.ae.so;SYMLINK=vendor/lib64/lib3a.ae.so
 vendor/lib64/mt6855/lib3a.ae.stat.so;SYMLINK=vendor/lib64/lib3a.ae.stat.so
@@ -861,7 +850,7 @@ vendor/lib64/vendor.mediatek.hardware.camera.security@1.0.so
 
 # Connectivity
 
-vendor/bin/atcid
+# vendor/bin/atcid
 vendor/bin/bip_ap
 vendor/bin/conninfra_loader
 vendor/bin/hw/tetheroffloadservice
@@ -977,7 +966,7 @@ product/etc/filter-system-apps/filter-EuiccGoogle.xml
 
 vendor/bin/fpc_tee_test
 vendor/bin/hw/android.hardware.biometrics.fingerprint@2.1-goodixservice
-vendor/bin/hw/android.hardware.biometrics.fingerprint@2.1-service-fpc
+vendor/bin/hw/android.hardware.biometrics.fingerprint@2.1-service-fpc;DISABLE_CHECKELF
 vendor/bin/hw/android.hardware.security.keymint-service.trustonic
 vendor/bin/hw/fpc_ident
 vendor/bin/hw/goodix_ident
@@ -1000,7 +989,7 @@ vendor/lib64/hw/vendor.mediatek.hardware.keymaster_attestation@1.1-impl.so
 vendor/lib64/libfpc.sensortest.hal.so
 vendor/lib64/libgf_ca.so
 vendor/lib64/libgf_hal.so
-vendor/lib64/libgoodixhwfingerprint.so
+vendor/lib64/libgoodixhwfingerprint.so;DISABLE_CHECKELF
 vendor/lib64/libhfmanager.so
 vendor/lib64/libhfmanagerwrapper.so
 vendor/lib64/vendor.goodix.hardware.biometrics.fingerprint@3.0.so
@@ -1011,6 +1000,7 @@ vendor/lib64/vendor.trustonic.alps.alps_device@1.1.so
 vendor/lib64/vendor.trustonic.tee.tui@1.0.so
 vendor/lib64/vendor.trustonic.tee@1.0.so
 vendor/lib64/vendor.trustonic.tee@1.1.so
+# vendor/lib64/com.motorola.hardware.biometric.fingerprint@1.0.so
 
 # Firmware
 
@@ -1018,8 +1008,6 @@ vendor/bin/init.insmod.sh
 vendor/etc/default_pd_calibration.bin
 vendor/etc/init.insmod.mt6855.cfg
 vendor/firmware/aw86006.prog
-vendor/firmware/aw862x_haptic.bin
-vendor/firmware/aw862xx_haptic.bin
 vendor/firmware/aw869x_haptic.bin
 vendor/firmware/aw869x_rtp.bin
 vendor/firmware/aw869x_rtp_Argo_Navis.bin
@@ -1073,11 +1061,6 @@ vendor/firmware/chipone_firmware.bin
 vendor/firmware/cps4038.bin
 vendor/firmware/fm_cust.cfg
 vendor/firmware/focaltech_ts_fw_djn.bin
-vendor/firmware/haptic_nv_rtp.bin
-vendor/firmware/haptic_nv_rtp_autosin.bin
-vendor/firmware/haptic_nv_rtp_lighthouse.bin
-vendor/firmware/haptic_nv_rtp_osc_24K_5s.bin
-vendor/firmware/haptic_nv_rtp_silk.bin
 vendor/firmware/ILITEK_FW
 vendor/firmware/ILITEK_FW_7807
 vendor/firmware/mt6627_fm_v1_coeff.bin
@@ -1378,7 +1361,6 @@ vendor/lib/libh264dec_customize.so
 vendor/lib/libh264dec_sa.ca7.so;DISABLE_CHECKELF
 vendor/lib/libh264dec_sd.ca7.so;DISABLE_CHECKELF
 vendor/lib/libh264dec_se.ca7.so;DISABLE_CHECKELF
-vendor/lib/libh264enc_sa.ca7.so;DISABLE_CHECKELF
 vendor/lib/libhdrvideo.so
 vendor/lib/libHEVCdec_sa.ca7.android.so;DISABLE_CHECKELF
 vendor/lib/libhevce_sb.ca7.android.so;DISABLE_CHECKELF
@@ -1386,7 +1368,6 @@ vendor/lib/libjpeg-alpha-oal_vendor.so
 vendor/lib/libjpeg-alpha_vendor.so
 vendor/lib/libmp3dec_mtk.so
 vendor/lib/libmp4enc_sa.ca7.so;DISABLE_CHECKELF
-vendor/lib/libmp4enc_xa.ca7.so;DISABLE_CHECKELF
 vendor/lib/libMtkOmxAlacDec.so
 vendor/lib/libMtkOmxApeDec.so
 vendor/lib/libMtkOmxCore.so
@@ -1598,7 +1579,7 @@ vendor/etc/init/android.hardware.neuralnetworks-shim-service-mtk.rc
 vendor/etc/init/android.hardware.secure_element@1.2-service-mediatek.rc
 vendor/etc/init/android.hardware.security.keymint-service.trustonic.rc
 vendor/etc/init/android.hardware.wifi@1.0-service-lazy.rc
-vendor/etc/init/atcid.rc
+# vendor/etc/init/atcid.rc
 vendor/etc/init/audiocmdservice_atci.rc
 vendor/etc/init/bootperf.rc
 vendor/etc/init/camerahalserver.rc
@@ -1622,7 +1603,6 @@ vendor/etc/init/ipsec_mon.rc
 vendor/etc/init/lbs_hidl_service.rc
 vendor/etc/init/lights-mtk-default.rc
 vendor/etc/init/memtrack-mediatek.rc
-vendor/etc/init/motorola.hardware.camera.imgtuner@2.0-service.rc
 vendor/etc/init/motorola.hardware.mtk.fm.service.rc
 vendor/etc/init/motorola.hardware.sensorscalibrate@1.0-service.rc
 vendor/etc/init/motorola.hardware.vibrator@1.0-service.rc
@@ -1640,7 +1620,6 @@ vendor/etc/init/tee.rc
 vendor/etc/init/tetheroffloadservice.rc
 vendor/etc/init/trustonic.rc
 vendor/etc/init/v3avpud.rc
-vendor/etc/init/vendor.dolby.hardware.dms@2.0-service.rc
 vendor/etc/init/vendor.dolby.media.c2@1.0-service.rc
 vendor/etc/init/vendor.mediatek.hardware.keymaster_attestation@1.1-service.rc
 vendor/etc/init/vendor.mediatek.hardware.mmagent@1.1-service.rc
@@ -1653,6 +1632,8 @@ vendor/etc/init/vendor.mmi.cxp.rc
 vendor/etc/init/vendor.trustonic.tee@1.1-service.rc
 vendor/etc/init/vibrator-mtk-default.rc
 vendor/etc/init/wlan_assistant.rc
+vendor/lib/libdmshal.so
+vendor/lib64/libdmshal.so
 
 # Permissions / Framework
 
@@ -1667,7 +1648,6 @@ product/etc/enable-disable-packages/enable-disable-com.oem.euiccpartnerapp.overl
 product/etc/enable-disable-packages/enable-disable-com.oem.euiccpartnerapp.overlay.na.xml
 product/etc/enable-disable-packages/enable-disable-com.oem.euiccpartnerapp.overlay.retca.xml
 product/etc/enable-disable-packages/enable-disable-com.oem.euiccpartnerapp.overlay.tmo.xml
-product/etc/enable-disable-packages/enable-disable-com.oem.euiccpartnerapp.overlay.usc.xml
 product/etc/enable-disable-packages/enable-disable-com.oem.euiccpartnerapp.overlay.vzw.xml
 product/etc/permissions/android.hardware.telephony.euicc.xml
 product/etc/permissions/privapp-permissions-com.google.android.euicc.xml
@@ -1706,7 +1686,7 @@ vendor/etc/permissions/motorola-hardware-sensorscalibrate.xml
 
 # Motorola / Framework
 
- product/priv-app/MotoActions/MotoActions.apk
+product/priv-app/MotoActions/MotoActions.apk
 vendor/bin/chipinfo
 vendor/bin/hardware_revisions.sh
 vendor/bin/init.mmi.block_perm.sh
@@ -1733,8 +1713,7 @@ vendor/etc/mpe.conf
 vendor/etc/slp_conf
 vendor/etc/SwadCalib.bin
 vendor/etc/SwadParamList.txt
-vendor/lib/hw/android.hardware.boot@1.0-impl-1.2-mtkimpl.so
-vendor/lib/libadropbox.so
+# 10/11/26 00:28 > vendor/lib/hw/android.hardware.boot@1.0-impl-1.2-mtkimpl.so
 vendor/lib/libcapctrl.so
 vendor/lib/libcmdl.so
 vendor/lib/libcmdl_ndk.mtk.vndk.so
@@ -1779,7 +1758,7 @@ vendor/lib/mt6855/libnir_neon_driver.so;SYMLINK=vendor/lib/libnir_neon_driver.so
 vendor/lib/mt6855/libPVRMtkutils.so;SYMLINK=vendor/lib/libPVRMtkutils.so
 vendor/lib/mt6855/libPVRScopeServices.so;SYMLINK=vendor/lib/libPVRScopeServices.so
 vendor/lib/mt6855/libufwriter.so;SYMLINK=vendor/lib/libufwriter.so
-vendor/lib64/hw/android.hardware.boot@1.0-impl-1.2-mtkimpl.so
+# 10/11/26 00:29 > vendor/lib64/hw/android.hardware.boot@1.0-impl-1.2-mtkimpl.so
 vendor/lib64/libadropbox.so
 vendor/lib64/libArcNetMtk.so
 vendor/lib64/libBasicModule.so
@@ -1846,3 +1825,16 @@ vendor/lib64/mt6855/libnir_neon_driver.so;SYMLINK=vendor/lib64/libnir_neon_drive
 vendor/lib64/mt6855/libPVRMtkutils.so;SYMLINK=vendor/lib64/libPVRMtkutils.so
 vendor/lib64/mt6855/libPVRScopeServices.so;SYMLINK=vendor/lib64/libPVRScopeServices.so
 vendor/lib64/mt6855/libufwriter.so;SYMLINK=vendor/lib64/libufwriter.so
+
+# Android 15 / Retus migration
+vendor/bin/hw/motorola.hardware.camera.imgtuner.aidl-service
+vendor/lib64/motorola.hardware.camera.imgtuner.aidl-V1-ndk_platform.so
+vendor/etc/init/motorola.hardware.camera.imgtuner.aidl-service.rc
+vendor/bin/hw/vendor.dolby.hardware.dms@2.1-service
+vendor/lib/vendor.dolby.dms-V1-ndk_platform.so
+vendor/lib/vendor.dolby.hardware.dms@2.1.so
+vendor/lib64/vendor.dolby.dms-V1-ndk_platform.so
+vendor/lib64/vendor.dolby.hardware.dms@2.1.so
+vendor/etc/init/vendor.dolby.hardware.dms@2.1-service.rc
+vendor/etc/apdb/APDB_MT6855___W2425
+vendor/etc/apdb/APDB_MT6855___W2425_ENUM

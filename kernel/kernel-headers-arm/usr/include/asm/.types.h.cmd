@@ -1,0 +1,1 @@
+cmd_usr/include/asm/types.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/arch/arm/include/uapi/asm/types.h usr/include/asm/types.h

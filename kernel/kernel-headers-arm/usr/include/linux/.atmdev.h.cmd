@@ -1,0 +1,1 @@
+cmd_usr/include/linux/atmdev.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/atmdev.h usr/include/linux/atmdev.h

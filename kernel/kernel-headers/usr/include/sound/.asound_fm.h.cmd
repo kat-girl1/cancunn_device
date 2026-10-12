@@ -1,0 +1,1 @@
+cmd_usr/include/sound/asound_fm.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/sound/asound_fm.h usr/include/sound/asound_fm.h

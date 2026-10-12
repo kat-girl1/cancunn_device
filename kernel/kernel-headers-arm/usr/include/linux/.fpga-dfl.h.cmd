@@ -1,0 +1,1 @@
+cmd_usr/include/linux/fpga-dfl.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/fpga-dfl.h usr/include/linux/fpga-dfl.h

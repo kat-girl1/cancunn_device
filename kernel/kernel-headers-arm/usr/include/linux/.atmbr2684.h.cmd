@@ -1,0 +1,1 @@
+cmd_usr/include/linux/atmbr2684.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/atmbr2684.h usr/include/linux/atmbr2684.h

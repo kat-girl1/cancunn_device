@@ -1,0 +1,1 @@
+cmd_usr/include/linux/nexthop.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/nexthop.h usr/include/linux/nexthop.h

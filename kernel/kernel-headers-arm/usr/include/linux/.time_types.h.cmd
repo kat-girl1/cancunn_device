@@ -1,0 +1,1 @@
+cmd_usr/include/linux/time_types.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/time_types.h usr/include/linux/time_types.h

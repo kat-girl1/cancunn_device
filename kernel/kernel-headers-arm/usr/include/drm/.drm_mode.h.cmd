@@ -1,0 +1,1 @@
+cmd_usr/include/drm/drm_mode.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/drm/drm_mode.h usr/include/drm/drm_mode.h

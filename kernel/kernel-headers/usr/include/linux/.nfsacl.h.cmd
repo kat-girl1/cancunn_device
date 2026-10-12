@@ -1,0 +1,1 @@
+cmd_usr/include/linux/nfsacl.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/nfsacl.h usr/include/linux/nfsacl.h

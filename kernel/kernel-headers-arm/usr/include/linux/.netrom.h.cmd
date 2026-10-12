@@ -1,0 +1,1 @@
+cmd_usr/include/linux/netrom.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/netrom.h usr/include/linux/netrom.h

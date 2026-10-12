@@ -1,0 +1,1 @@
+cmd_usr/include/linux/sync_file.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/sync_file.h usr/include/linux/sync_file.h

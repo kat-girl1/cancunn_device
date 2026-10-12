@@ -1,0 +1,1 @@
+cmd_usr/include/asm/sve_context.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/arch/arm64/include/uapi/asm/sve_context.h usr/include/asm/sve_context.h

@@ -1,0 +1,1 @@
+cmd_usr/include/linux/netfilter/nfnetlink_osf.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/netfilter/nfnetlink_osf.h usr/include/linux/netfilter/nfnetlink_osf.h

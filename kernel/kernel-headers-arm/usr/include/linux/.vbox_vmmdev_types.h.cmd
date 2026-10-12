@@ -1,0 +1,1 @@
+cmd_usr/include/linux/vbox_vmmdev_types.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/vbox_vmmdev_types.h usr/include/linux/vbox_vmmdev_types.h

@@ -1,0 +1,1 @@
+cmd_usr/include/linux/userfaultfd.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/userfaultfd.h usr/include/linux/userfaultfd.h

@@ -1,0 +1,1 @@
+cmd_usr/include/linux/usb/raw_gadget.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/usb/raw_gadget.h usr/include/linux/usb/raw_gadget.h

@@ -1,0 +1,1 @@
+cmd_usr/include/linux/pkt_cls.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/pkt_cls.h usr/include/linux/pkt_cls.h

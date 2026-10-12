@@ -1,0 +1,1 @@
+cmd_usr/include/linux/iio/events.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/iio/events.h usr/include/linux/iio/events.h

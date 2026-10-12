@@ -1,0 +1,1 @@
+cmd_usr/include/scsi/scsi_bsg_fc.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/scsi/scsi_bsg_fc.h usr/include/scsi/scsi_bsg_fc.h

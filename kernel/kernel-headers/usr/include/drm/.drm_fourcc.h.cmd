@@ -1,0 +1,1 @@
+cmd_usr/include/drm/drm_fourcc.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/drm/drm_fourcc.h usr/include/drm/drm_fourcc.h

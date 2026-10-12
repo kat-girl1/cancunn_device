@@ -1,0 +1,1 @@
+cmd_usr/include/linux/sysctl.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/sysctl.h usr/include/linux/sysctl.h

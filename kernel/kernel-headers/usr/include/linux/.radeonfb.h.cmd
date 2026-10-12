@@ -1,0 +1,1 @@
+cmd_usr/include/linux/radeonfb.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/radeonfb.h usr/include/linux/radeonfb.h

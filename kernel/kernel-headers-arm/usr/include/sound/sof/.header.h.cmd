@@ -1,0 +1,1 @@
+cmd_usr/include/sound/sof/header.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/sound/sof/header.h usr/include/sound/sof/header.h

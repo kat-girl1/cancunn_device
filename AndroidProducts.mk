@@ -10,4 +10,4 @@ PRODUCT_MAKEFILES := \
     $(LOCAL_DIR)/aosp_cancunn.mk
 
 COMMON_LUNCH_CHOICES := \
-    aosp_cancunn-ap2a-userdebug
+    aosp_cancunn-bp1a-userdebug

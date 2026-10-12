@@ -1,0 +1,1 @@
+cmd_usr/include/linux/n_r3964.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/n_r3964.h usr/include/linux/n_r3964.h

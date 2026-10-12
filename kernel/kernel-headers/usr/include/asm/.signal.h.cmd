@@ -1,0 +1,1 @@
+cmd_usr/include/asm/signal.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/arch/arm64/include/uapi/asm/signal.h usr/include/asm/signal.h

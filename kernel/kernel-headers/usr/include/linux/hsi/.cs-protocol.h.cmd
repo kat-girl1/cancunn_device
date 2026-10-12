@@ -1,0 +1,1 @@
+cmd_usr/include/linux/hsi/cs-protocol.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/hsi/cs-protocol.h usr/include/linux/hsi/cs-protocol.h

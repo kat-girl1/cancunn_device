@@ -1,0 +1,1 @@
+cmd_usr/include/linux/netfilter/xt_socket.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/netfilter/xt_socket.h usr/include/linux/netfilter/xt_socket.h

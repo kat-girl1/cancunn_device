@@ -1,0 +1,1 @@
+cmd_usr/include/drm/lima_drm.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/drm/lima_drm.h usr/include/drm/lima_drm.h

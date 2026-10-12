@@ -1,0 +1,1 @@
+cmd_usr/include/linux/screen_info.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/screen_info.h usr/include/linux/screen_info.h

@@ -1,11 +1,14 @@
+# Kat Nekosby was here!
+# 10/10/26 23:59 > Commented out MotoFaceUnlock
+
 # Camera
 
-product/priv-app/MotoFaceUnlockArcSoft/lib/arm64/libarcsoft-lib.so
-product/priv-app/MotoFaceUnlockArcSoft/lib/arm64/libarcsoft_faceid.so
+# product/priv-app/MotoFaceUnlockArcSoft/lib/arm64/libarcsoft-lib.so
+# product/priv-app/MotoFaceUnlockArcSoft/lib/arm64/libarcsoft_faceid.so
 system_ext/lib/libarcsoftbase.so
 system_ext/lib64/libarcsoftbase.so
-system_ext/priv-app/CQATest/lib/arm64/libarcsoft_aec_luma_calc_bm.so
-system_ext/priv-app/CQATest/lib/arm64/libarcsoft_aec_luma_calculation.so
+# system_ext/priv-app/CQATest/lib/arm64/libarcsoft_aec_luma_calc_bm.so
+# system_ext/priv-app/CQATest/lib/arm64/libarcsoft_aec_luma_calculation.so
 vendor/etc/arcsoft_calibration_u_dc.bin
 vendor/lib64/arcsoft_portrait_super_night_se_raw.bin
 
@@ -29,7 +32,7 @@ product/etc/CarrierSettings/s21403imsi_3d_2140359.pb
 product/etc/CarrierSettings/s21404imsi_3d_2140423.pb
 product/etc/CarrierSettings/s21404imsi_3d_2140426.pb
 product/etc/CarrierSettings/s21405imsi_3d_214050104.pb
-product/etc/CarrierSettings/s21406imsi_3d_2140606.pb
+# product/etc/CarrierSettings/s21406imsi_3d_2140606.pb
 product/etc/CarrierSettings/s21407imsi_3d_2140759577xxxxx.pb
 product/etc/CarrierSettings/s21407imsi_3d_2140796692xxxxx.pb
 product/etc/CarrierSettings/s21670imsi_3d_21670xx2.pb
@@ -109,8 +112,8 @@ product/etc/CarrierSettings/s26207imsi_3d_2620749.pb
 product/etc/CarrierSettings/s26207imsi_3d_26207500.pb
 product/etc/CarrierSettings/s26207imsi_3d_26207515.pb
 product/etc/CarrierSettings/s26207imsi_3d_26207520.pb
-product/etc/CarrierSettings/s26223imsi_3d_20801156.pb
-product/etc/CarrierSettings/s26223imsi_3d_20801157.pb
+# product/etc/CarrierSettings/s26223imsi_3d_20801156.pb
+# product/etc/CarrierSettings/s26223imsi_3d_20801157.pb
 product/etc/CarrierSettings/s27201imsi_3d_27201110.pb
 product/etc/CarrierSettings/s27211imsi_3d_272110200677368.pb
 product/etc/CarrierSettings/s29340imsi_3d_29340013xxxxxxx.pb
@@ -140,28 +143,28 @@ product/etc/CarrierSettings/s46601imsi_3d_4660116090.pb
 product/etc/CarrierSettings/s46601imsi_3d_4660116091.pb
 product/etc/CarrierSettings/s50502imsi_3d_50502100.pb
 product/etc/CarrierSettings/s50502imsi_3d_505029.pb
-product/etc/CarrierSettings/s732123imsi_3d_73212320xxxxxxx.pb
-product/etc/CarrierSettings/s732123imsi_3d_732123210xxxxxx.pb
-product/etc/CarrierSettings/s732123imsi_3d_732123211xxxxxx.pb
-product/etc/CarrierSettings/s732123imsi_3d_732123212xxxxxx.pb
+# product/etc/CarrierSettings/s732123imsi_3d_73212320xxxxxxx.pb
+# product/etc/CarrierSettings/s732123imsi_3d_732123210xxxxxx.pb
+# product/etc/CarrierSettings/s732123imsi_3d_732123211xxxxxx.pb
+# product/etc/CarrierSettings/s732123imsi_3d_732123212xxxxxx.pb
 product/framework/com.verizon.ims.jar
-product/overlay/folderAssuranceAppTray_google_rcs.apk
-product/overlay/folderMetroAppTray_google_rcs.apk
-product/overlay/folderTmoAppTray_google_rcs.apk
-product/overlay/folderTmoNoSIMAppTray_google_rcs.apk
+# product/overlay/folderAssuranceAppTray_google_rcs.apk
+# product/overlay/folderMetroAppTray_google_rcs.apk
+# product/overlay/folderTmoAppTray_google_rcs.apk
+# product/overlay/folderTmoNoSIMAppTray_google_rcs.apk
 product/priv-app/ImsServiceEntitlement/ImsServiceEntitlement.apk
 system/framework/ims-common.jar
 system/framework/moto-ims-ext.jar
-system/framework/moto-rcsmanager.jar
+# system/framework/moto-rcsmanager.jar
 system_ext/app/OP12Ims/OP12Ims.apk
 system_ext/framework/com.mediatek.ims.rcsua.jar
-system_ext/framework/mediatek-ims-base.jar:framework/mediatek-ims-base.jar
-system_ext/framework/mediatek-ims-oem-plugin.jar:framework/mediatek-ims-oem-plugin.jar
+system_ext/framework/mediatek-ims-base.jar
+system_ext/framework/mediatek-ims-oem-plugin.jar
 system_ext/framework/mtk-moto-ims-ext.jar
 system_ext/lib/libVzw_mdmi_ims.so
 system_ext/lib/vendor.mediatek.hardware.videotelephony-V1-ndk.so
 system_ext/lib/vendor.mediatek.hardware.videotelephony@1.0.so
-system_ext/lib64/libimsma.so
+system_ext/lib64/libimsma.so;DISABLE_DEPS
 system_ext/lib64/libimsma_adapt.so
 system_ext/lib64/libimsma_rtp.so
 system_ext/lib64/libimsma_socketwrapper.so
@@ -215,9 +218,9 @@ product/etc/enable-disable-packages/enable-disable-com.motorola.android.launcher
 product/etc/enable-disable-packages/enable-disable-com.motorola.android.launcher.overlay.tmonosim.rcs.apptray.xml
 product/etc/permissions/android.hardware.telephony.ims.singlereg.xml
 product/etc/permissions/com.verizon.ims.xml
-product/etc/sysconfig/unavail.android.hardware.telephony.ims.singlereg.xml
+# product/etc/sysconfig/unavail.android.hardware.telephony.ims.singlereg.xml
 system/etc/permissions/moto-ims-ext.xml
-system/etc/permissions/moto-rcsmanager.xml
+# system/etc/permissions/moto-rcsmanager.xml
 system_ext/etc/default-permissions/default-permissions-com.motorola.msimsettings.xml
 system_ext/etc/enable-disable-packages/enable-disable-com.motorola.msimsettings.overlay.xml
 system_ext/etc/enable-disable-packages/enable-disable-com.motorola.rcsConfigService.xml
@@ -236,8 +239,8 @@ vendor/etc/permissions/android.hardware.telephony.ims.xml
 
 system_ext/framework/com.verizon.phone.jar
 system_ext/framework/mediatek-carrier-config-manager.jar
-system_ext/framework/mediatek-common.jar:framework/mediatek-common.jar
-system_ext/framework/mediatek-framework.jar:framework/mediatek-framework.jar
+system_ext/framework/mediatek-common.jar
+system_ext/framework/mediatek-framework.jar
 system_ext/lib/libmdmi_core.so
 system_ext/lib/libmtk_vt_wrapper.so
 system_ext/lib/vendor.mediatek.hardware.dmc-V1-ndk.so

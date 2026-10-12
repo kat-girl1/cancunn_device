@@ -1,0 +1,1 @@
+cmd_usr/include/asm/mman.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/arch/arm64/include/uapi/asm/mman.h usr/include/asm/mman.h

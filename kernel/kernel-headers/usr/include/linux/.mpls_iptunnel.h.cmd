@@ -1,0 +1,1 @@
+cmd_usr/include/linux/mpls_iptunnel.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/mpls_iptunnel.h usr/include/linux/mpls_iptunnel.h

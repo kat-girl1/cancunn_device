@@ -1,0 +1,1 @@
+cmd_usr/include/linux/scif_ioctl.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/scif_ioctl.h usr/include/linux/scif_ioctl.h

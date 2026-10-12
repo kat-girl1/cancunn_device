@@ -1,0 +1,1 @@
+cmd_usr/include/linux/rio_mport_cdev.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/rio_mport_cdev.h usr/include/linux/rio_mport_cdev.h

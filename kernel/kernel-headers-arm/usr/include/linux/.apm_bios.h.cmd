@@ -1,0 +1,1 @@
+cmd_usr/include/linux/apm_bios.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/apm_bios.h usr/include/linux/apm_bios.h

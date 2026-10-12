@@ -1,0 +1,1 @@
+cmd_usr/include/linux/eventpoll.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/eventpoll.h usr/include/linux/eventpoll.h

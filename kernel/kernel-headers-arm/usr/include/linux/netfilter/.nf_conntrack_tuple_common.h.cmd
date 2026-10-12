@@ -1,0 +1,1 @@
+cmd_usr/include/linux/netfilter/nf_conntrack_tuple_common.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/netfilter/nf_conntrack_tuple_common.h usr/include/linux/netfilter/nf_conntrack_tuple_common.h

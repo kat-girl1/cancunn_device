@@ -1,0 +1,1 @@
+cmd_usr/include/linux/cycx_cfm.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/cycx_cfm.h usr/include/linux/cycx_cfm.h

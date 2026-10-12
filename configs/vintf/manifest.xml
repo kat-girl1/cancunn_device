@@ -262,7 +262,7 @@
         </interface>
         <fqname>@1.2::IMotTouch/default</fqname>
     </hal>
-    <hal format="hidl">
+    <!-- <hal format="hidl">
         <name>motorola.hardware.camera.imgtuner</name>
         <transport>hwbinder</transport>
         <version>1.0</version>
@@ -273,6 +273,10 @@
         </interface>
         <fqname>@1.0::IImageTuning/default</fqname>
         <fqname>@2.0::IImageTuning/default</fqname>
+    </hal> -->
+    <hal format="aidl">
+        <name>motorola.hardware.camera.imgtuner.aidl</name>
+        <fqname>IImageTuning/default</fqname>
     </hal>
     <hal format="hidl">
         <name>motorola.hardware.health</name>
@@ -354,7 +358,7 @@
         </interface>
         <fqname>@2.0::IApmService/apm_hidl_service</fqname>
     </hal>
-    <hal format="hidl">
+    <!-- <hal format="hidl">
         <name>vendor.mediatek.hardware.atci</name>
         <transport>hwbinder</transport>
         <version>1.0</version>
@@ -363,7 +367,7 @@
             <instance>default</instance>
         </interface>
         <fqname>@1.0::IAtcid/default</fqname>
-    </hal>
+    </hal> -->
     <hal format="hidl">
         <name>vendor.mediatek.hardware.bluetooth.audio</name>
         <transport>hwbinder</transport>

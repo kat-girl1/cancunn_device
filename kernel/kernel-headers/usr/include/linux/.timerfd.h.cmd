@@ -1,0 +1,1 @@
+cmd_usr/include/linux/timerfd.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/timerfd.h usr/include/linux/timerfd.h

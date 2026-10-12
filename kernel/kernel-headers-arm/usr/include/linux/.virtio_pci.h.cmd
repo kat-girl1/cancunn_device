@@ -1,0 +1,1 @@
+cmd_usr/include/linux/virtio_pci.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/virtio_pci.h usr/include/linux/virtio_pci.h

@@ -1,0 +1,1 @@
+cmd_usr/include/linux/rtnetlink.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/rtnetlink.h usr/include/linux/rtnetlink.h

@@ -1,0 +1,1 @@
+cmd_usr/include/rdma/rdma_user_ioctl.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/rdma/rdma_user_ioctl.h usr/include/rdma/rdma_user_ioctl.h

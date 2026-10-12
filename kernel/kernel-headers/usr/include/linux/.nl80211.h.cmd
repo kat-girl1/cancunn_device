@@ -1,0 +1,1 @@
+cmd_usr/include/linux/nl80211.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/nl80211.h usr/include/linux/nl80211.h

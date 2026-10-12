@@ -1,0 +1,1 @@
+cmd_usr/include/linux/auxvec.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/auxvec.h usr/include/linux/auxvec.h

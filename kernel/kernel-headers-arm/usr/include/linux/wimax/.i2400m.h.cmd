@@ -1,0 +1,1 @@
+cmd_usr/include/linux/wimax/i2400m.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/wimax/i2400m.h usr/include/linux/wimax/i2400m.h

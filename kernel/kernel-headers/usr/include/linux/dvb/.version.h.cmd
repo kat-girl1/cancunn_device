@@ -1,0 +1,1 @@
+cmd_usr/include/linux/dvb/version.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/dvb/version.h usr/include/linux/dvb/version.h

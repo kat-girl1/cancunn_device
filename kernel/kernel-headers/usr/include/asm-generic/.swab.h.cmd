@@ -1,0 +1,1 @@
+cmd_usr/include/asm-generic/swab.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/asm-generic/swab.h usr/include/asm-generic/swab.h

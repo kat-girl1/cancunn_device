@@ -1,0 +1,1 @@
+cmd_usr/include/linux/pci_regs.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/pci_regs.h usr/include/linux/pci_regs.h

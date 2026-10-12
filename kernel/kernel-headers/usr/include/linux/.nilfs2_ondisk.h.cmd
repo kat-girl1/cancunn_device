@@ -1,0 +1,1 @@
+cmd_usr/include/linux/nilfs2_ondisk.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/nilfs2_ondisk.h usr/include/linux/nilfs2_ondisk.h

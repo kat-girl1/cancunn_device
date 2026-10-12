@@ -1,0 +1,1 @@
+cmd_usr/include/mtd/mtd-user.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/mtd/mtd-user.h usr/include/mtd/mtd-user.h

@@ -19,6 +19,15 @@
 # 09/29/26 19:12 > The build used to boot to system when everything was v32
 # 09/29/26 23:20 > Comment out ril v32 fixup. Try for boot!
 # 10/03/26 00:41 > mtkfuionrild needs v32 fixup in A16, not 14-15
+#
+# Convert to Android 15
+# 10/06/26 19:41 > Welcome to the new age
+# 10/06/26 21:31 > Add 'hardware/motorola' to imports
+# 10/07/26 00:22 > Shim camera
+# 10/07/26 > Consolidate device, IMS, and MotoCamera extraction
+# 10/10/26 16:53 > Shim libsysenv.so
+# 10/11/26 11:59 > Adjust shim for hwcomposer
+#
 # SPDX-FileCopyrightText: 2024 The LineageOS Project
 # SPDX-License-Identifier: Apache-2.0
 #
@@ -41,11 +50,13 @@ from extract_utils.tools import (
     patchelf_version_path_map,
 )
 from extract_utils.utils import (
+    remove_dir_contents,
     run_cmd,
 )
 
 import re
 import subprocess
+
 
 #
 # Namespace imports
@@ -56,6 +67,7 @@ namespace_imports = [
     'vendor/motorola/cancunn-ims',
     'vendor/motorola/cancunn-motcamera',
     'device/motorola/cancunn',
+    'hardware/motorola',
 ]
 
 
@@ -64,6 +76,34 @@ namespace_imports = [
 #
 lib_fixups: lib_fixups_user_type = {
     **lib_fixups,
+}
+
+
+#
+# IMS lib fixups
+#
+# The legacy IMS extractor mapped:
+#
+#   vendor.mediatek.hardware.videotelephony@1.0
+#       -> vendor.mediatek.hardware.videotelephony@1.0_vendor
+#
+# This preserves that behavior using the native Python extract-utils API.
+#
+def lib_fixup_videotelephony(
+    lib: str,
+    *args,
+    **kwargs,
+):
+    if lib == 'vendor.mediatek.hardware.videotelephony@1.0':
+        return f'{lib}_vendor'
+
+    return lib
+
+
+ims_lib_fixups: lib_fixups_user_type = {
+    **lib_fixups,
+    'vendor.mediatek.hardware.videotelephony@1.0':
+        lib_fixup_videotelephony,
 }
 
 
@@ -131,7 +171,7 @@ def patch_libmtkcam_featurepolicy(
 
 
 #
-# Blob fixups
+# Main device blob fixups
 #
 blob_fixups: blob_fixups_user_type = {
 
@@ -287,13 +327,11 @@ blob_fixups: blob_fixups_user_type = {
     # Sensors / camera compatibility
     #
     (
-        # 'vendor/lib64/hw/mt6855/android.hardware.camera.provider@2.6-impl-mediatek.so',
-        # 'vendor/lib64/mt6855/libmtkcam_stdutils.so',
         'vendor/lib64/sensors.moto.so',
     ):
         blob_fixup()
         .replace_needed('libutils.so', 'libutils-v32.so'),
-        # .add_needed('libbase_shim.so'),
+
 
     (
         'vendor/bin/mnld',
@@ -362,14 +400,21 @@ blob_fixups: blob_fixups_user_type = {
         blob_fixup()
         .add_needed('liblog.so'),
 
+    #
+    # Camera / HWC Processgroup compatibility
+    #
+    'vendor/lib64/mt6855/libcam.hal3a.v3.so':
+        blob_fixup()
+        .add_needed('libprocessgroup_shim.so'),
+
 
     #
-    # MTK HWC needs LIBNATIVEWINDOW compatibility shim
+    # MTK HWC needs LIBNATIVEWINDOW and processgroup compatibility shims
     #
     'vendor/lib64/hw/hwcomposer.mtk_common.so':
         blob_fixup()
+        .add_needed('libprocessgroup_shim.so')
         .add_needed('libnativewindow_shim.so'),
-
 
     #
     # MTK Vulkan 32-bit
@@ -378,6 +423,7 @@ blob_fixups: blob_fixups_user_type = {
         blob_fixup()
         .add_needed('libc_aeabi_shim.so')
         .add_needed('libnativewindow_shim.so'),
+
 
     #
     # MTK Vulkan 64-bit
@@ -402,17 +448,66 @@ blob_fixups: blob_fixups_user_type = {
     #     blob_fixup()
     #     .add_needed('libutils-v32.so'),
 
-
+    #
+    # libsysenv needs some shimmin'
+    #
+    (
+        'vendor/lib/libsysenv.so',
+        'vendor/lib64/libsysenv.so',
+        'vendor/lib64/libstfactory-vendor.so',
+    ):
+        blob_fixup()
+        .add_needed('libbase_shim.so'),
+        
     #
     # MTK PQ compatibility
     #
     (
         'vendor/lib64/mt6855/libmtkcam_stdutils.so',
         'vendor/lib64/hw/mt6855/vendor.mediatek.hardware.pq@2.15-impl.so',
-    ):        
-            blob_fixup()
-            # .replace_needed('libsensorndkbridge.so', 'android.hardware.sensors@1.0-convert-shared.so')
-            .replace_needed('libutils.so', 'libutils-v32.so'),
+    ):
+        blob_fixup()
+        .replace_needed('libutils.so', 'libutils-v32.so'),
+
+}  # fmt: skip
+
+
+#
+# IMS blob fixups
+#
+# These were previously in extract-files-ims.sh.
+#
+ims_blob_fixups: blob_fixups_user_type = {
+
+    #
+    # ArcSoft base SONAME
+    #
+    (
+        'system_ext/lib64/libarcsoftbase.so',
+        'system_ext/lib/libarcsoftbase.so',
+    ):
+        blob_fixup()
+        .fix_soname(),
+
+
+    #
+    # IMS source library
+    #
+    'system_ext/lib64/libsource.so':
+        blob_fixup()
+        .add_needed('libui_shim.so'),
+
+
+    #
+    # libnvram uses Android base APIs that require the A15
+    # vendor compatibility shim.
+    #
+    (
+        'vendor/lib/libnvram.so',
+        'vendor/lib64/libnvram.so',
+    ):
+        blob_fixup()
+        .add_needed('libbase_shim.so'),
 
 }  # fmt: skip
 
@@ -429,13 +524,60 @@ module = ExtractUtilsModule(
 )
 
 
+#
+# IMS module
+#
+ims_module = ExtractUtilsModule(
+    'cancunn-ims',
+    'motorola',
+    device_rel_path='device/motorola/cancunn',
+    blob_fixups=ims_blob_fixups,
+    lib_fixups=ims_lib_fixups,
+    namespace_imports=[
+        'vendor/motorola/cancunn',
+    ],
+    skip_main_proprietary_file=True,
+)
+
+ims_module.add_proprietary_file('proprietary-files-ims.txt')
+
+
+#
+# MotoCamera module
+#
+motcamera_module = ExtractUtilsModule(
+    'cancunn-motcamera',
+    'motorola',
+    device_rel_path='device/motorola/cancunn',
+    lib_fixups=lib_fixups,
+    namespace_imports=[
+        'vendor/motorola/cancunn',
+    ],
+    skip_main_proprietary_file=True,
+)
+
+motcamera_module.add_proprietary_file('proprietary-files-motcamera.txt')
+
+
+#
+# Run all three extraction modules together.
+#
 if __name__ == '__main__':
     import sys
     import subprocess
 
     if len(sys.argv) == 1:
-        sys.argv.append('/home/kat/android/stock-tree-cancunn')
+        sys.argv.append('/home/kat/android/stock-15')
 
-    utils = ExtractUtils.device(module)
+    utils = ExtractUtils(
+        module,
+        [
+            ims_module,
+            motcamera_module,
+        ],
+    )
+
+    for module in [module, ims_module, motcamera_module]:
+        remove_dir_contents(module.vendor_path)
+
     utils.run()
-

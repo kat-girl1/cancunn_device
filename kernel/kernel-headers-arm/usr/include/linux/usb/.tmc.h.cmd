@@ -1,0 +1,1 @@
+cmd_usr/include/linux/usb/tmc.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/usb/tmc.h usr/include/linux/usb/tmc.h

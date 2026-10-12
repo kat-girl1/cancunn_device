@@ -1,0 +1,1 @@
+cmd_usr/include/linux/netfilter/ipset/ip_set_bitmap.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/netfilter/ipset/ip_set_bitmap.h usr/include/linux/netfilter/ipset/ip_set_bitmap.h

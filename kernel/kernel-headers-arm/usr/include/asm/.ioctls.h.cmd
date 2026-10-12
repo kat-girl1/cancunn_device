@@ -1,0 +1,1 @@
+cmd_usr/include/asm/ioctls.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/arch/arm/include/uapi/asm/ioctls.h usr/include/asm/ioctls.h

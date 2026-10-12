@@ -1,0 +1,1 @@
+cmd_usr/include/linux/vfio_ccw.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/vfio_ccw.h usr/include/linux/vfio_ccw.h

@@ -1,0 +1,1 @@
+cmd_usr/include/linux/netfilter_bridge/ebt_limit.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/netfilter_bridge/ebt_limit.h usr/include/linux/netfilter_bridge/ebt_limit.h

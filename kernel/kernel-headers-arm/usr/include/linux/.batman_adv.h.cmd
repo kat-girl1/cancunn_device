@@ -1,0 +1,1 @@
+cmd_usr/include/linux/batman_adv.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/batman_adv.h usr/include/linux/batman_adv.h

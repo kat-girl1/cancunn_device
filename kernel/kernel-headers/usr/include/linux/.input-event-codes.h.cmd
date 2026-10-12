@@ -1,0 +1,1 @@
+cmd_usr/include/linux/input-event-codes.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/input-event-codes.h usr/include/linux/input-event-codes.h

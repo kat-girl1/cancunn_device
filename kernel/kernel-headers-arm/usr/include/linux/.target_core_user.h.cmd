@@ -1,0 +1,1 @@
+cmd_usr/include/linux/target_core_user.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/target_core_user.h usr/include/linux/target_core_user.h

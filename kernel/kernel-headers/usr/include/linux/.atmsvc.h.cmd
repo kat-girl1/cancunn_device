@@ -1,0 +1,1 @@
+cmd_usr/include/linux/atmsvc.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/atmsvc.h usr/include/linux/atmsvc.h

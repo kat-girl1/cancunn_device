@@ -1,0 +1,1 @@
+cmd_usr/include/linux/posix_types.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/posix_types.h usr/include/linux/posix_types.h

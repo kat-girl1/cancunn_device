@@ -1,0 +1,1 @@
+cmd_usr/include/linux/raid/md_u.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/raid/md_u.h usr/include/linux/raid/md_u.h

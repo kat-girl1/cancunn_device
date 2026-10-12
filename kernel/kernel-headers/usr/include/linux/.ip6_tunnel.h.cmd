@@ -1,0 +1,1 @@
+cmd_usr/include/linux/ip6_tunnel.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/ip6_tunnel.h usr/include/linux/ip6_tunnel.h

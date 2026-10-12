@@ -1,0 +1,1 @@
+cmd_usr/include/asm-generic/kvm_para.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/asm-generic/kvm_para.h usr/include/asm-generic/kvm_para.h

@@ -1,0 +1,1 @@
+cmd_usr/include/linux/ptp_clock.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/ptp_clock.h usr/include/linux/ptp_clock.h

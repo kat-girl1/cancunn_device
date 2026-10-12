@@ -1,0 +1,1 @@
+cmd_usr/include/rdma/mlx4-abi.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/rdma/mlx4-abi.h usr/include/rdma/mlx4-abi.h

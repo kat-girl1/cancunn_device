@@ -1,0 +1,1 @@
+cmd_usr/include/rdma/ocrdma-abi.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/rdma/ocrdma-abi.h usr/include/rdma/ocrdma-abi.h

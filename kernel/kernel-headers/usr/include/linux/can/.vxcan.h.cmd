@@ -1,0 +1,1 @@
+cmd_usr/include/linux/can/vxcan.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/can/vxcan.h usr/include/linux/can/vxcan.h

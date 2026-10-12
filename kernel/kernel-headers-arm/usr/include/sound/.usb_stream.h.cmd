@@ -1,0 +1,1 @@
+cmd_usr/include/sound/usb_stream.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/sound/usb_stream.h usr/include/sound/usb_stream.h

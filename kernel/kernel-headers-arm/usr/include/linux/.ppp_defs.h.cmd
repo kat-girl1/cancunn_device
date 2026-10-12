@@ -1,0 +1,1 @@
+cmd_usr/include/linux/ppp_defs.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/ppp_defs.h usr/include/linux/ppp_defs.h

@@ -1,0 +1,1 @@
+cmd_usr/include/linux/android/binder.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/android/binder.h usr/include/linux/android/binder.h

@@ -1,0 +1,1 @@
+cmd_usr/include/linux/usb/cdc-wdm.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/usb/cdc-wdm.h usr/include/linux/usb/cdc-wdm.h

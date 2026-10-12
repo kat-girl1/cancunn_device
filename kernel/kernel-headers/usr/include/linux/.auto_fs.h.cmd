@@ -1,0 +1,1 @@
+cmd_usr/include/linux/auto_fs.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/auto_fs.h usr/include/linux/auto_fs.h

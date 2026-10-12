@@ -1,0 +1,1 @@
+cmd_usr/include/linux/unix_diag.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/unix_diag.h usr/include/linux/unix_diag.h

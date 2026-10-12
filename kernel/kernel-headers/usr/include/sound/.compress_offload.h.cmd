@@ -1,0 +1,1 @@
+cmd_usr/include/sound/compress_offload.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/sound/compress_offload.h usr/include/sound/compress_offload.h

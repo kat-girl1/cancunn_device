@@ -1,0 +1,1 @@
+cmd_usr/include/linux/tc_act/tc_sample.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/tc_act/tc_sample.h usr/include/linux/tc_act/tc_sample.h

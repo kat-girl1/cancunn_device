@@ -1,0 +1,1 @@
+cmd_usr/include/rdma/hns-abi.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/rdma/hns-abi.h usr/include/rdma/hns-abi.h

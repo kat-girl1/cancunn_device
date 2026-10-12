@@ -1,0 +1,1 @@
+cmd_usr/include/linux/am437x-vpfe.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/am437x-vpfe.h usr/include/linux/am437x-vpfe.h

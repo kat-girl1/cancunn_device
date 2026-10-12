@@ -1,0 +1,1 @@
+cmd_usr/include/linux/ivtvfb.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/ivtvfb.h usr/include/linux/ivtvfb.h

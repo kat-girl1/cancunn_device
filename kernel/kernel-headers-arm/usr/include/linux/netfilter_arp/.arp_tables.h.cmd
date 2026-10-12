@@ -1,0 +1,1 @@
+cmd_usr/include/linux/netfilter_arp/arp_tables.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/netfilter_arp/arp_tables.h usr/include/linux/netfilter_arp/arp_tables.h

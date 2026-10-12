@@ -1,0 +1,1 @@
+cmd_usr/include/video/uvesafb.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/video/uvesafb.h usr/include/video/uvesafb.h

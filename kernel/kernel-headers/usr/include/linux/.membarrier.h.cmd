@@ -1,0 +1,1 @@
+cmd_usr/include/linux/membarrier.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/membarrier.h usr/include/linux/membarrier.h

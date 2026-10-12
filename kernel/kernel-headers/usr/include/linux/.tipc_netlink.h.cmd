@@ -1,0 +1,1 @@
+cmd_usr/include/linux/tipc_netlink.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/tipc_netlink.h usr/include/linux/tipc_netlink.h

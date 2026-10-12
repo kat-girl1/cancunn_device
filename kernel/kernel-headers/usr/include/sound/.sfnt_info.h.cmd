@@ -1,0 +1,1 @@
+cmd_usr/include/sound/sfnt_info.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/sound/sfnt_info.h usr/include/sound/sfnt_info.h

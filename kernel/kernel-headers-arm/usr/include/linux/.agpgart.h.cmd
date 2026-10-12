@@ -1,0 +1,1 @@
+cmd_usr/include/linux/agpgart.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/agpgart.h usr/include/linux/agpgart.h

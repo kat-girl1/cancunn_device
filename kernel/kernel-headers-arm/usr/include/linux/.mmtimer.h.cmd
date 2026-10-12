@@ -1,0 +1,1 @@
+cmd_usr/include/linux/mmtimer.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/mmtimer.h usr/include/linux/mmtimer.h

@@ -1,0 +1,1 @@
+cmd_usr/include/drm/tegra_drm.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/drm/tegra_drm.h usr/include/drm/tegra_drm.h

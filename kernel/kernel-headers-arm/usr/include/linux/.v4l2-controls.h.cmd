@@ -1,0 +1,1 @@
+cmd_usr/include/linux/v4l2-controls.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/v4l2-controls.h usr/include/linux/v4l2-controls.h

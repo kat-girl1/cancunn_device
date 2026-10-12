@@ -1,0 +1,1 @@
+cmd_usr/include/linux/aio_abi.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/aio_abi.h usr/include/linux/aio_abi.h

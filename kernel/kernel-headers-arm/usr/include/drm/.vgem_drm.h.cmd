@@ -1,0 +1,1 @@
+cmd_usr/include/drm/vgem_drm.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/drm/vgem_drm.h usr/include/drm/vgem_drm.h

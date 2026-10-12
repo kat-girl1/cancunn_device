@@ -1,0 +1,1 @@
+cmd_usr/include/linux/atm_zatm.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/atm_zatm.h usr/include/linux/atm_zatm.h

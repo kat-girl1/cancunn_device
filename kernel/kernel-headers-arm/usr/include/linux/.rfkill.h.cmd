@@ -1,0 +1,1 @@
+cmd_usr/include/linux/rfkill.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/rfkill.h usr/include/linux/rfkill.h

@@ -1,0 +1,1 @@
+cmd_usr/include/linux/dm-ioctl.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/dm-ioctl.h usr/include/linux/dm-ioctl.h

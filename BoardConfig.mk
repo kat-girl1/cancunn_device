@@ -17,6 +17,12 @@
 DEVICE_PATH := device/motorola/cancunn
 KERNEL_PATH := device/motorola/cancunn/kernel
 
+# Use Motorola kernel source to generate the required headers.
+TARGET_KERNEL_SOURCE := kernel/motorola/cancunn
+TARGET_PREBUILT_KERNEL_HEADERS := device/motorola/cancunn/kernel/kernel-headers.tar.gz
+
+include vendor/lineage/config/BoardConfigLineage.mk
+
 # Architecture
 TARGET_ARCH := arm64
 TARGET_ARCH_VARIANT := armv8-2a-dotprod
@@ -58,11 +64,10 @@ DEVICE_MANIFEST_FILE += \
 	$(DEVICE_PATH)/configs/vintf/manifest/manifest_clientapi.xml \
 	$(DEVICE_PATH)/configs/vintf/manifest/manifest_media_c2_V1_1_dolbydax39.xml \
 	$(DEVICE_PATH)/configs/vintf/manifest/vendor.dolby.hardware.dms.xml
-	# $(DEVICE_PATH)/configs/vintf/manifest/android.hardware.usb@1.2-service-mediatekv2.xml \
-	# $(DEVICE_PATH)/configs/vintf/manifest/power-default.xml \
 
 DEVICE_MATRIX_FILE := $(DEVICE_PATH)/configs/vintf/compatibility_matrix.xml
 
+# Kernel
 BOARD_BOOT_HEADER_VERSION := 4
 BOARD_KERNEL_BASE := 0x00000000
 BOARD_KERNEL_OFFSET := 0x40000000
@@ -71,8 +76,6 @@ BOARD_TAGS_OFFSET := 0x47c80000
 BOARD_RAMDISK_OFFSET := 0x66f00000
 BOARD_RAMDISK_USE_LZ4 := true
 
-# 09/14/26 19:19 > Replaced BOARD_KERNEL_CMDLINE with GENERIC_KERNEL_CMDLINE
-# 09/17/26 20:58 > Changed selinux to permissive
 GENERIC_KERNEL_CMDLINE += \
     bootopt=64S3,32N2,64N2 \
     androidboot.adb_early=1 \
@@ -85,21 +88,16 @@ BOARD_MKBOOTIMG_ARGS += \
     --ramdisk_offset $(BOARD_RAMDISK_OFFSET) \
     --tags_offset $(BOARD_TAGS_OFFSET)
 
-BOARD_INCLUDE_DTB_IN_BOOTIMG := true
+# Use the stock Android 15 prebuilt kernel.
 BOARD_KERNEL_IMAGE_NAME := Image.gz
-
-# Can't find the kernel, trying to build
-# had to comment this out
-# TARGET_NO_KERNEL_OVERRIDE := true
-
-#LOCAL_KERNEL := $(KERNEL_PATH)/$(BOARD_KERNEL_IMAGE_NAME)
-#PRODUCT_COPY_FILES += \
-#	$(LOCAL_KERNEL):kernel
 TARGET_PREBUILT_KERNEL := $(KERNEL_PATH)/Image.gz
+TARGET_NO_KERNEL_OVERRIDE := true
 
+# Stock DTB
 BOARD_PREBUILT_DTBIMAGE_DIR := $(KERNEL_PATH)/dtb
 BOARD_MKBOOTIMG_ARGS += --dtb $(BOARD_PREBUILT_DTBIMAGE_DIR)/mt6855.dtb
 BOARD_USES_GENERIC_KERNEL_IMAGE := true
+BOARD_INCLUDE_DTB_IN_BOOTIMG := true
 
 ## vendor_boot modules
 BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD := $(strip $(shell cat $(DEVICE_PATH)/modules/modules.load.vendor_boot))

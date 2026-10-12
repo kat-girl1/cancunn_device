@@ -1,0 +1,1 @@
+cmd_usr/include/linux/limits.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/limits.h usr/include/linux/limits.h

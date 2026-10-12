@@ -88,8 +88,8 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_PACKAGES += \
     BesLoudness \
-    DolbyManager \
     MtkInCallService
+    # DolbyManager
 
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/audio/audio_device.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_device.xml \
@@ -180,8 +180,10 @@ PRODUCT_PACKAGES += \
     fastbootd
 
 # Fingerprint
-PRODUCT_PACKAGES += \
-    android.hardware.biometrics.fingerprint@2.1.vendor
+# PRODUCT_PACKAGES += \
+#     android.hardware.biometrics.fingerprint@2.1.vendor \
+# 	android.hardware.biometrics.fingerprint@1.0.vendor
+# PRODUCT_PACKAGES -= android.hardware.biometrics.fingerprint@1.0.vendor
 
 # Gatekeeper
 # 09/17/26 22:27 > Uncommented gatekeeper impl and service
@@ -428,21 +430,28 @@ PRODUCT_PACKAGES += \
     init.connectivity.common.rc \
     init.modem.rc \
     init.mt6855.rc \
+    init.mt6855.power.rc \
     init.mt6855.usb.rc \
     init.mtkgki.rc \
     init.oem.hw.sh \
     init.project.rc \
+    init.recovery.mt6855.rc \
     init.sensor_2_0.rc \
 	ueventd.mt6855.rc
 	# init.android.hardware.graphics.composer@2.1-service.rc \
 
 PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/rootdir/etc/fstab.mt6855:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/first_stage_ramdisk/fstab.mt6855 \
-    $(LOCAL_PATH)/rootdir/etc/init.recovery.mt6855.rc:$(TARGET_COPY_OUT_RECOVERY)/root/init.recovery.mt6855.rc \
-    $(LOCAL_PATH)/rootdir/etc/init.recovery.mt6855.rc:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/init.recovery.mt6855.rc
+	$(LOCAL_PATH)/rootdir/etc/fstab.mt6855:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/first_stage_ramdisk/fstab.mt685
+    # $(LOCAL_PATH)/rootdir/etc/fstab.mt6855:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/first_stage_ramdisk/fstab.mt6855 \
+    # $(LOCAL_PATH)/rootdir/etc/init.recovery.mt6855.rc:$(TARGET_COPY_OUT_RECOVERY)/root/init.recovery.mt6855.rc \
+    # $(LOCAL_PATH)/rootdir/etc/init.recovery.mt6855.rc:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/init.recovery.mt6855.rc
 	# $(LOCAL_PATH)/rootdir/etc/init.cancunn.composer.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.cancunn.composer.rc
 
 # Motorola properties
+
+PRODUCT_VENDOR_PROPERTIES += \
+    ro.recovery.usb.vid=22B8 \
+    ro.recovery.usb.fastboot.pid=2E80
 
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/props/hardware.sku.XT2415-1.prop:$(TARGET_COPY_OUT_PRODUCT)/etc/motorola/props/hardware.sku.XT2415-1.prop \
@@ -499,10 +508,10 @@ PRODUCT_SOONG_NAMESPACES += \
 	$(LOCAL_PATH)/shims/libnativewindow \
 	$(LOCAL_PATH)/shims/aeabi \
 	$(LOCAL_PATH)/prebuilts/framework \
-	$(LOCAL_PATH)/libpowerhalwrap_vendor \
 	$(LOCAL_PATH)/rootdir \
 	$(LOCAL_PATH)/lights \
-	$(LOCAL_PATH)/app/DolbyManager
+	$(LOCAL_PATH)/rootdir/etc
+	# $(LOCAL_PATH)/app/DolbyManager
 
 # Thermal
 PRODUCT_PACKAGES += \
@@ -570,4 +579,4 @@ $(call inherit-product, vendor/motorola/cancunn/cancunn-vendor.mk)
 $(call inherit-product, vendor/motorola/cancunn-motcamera/cancunn-motcamera-vendor.mk)
 $(call inherit-product, vendor/motorola/cancunn-ims/cancunn-ims-vendor.mk)
 
-include hardware/mediatek/aidl/power-mediatek/Android.mk
+# include hardware/mediatek/aidl/power-mediatek/Android.mk

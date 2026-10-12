@@ -1,0 +1,1 @@
+cmd_usr/include/mtd/ubi-user.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/mtd/ubi-user.h usr/include/mtd/ubi-user.h

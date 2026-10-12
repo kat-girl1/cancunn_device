@@ -1,0 +1,1 @@
+cmd_usr/include/linux/bpfilter.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/bpfilter.h usr/include/linux/bpfilter.h

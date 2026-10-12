@@ -1,0 +1,1 @@
+cmd_usr/include/asm/hwcap.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/arch/arm64/include/uapi/asm/hwcap.h usr/include/asm/hwcap.h

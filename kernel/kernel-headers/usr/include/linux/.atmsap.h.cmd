@@ -1,0 +1,1 @@
+cmd_usr/include/linux/atmsap.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/atmsap.h usr/include/linux/atmsap.h

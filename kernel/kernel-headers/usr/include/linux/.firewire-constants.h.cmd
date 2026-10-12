@@ -1,0 +1,1 @@
+cmd_usr/include/linux/firewire-constants.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/firewire-constants.h usr/include/linux/firewire-constants.h

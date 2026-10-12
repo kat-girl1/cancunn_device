@@ -1,0 +1,1 @@
+cmd_usr/include/linux/minix_fs.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/minix_fs.h usr/include/linux/minix_fs.h

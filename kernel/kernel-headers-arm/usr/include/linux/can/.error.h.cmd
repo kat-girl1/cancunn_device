@@ -1,0 +1,1 @@
+cmd_usr/include/linux/can/error.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/can/error.h usr/include/linux/can/error.h

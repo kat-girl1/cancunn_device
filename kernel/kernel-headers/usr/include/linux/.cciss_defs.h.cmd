@@ -1,0 +1,1 @@
+cmd_usr/include/linux/cciss_defs.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/cciss_defs.h usr/include/linux/cciss_defs.h
