@@ -1,6 +1,7 @@
 # ==================================
 # Kat_Nekosby Was Here!
 # Cancunn Vendor Sepolicy
+# 10/15/26 19:56 > dolby hardware dms from 2.0 to 2.1
 # ==================================
 
 # Camera
@@ -12,7 +13,7 @@
 
 # Dolby
 /data/vendor/dolby(/.*)?    u:object_r:vendor_data_file:s0
-/vendor/bin/hw/vendor\.dolby\.hardware\.dms\@2\.0-service    u:object_r:hal_dms_default_exec:s0
+/vendor/bin/hw/vendor\.dolby\.hardware\.dms\@2\.1-service    u:object_r:hal_dms_default_exec:s0
 
 # Lights
 /vendor/bin/hw/android\.hardware\.lights-service\.cancunn    u:object_r:hal_light_default_exec:s0

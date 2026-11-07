@@ -5,6 +5,6 @@
 //
 
 runtime_resource_overlay {
-    name: "PowerOffAlarmOverlayCancunf",
+    name: "PowerOffAlarmOverlayCancunn",
     product_specific: true,
 }

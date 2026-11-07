@@ -158,8 +158,8 @@ system/framework/moto-ims-ext.jar
 # system/framework/moto-rcsmanager.jar
 system_ext/app/OP12Ims/OP12Ims.apk
 system_ext/framework/com.mediatek.ims.rcsua.jar
-system_ext/framework/mediatek-ims-base.jar
-system_ext/framework/mediatek-ims-oem-plugin.jar
+system_ext/framework/mediatek-ims-base.jar:system/framework/mediatek-ims-base.jar;BOOT_JAR
+system_ext/framework/mediatek-ims-oem-plugin.jar:system/framework/mediatek-ims-oem-plugin.jar;BOOT_JAR
 system_ext/framework/mtk-moto-ims-ext.jar
 system_ext/lib/libVzw_mdmi_ims.so
 system_ext/lib/vendor.mediatek.hardware.videotelephony-V1-ndk.so
@@ -239,8 +239,8 @@ vendor/etc/permissions/android.hardware.telephony.ims.xml
 
 system_ext/framework/com.verizon.phone.jar
 system_ext/framework/mediatek-carrier-config-manager.jar
-system_ext/framework/mediatek-common.jar
-system_ext/framework/mediatek-framework.jar
+system_ext/framework/mediatek-common.jar:system/framework/mediatek-common.jar;BOOT_JAR
+system_ext/framework/mediatek-framework.jar:system/framework/mediatek-framework.jar;BOOT_JAR
 system_ext/lib/libmdmi_core.so
 system_ext/lib/libmtk_vt_wrapper.so
 system_ext/lib/vendor.mediatek.hardware.dmc-V1-ndk.so

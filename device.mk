@@ -1,6 +1,6 @@
 # ======================================== #
 # Kat_Nekosby was here!					   #
-# Project crDroid 10.14 initial bringup    #
+# Project crDroid 11.17 initial bringup    #
 # Device: Motorola Moto G Power 5G (2024)  #
 # Codename: Cancunn    | SKU: XT2415-1     #
 # Current File: device.mk				   #
@@ -228,18 +228,18 @@ PRODUCT_PACKAGES += \
     libpcap.vendor
 
 # IMS
-PRODUCT_BOOT_JARS += \
-    mediatek-common \
-    mediatek-framework \
-    mediatek-ims-base \
-    mediatek-ims-oem-plugin
+# PRODUCT_BOOT_JARS += \
+#     mediatek-common \
+#     mediatek-framework \
+#     mediatek-ims-base \
+#     mediatek-ims-oem-plugin
 
 # Tell system to install these into the product
-PRODUCT_PACKAGES += \
-	mediatek-common \
-	mediatek-framework \
-	mediatek-ims-base \
-	mediatek-ims-oem-plugin
+# PRODUCT_PACKAGES += \
+# 	mediatek-common \
+# 	mediatek-framework \
+#	mediatek-ims-base \
+#	mediatek-ims-oem-plugin
 
 # 09/14/26 20:50 > Added moto_telephony
 PRODUCT_COPY_FILES += \
@@ -303,6 +303,10 @@ PRODUCT_COPY_FILES += \
 PRODUCT_COPY_FILES += \
     frameworks/av/media/libstagefright/data/media_codecs_google_audio.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_google_audio.xml
 
+# MotoActions
+PRODUCT_PACKAGES += \
+	MotoActions
+
 # NFC
 PRODUCT_PACKAGES += \
     android.hardware.nfc@1.2-service.st
@@ -327,10 +331,10 @@ PRODUCT_PACKAGES += \
     TelephonyOverlayCancunn \
     TetheringConfigResOverlayCancunn \
     WifiResOverlayCancunn \
-    MotoCoreSettingsExtCancunnOverlay \
-    MotoFrameworkResOverlayDeviceConfigCancunn \
-    ConfigDisplayBlanksAfterDozeCancunn \
-    MotoWiFiSSIDOverlayDeviceConfigCancunn
+    # MotoCoreSettingsExtCancunnOverlay \
+    # MotoFrameworkResOverlayDeviceConfigCancunn \
+    # ConfigDisplayBlanksAfterDozeCancunn \
+    # MotoWiFiSSIDOverlayDeviceConfigCancunn
 
 # Permissions
 PRODUCT_COPY_FILES += \
@@ -441,10 +445,9 @@ PRODUCT_PACKAGES += \
 	# init.android.hardware.graphics.composer@2.1-service.rc \
 
 PRODUCT_COPY_FILES += \
-	$(LOCAL_PATH)/rootdir/etc/fstab.mt6855:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/first_stage_ramdisk/fstab.mt685
-    # $(LOCAL_PATH)/rootdir/etc/fstab.mt6855:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/first_stage_ramdisk/fstab.mt6855 \
-    # $(LOCAL_PATH)/rootdir/etc/init.recovery.mt6855.rc:$(TARGET_COPY_OUT_RECOVERY)/root/init.recovery.mt6855.rc \
-    # $(LOCAL_PATH)/rootdir/etc/init.recovery.mt6855.rc:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/init.recovery.mt6855.rc
+	$(LOCAL_PATH)/rootdir/etc/fstab.mt6855:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/first_stage_ramdisk/fstab.mt6855 \
+	$(LOCAL_PATH)/rootdir/etc/init.recovery.mt6855.rc:$(TARGET_COPY_OUT_RECOVERY)/root/init.recovery.mt6855.rc \
+    $(LOCAL_PATH)/rootdir/etc/init.recovery.mt6855.rc:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/init.recovery.mt6855.rc
 	# $(LOCAL_PATH)/rootdir/etc/init.cancunn.composer.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.cancunn.composer.rc
 
 # Motorola properties
@@ -469,7 +472,7 @@ PRODUCT_COPY_FILES += \
 #     android.hardware.sensors@2.0-service.multihal
 
 PRODUCT_PACKAGES += \
-	android.hardware.sensors@2.1-service.cancunf-multihal \
+	android.hardware.sensors@2.1-service.cancunn-multihal \
 	sensors.dynamic_sensor_hal \
     android.hardware.sensors@1.0.vendor \
     android.hardware.sensors@2.0-ScopedWakelock.vendor \
@@ -503,6 +506,7 @@ PRODUCT_SOONG_NAMESPACES += \
     hardware/lineage/interfaces/power-libperfmgr \
 	packages/apps/FMRadio/jni/fmr \
     $(LOCAL_PATH) \
+	$(LOCAL_PATH)/app \
     $(LOCAL_PATH)/vndk \
 	$(LOCAL_PATH)/shims/sensors \
 	$(LOCAL_PATH)/shims/libnativewindow \
@@ -545,7 +549,7 @@ PRODUCT_PACKAGES += \
 # Not found in cancunn stock-files
 PRODUCT_PACKAGES += \
 	libutils-v32 \
-	libutils-v31
+	# libutils-v31
 	# libstagefright_foundation-v33 \
 
 PRODUCT_PACKAGES += \

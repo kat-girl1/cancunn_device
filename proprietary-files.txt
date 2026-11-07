@@ -1686,7 +1686,7 @@ vendor/etc/permissions/motorola-hardware-sensorscalibrate.xml
 
 # Motorola / Framework
 
-product/priv-app/MotoActions/MotoActions.apk
+# product/priv-app/MotoActions/MotoActions.apk
 vendor/bin/chipinfo
 vendor/bin/hardware_revisions.sh
 vendor/bin/init.mmi.block_perm.sh

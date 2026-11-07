@@ -1,4 +1,4 @@
-#!/usr/bin/env -S PYTHONPATH=../../../tools/extract-utils-python python3
+#!/usr/bin/env -S PYTHONPATH=../../../tools/extract-utils python3
 #
 # Kat_Nekosby Was Here!
 # 09/12/26 21:37 > Begin conversion from shell to python extraction
@@ -478,6 +478,11 @@ blob_fixups: blob_fixups_user_type = {
 # These were previously in extract-files-ims.sh.
 #
 ims_blob_fixups: blob_fixups_user_type = {
+
+    # IMS Patches
+    'system_ext/priv-app/ImsService/ImsService.apk': blob_fixup()
+        .apktool_patch('ims-patches'),
+
 
     #
     # ArcSoft base SONAME

@@ -1,3 +1,5 @@
+// Kat_Nekosby was here!
+// 11/06/26 > Changed cancunf to cancunn
 //
 // Copyright (C) 2020 The Android Open Source Project
 //
@@ -19,7 +21,7 @@ package {
 }
 
 cc_binary {
-    name: "android.hardware.sensors@2.1-service.cancunf-multihal",
+    name: "android.hardware.sensors@2.1-service.cancunn-multihal",
     defaults: [
         "hidl_defaults",
     ],
@@ -31,8 +33,8 @@ cc_binary {
         "HalProxy.cpp",
         "HalProxyCallback.cpp",
     ],
-    init_rc: ["android.hardware.sensors@2.1-service.cancunf-multihal.rc"],
-    vintf_fragments: ["android.hardware.sensors@2.1-service.cancunf-multihal.xml"],
+    init_rc: ["android.hardware.sensors@2.1-service.cancunn-multihal.rc"],
+    vintf_fragments: ["android.hardware.sensors@2.1-service.cancunn-multihal.xml"],
     header_libs: [
         "android.hardware.sensors@2.X-shared-utils",
     ],
