@@ -1,8 +1,13 @@
-ifeq (eng,$(TARGET_BUILD_VARIANT))
-VENDOR_LOG_LEVEL=I
+ifneq (user,$(TARGET_BUILD_VARIANT))
+VENDOR_LOG_LEVEL=V
 else
 VENDOR_LOG_LEVEL=S
 endif
+
+PRODUCT_VENDOR_PROPERTIES += \
+	persist.vendor.log.tel_dbg=1 \
+	persist.vendor.log.tel_log_ctrl=1 \
+	persist.log.tag.APM-KpiMonitor=$(VENDOR_LOG_LEVEL) \
 
 PRODUCT_PROPERTY_OVERRIDES += \
 	persist.log.tag.APM-KpiMonitor=$(VENDOR_LOG_LEVEL) \

@@ -1,1 +1,0 @@
-cmd_usr/include/linux/vm_sockets.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/vm_sockets.h usr/include/linux/vm_sockets.h

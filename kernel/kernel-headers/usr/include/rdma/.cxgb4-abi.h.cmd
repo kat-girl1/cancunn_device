@@ -1,1 +1,0 @@
-cmd_usr/include/rdma/cxgb4-abi.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/rdma/cxgb4-abi.h usr/include/rdma/cxgb4-abi.h

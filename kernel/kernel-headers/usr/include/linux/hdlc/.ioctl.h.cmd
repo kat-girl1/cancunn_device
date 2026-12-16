@@ -1,1 +1,0 @@
-cmd_usr/include/linux/hdlc/ioctl.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/hdlc/ioctl.h usr/include/linux/hdlc/ioctl.h

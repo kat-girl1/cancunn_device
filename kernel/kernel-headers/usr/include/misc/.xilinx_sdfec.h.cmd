@@ -1,1 +1,0 @@
-cmd_usr/include/misc/xilinx_sdfec.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/misc/xilinx_sdfec.h usr/include/misc/xilinx_sdfec.h

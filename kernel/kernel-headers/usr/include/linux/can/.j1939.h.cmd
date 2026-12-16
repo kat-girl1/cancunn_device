@@ -1,1 +1,0 @@
-cmd_usr/include/linux/can/j1939.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/can/j1939.h usr/include/linux/can/j1939.h

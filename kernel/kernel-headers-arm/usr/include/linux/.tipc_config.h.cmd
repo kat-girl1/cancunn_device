@@ -1,1 +1,0 @@
-cmd_usr/include/linux/tipc_config.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/tipc_config.h usr/include/linux/tipc_config.h

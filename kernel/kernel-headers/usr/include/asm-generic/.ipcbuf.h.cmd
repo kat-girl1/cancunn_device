@@ -1,1 +1,0 @@
-cmd_usr/include/asm-generic/ipcbuf.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/asm-generic/ipcbuf.h usr/include/asm-generic/ipcbuf.h

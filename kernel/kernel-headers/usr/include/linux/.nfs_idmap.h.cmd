@@ -1,1 +1,0 @@
-cmd_usr/include/linux/nfs_idmap.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/nfs_idmap.h usr/include/linux/nfs_idmap.h

@@ -56,6 +56,8 @@ from extract_utils.utils import (
 
 import re
 import subprocess
+import shutil
+from pathlib import Path
 
 
 #
@@ -169,6 +171,27 @@ def patch_libmtkcam_featurepolicy(
         f.seek(0x3e8f4)
         f.write(b'\x28\x02\x80\x52')
 
+def patch_libmtk_ril(
+    ctx: BlobFixupCtx,
+    file: File,
+    file_path: str,
+    *args,
+    **kwargs,
+):
+    with open(file_path, 'rb+') as f:
+        # Patch 1: 0x32ce98: cbz x4, 0x32ceec (a40200b4) -> b 0x32ceec (15000014)
+        f.seek(0x32ce98)
+        orig1 = f.read(4)
+        assert orig1 == b'\xa4\x02\x00\xb4', f'Unexpected bytes at 0x32ce98: {orig1.hex()}'
+        f.seek(0x32ce98)
+        f.write(b'\x15\x00\x00\x14')
+
+        # Patch 2: 0x32cee8: cbnz x4, 0x32ce9c (a4fdffb5) -> nop (1f2003d5)
+        f.seek(0x32cee8)
+        orig2 = f.read(4)
+        assert orig2 == b'\xa4\xfd\xff\xb5', f'Unexpected bytes at 0x32cee8: {orig2.hex()}'
+        f.seek(0x32cee8)
+        f.write(b'\x1f\x20\x03\xd5')
 
 #
 # Main device blob fixups
@@ -327,7 +350,7 @@ blob_fixups: blob_fixups_user_type = {
     # Sensors / camera compatibility
     #
     (
-        'vendor/lib64/sensors.moto.so',
+        'vendor/lib64/hw/sensors.moto.so',
     ):
         blob_fixup()
         .replace_needed('libutils.so', 'libutils-v32.so'),
@@ -439,6 +462,13 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/lib64/libmtkcam_featurepolicy.so':
         blob_fixup()
         .call(patch_libmtkcam_featurepolicy),
+
+    #
+    # libmtk-ril binary patch (force 4-arg AT+EAPNACT without dnn= TrafficDescriptor)
+    #
+    'vendor/lib64/libmtk-ril.so':
+        blob_fixup()
+        .call(patch_libmtk_ril),
 
 
     #
@@ -563,7 +593,36 @@ motcamera_module = ExtractUtilsModule(
 
 motcamera_module.add_proprietary_file('proprietary-files-motcamera.txt')
 
+def copy_telephony_extensions():
+    device_dir = Path(__file__).resolve().parent
+    android_root = device_dir.parents[2]
 
+    source = device_dir / 'telephony' / 'src'
+    destination = android_root / 'frameworks/opt/telephony/src/java'
+
+    if not source.is_dir():
+        raise FileNotFoundError(f'Missing Motorola sources: {source}')
+
+    java_files = list(source.rglob('*.java'))
+
+    if not java_files:
+        raise FileNotFoundError(f'No Java files found: {source}')
+        
+    destination.mkdir(parents=True, exist_ok=True)
+
+    for src in java_files:
+        relative = src.relative_to(source)
+        dst = destination / relative
+
+        dst.parent.mkdir(parents=True, exist_ok=True)
+        
+        if dst.exists() and dst.read_bytes() == src.read_bytes():
+            print(f'[telephony] Already current: {relative}')
+            continue
+
+        shutil.copy2(src, dst)
+        print(f'[telephony] Copied {relative}')
+        
 #
 # Run all three extraction modules together.
 #
@@ -582,6 +641,8 @@ if __name__ == '__main__':
         ],
     )
 
+    copy_telephony_extensions()
+    
     for module in [module, ims_module, motcamera_module]:
         remove_dir_contents(module.vendor_path)
 

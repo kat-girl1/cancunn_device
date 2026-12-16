@@ -179,9 +179,17 @@ PRODUCT_PACKAGES += \
     android.hardware.fastboot@1.1-impl-mock \
     fastbootd
 
+# ADB root (userdebug/eng only)
+ifneq ($(TARGET_BUILD_VARIANT),user)
+PRODUCT_PACKAGES += \
+    adb_root
+endif
+
+PRODUCT_NOT_DEBUGGABLE_IN_USERDEBUG := false
+
 # Fingerprint
-# PRODUCT_PACKAGES += \
-#     android.hardware.biometrics.fingerprint@2.1.vendor \
+PRODUCT_PACKAGES += \
+    android.hardware.biometrics.fingerprint@2.1.vendor
 # 	android.hardware.biometrics.fingerprint@1.0.vendor
 # PRODUCT_PACKAGES -= android.hardware.biometrics.fingerprint@1.0.vendor
 
@@ -228,23 +236,27 @@ PRODUCT_PACKAGES += \
     libpcap.vendor
 
 # IMS
-# PRODUCT_BOOT_JARS += \
-#     mediatek-common \
-#     mediatek-framework \
-#     mediatek-ims-base \
-#     mediatek-ims-oem-plugin
+PRODUCT_BOOT_JARS += \
+	moto-core_services \
+	moto-telephony \
+    mtk-telephony-common \
+    mtk-moto-telephony-ext
 
-# Tell system to install these into the product
-# PRODUCT_PACKAGES += \
-# 	mediatek-common \
-# 	mediatek-framework \
-#	mediatek-ims-base \
-#	mediatek-ims-oem-plugin
+PRODUCT_PACKAGES += \
+	moto-core_services \
+	moto-telephony \
+    mtk-telephony-common \
+    mtk-moto-telephony-ext
 
 # 09/14/26 20:50 > Added moto_telephony
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/permissions/privapp-permissions-com.mediatek.ims.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/privapp-permissions-com.mediatek.ims.xml \
 	$(LOCAL_PATH)/configs/permissions/moto-telephony.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/moto-telephony.xml \
+    $(LOCAL_PATH)/configs/permissions/privapp-permissions-cancunn.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/privapp-permissions-cancunn.xml
+
+# CXP carrier script (patched to route retus/tracfone to OP12)
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/init/vendor.mmi.cxp.sh:$(TARGET_COPY_OUT_VENDOR)/bin/vendor.mmi.cxp.sh
 
 # Keylayouts
 PRODUCT_COPY_FILES += \
@@ -307,6 +319,10 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
 	MotoActions
 
+# Motorola
+PRODUCT_PACKAGES += \
+    CarrierSettingsExt
+
 # NFC
 PRODUCT_PACKAGES += \
     android.hardware.nfc@1.2-service.st
@@ -331,10 +347,13 @@ PRODUCT_PACKAGES += \
     TelephonyOverlayCancunn \
     TetheringConfigResOverlayCancunn \
     WifiResOverlayCancunn \
+    CarrierConfigOverlayCancunn
     # MotoCoreSettingsExtCancunnOverlay \
     # MotoFrameworkResOverlayDeviceConfigCancunn \
     # ConfigDisplayBlanksAfterDozeCancunn \
     # MotoWiFiSSIDOverlayDeviceConfigCancunn
+
+PRODUCT_PACKAGE_OVERLAYS += $(LOCAL_PATH)/overlay
 
 # Permissions
 PRODUCT_COPY_FILES += \
@@ -436,6 +455,7 @@ PRODUCT_PACKAGES += \
     init.mt6855.rc \
     init.mt6855.power.rc \
     init.mt6855.usb.rc \
+    init.cancunn.system.rc \
     init.mtkgki.rc \
     init.oem.hw.sh \
     init.project.rc \
@@ -445,9 +465,9 @@ PRODUCT_PACKAGES += \
 	# init.android.hardware.graphics.composer@2.1-service.rc \
 
 PRODUCT_COPY_FILES += \
-	$(LOCAL_PATH)/rootdir/etc/fstab.mt6855:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/first_stage_ramdisk/fstab.mt6855 \
-	$(LOCAL_PATH)/rootdir/etc/init.recovery.mt6855.rc:$(TARGET_COPY_OUT_RECOVERY)/root/init.recovery.mt6855.rc \
-    $(LOCAL_PATH)/rootdir/etc/init.recovery.mt6855.rc:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/init.recovery.mt6855.rc
+	$(LOCAL_PATH)/init/fstab.mt6855:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/first_stage_ramdisk/fstab.mt6855 \
+	$(LOCAL_PATH)/init/init.recovery.mt6855.rc:$(TARGET_COPY_OUT_RECOVERY)/root/init.recovery.mt6855.rc \
+    $(LOCAL_PATH)/init/init.recovery.mt6855.rc:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/init.recovery.mt6855.rc
 	# $(LOCAL_PATH)/rootdir/etc/init.cancunn.composer.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.cancunn.composer.rc
 
 # Motorola properties
@@ -512,9 +532,8 @@ PRODUCT_SOONG_NAMESPACES += \
 	$(LOCAL_PATH)/shims/libnativewindow \
 	$(LOCAL_PATH)/shims/aeabi \
 	$(LOCAL_PATH)/prebuilts/framework \
-	$(LOCAL_PATH)/rootdir \
 	$(LOCAL_PATH)/lights \
-	$(LOCAL_PATH)/rootdir/etc
+	$(LOCAL_PATH)/init
 	# $(LOCAL_PATH)/app/DolbyManager
 
 # Thermal
@@ -548,7 +567,7 @@ PRODUCT_PACKAGES += \
 
 # Not found in cancunn stock-files
 PRODUCT_PACKAGES += \
-	libutils-v32 \
+	libutils-v32
 	# libutils-v31
 	# libstagefright_foundation-v33 \
 

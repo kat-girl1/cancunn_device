@@ -1,1 +1,0 @@
-cmd_usr/include/linux/netfilter_bridge/ebt_log.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/netfilter_bridge/ebt_log.h usr/include/linux/netfilter_bridge/ebt_log.h

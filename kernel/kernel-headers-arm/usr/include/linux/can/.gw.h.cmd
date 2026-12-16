@@ -1,1 +1,0 @@
-cmd_usr/include/linux/can/gw.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/can/gw.h usr/include/linux/can/gw.h

@@ -1,0 +1,3 @@
+on property:sys.boot_completed=1 && property:persist.sys.nfc.initialized=
+    exec - root -- /system/bin/svc nfc disable
+    setprop persist.sys.nfc.initialized 1

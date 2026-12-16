@@ -1,1 +1,0 @@
-cmd_usr/include/linux/tty_flags.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/tty_flags.h usr/include/linux/tty_flags.h

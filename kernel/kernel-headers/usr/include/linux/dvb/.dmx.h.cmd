@@ -1,1 +1,0 @@
-cmd_usr/include/linux/dvb/dmx.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/dvb/dmx.h usr/include/linux/dvb/dmx.h

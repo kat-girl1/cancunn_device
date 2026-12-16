@@ -1,1 +1,0 @@
-cmd_usr/include/rdma/bnxt_re-abi.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/rdma/bnxt_re-abi.h usr/include/rdma/bnxt_re-abi.h

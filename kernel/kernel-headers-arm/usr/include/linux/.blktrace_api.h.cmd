@@ -1,1 +1,0 @@
-cmd_usr/include/linux/blktrace_api.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/blktrace_api.h usr/include/linux/blktrace_api.h

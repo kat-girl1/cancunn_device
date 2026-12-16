@@ -1,1 +1,0 @@
-cmd_usr/include/linux/capability.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/capability.h usr/include/linux/capability.h

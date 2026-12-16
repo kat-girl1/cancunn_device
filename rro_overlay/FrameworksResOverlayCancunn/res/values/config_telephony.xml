@@ -26,6 +26,12 @@
          an empty string is passed in -->
     <string name="config_wlan_network_service_class" translatable="false">com.mediatek.internal.telephony.IWlanNetworkService</string>
 
+    <!-- Gemini says this'll make shit connect -->
+    <string name="config_wwan_data_service_class" translatable="false">com.android.internal.telephony.data.CellularDataService</string> 
+    <string name="config_wwan_network_service_class" translatable="false">com.android.internal.telephony.CellularNetworkService</string>
+    <!-- 11/28/26 21:44 > T'weren't this one
+    <string name="config_wwan_network_service_class" translatable="false">com.motorola.android.internal.telephony.MtkCellularNetworkService</string> -->
+
     <!-- Configure tcp buffer sizes per network type in the form:
          network-type:rmem_min,rmem_def,rmem_max,wmem_min,wmem_def,wmem_max
 

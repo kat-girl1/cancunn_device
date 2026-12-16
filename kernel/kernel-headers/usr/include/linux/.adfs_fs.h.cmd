@@ -1,1 +1,0 @@
-cmd_usr/include/linux/adfs_fs.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/adfs_fs.h usr/include/linux/adfs_fs.h

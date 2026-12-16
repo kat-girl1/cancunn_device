@@ -1,1 +1,0 @@
-cmd_usr/include/linux/hash_info.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/hash_info.h usr/include/linux/hash_info.h

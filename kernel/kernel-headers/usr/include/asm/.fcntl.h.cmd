@@ -1,1 +1,0 @@
-cmd_usr/include/asm/fcntl.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/arch/arm64/include/uapi/asm/fcntl.h usr/include/asm/fcntl.h

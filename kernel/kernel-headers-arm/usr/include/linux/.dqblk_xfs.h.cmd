@@ -1,1 +1,0 @@
-cmd_usr/include/linux/dqblk_xfs.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/dqblk_xfs.h usr/include/linux/dqblk_xfs.h

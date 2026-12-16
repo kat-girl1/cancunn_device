@@ -1,1 +1,0 @@
-cmd_usr/include/sound/firewire.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/sound/firewire.h usr/include/sound/firewire.h

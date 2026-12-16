@@ -1,1 +1,0 @@
-cmd_usr/include/linux/serial_core.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/serial_core.h usr/include/linux/serial_core.h

@@ -1,1 +1,0 @@
-cmd_usr/include/linux/openat2.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/openat2.h usr/include/linux/openat2.h

@@ -1,1 +1,0 @@
-cmd_usr/include/linux/baycom.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/baycom.h usr/include/linux/baycom.h

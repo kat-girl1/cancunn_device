@@ -1,1 +1,0 @@
-cmd_usr/include/linux/usb/charger.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/usb/charger.h usr/include/linux/usb/charger.h

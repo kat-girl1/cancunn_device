@@ -1,1 +1,0 @@
-cmd_usr/include/linux/elf-em.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/elf-em.h usr/include/linux/elf-em.h

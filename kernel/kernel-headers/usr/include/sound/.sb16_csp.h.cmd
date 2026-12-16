@@ -1,1 +1,0 @@
-cmd_usr/include/sound/sb16_csp.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/sound/sb16_csp.h usr/include/sound/sb16_csp.h

@@ -1,1 +1,0 @@
-cmd_usr/include/linux/bpf_perf_event.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/bpf_perf_event.h usr/include/linux/bpf_perf_event.h

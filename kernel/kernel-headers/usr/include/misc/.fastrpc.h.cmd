@@ -1,1 +1,0 @@
-cmd_usr/include/misc/fastrpc.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/misc/fastrpc.h usr/include/misc/fastrpc.h

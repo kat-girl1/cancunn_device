@@ -1,1 +1,0 @@
-cmd_usr/include/linux/parport.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/parport.h usr/include/linux/parport.h

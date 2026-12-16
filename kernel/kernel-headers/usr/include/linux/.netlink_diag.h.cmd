@@ -1,1 +1,0 @@
-cmd_usr/include/linux/netlink_diag.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/netlink_diag.h usr/include/linux/netlink_diag.h

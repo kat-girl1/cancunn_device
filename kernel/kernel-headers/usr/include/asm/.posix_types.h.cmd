@@ -1,1 +1,0 @@
-cmd_usr/include/asm/posix_types.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/arch/arm64/include/uapi/asm/posix_types.h usr/include/asm/posix_types.h

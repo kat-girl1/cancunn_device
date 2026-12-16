@@ -1,1 +1,0 @@
-cmd_usr/include/linux/byteorder/little_endian.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/byteorder/little_endian.h usr/include/linux/byteorder/little_endian.h

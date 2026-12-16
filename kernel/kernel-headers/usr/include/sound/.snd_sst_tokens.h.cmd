@@ -1,1 +1,0 @@
-cmd_usr/include/sound/snd_sst_tokens.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/sound/snd_sst_tokens.h usr/include/sound/snd_sst_tokens.h

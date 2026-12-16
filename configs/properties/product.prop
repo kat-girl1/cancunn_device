@@ -1,1 +1,21 @@
+# Kat_Nekosby was here!
+# file: product.prop
 
+# Motorola SKU-specific properties
+import /product/etc/motorola/props/hardware.sku.${ro.boot.hardware.sku}.prop
+
+# Motorola carrier-specific properties
+import /product/etc/motorola/props/carrier.${ro.boot.carrier}.prop
+import /product/etc/motorola/props/carrier.${ro.boot.carrier}.${ro.boot.device}.prop
+
+ro.mot.build.customerid=global
+persist.wm.extensions.enabled=true
+ro.support_one_handed_mode=true
+
+# Stock-15 Product Telephony / Verizon Properties
+ro.telephony.default_network=26,26
+ro.telephony.esim_slot_id=1
+ril.subscription.types=RUIM
+vzw.sys.basicphone=false
+vzw.sys.cdmaless=true
+ro.vzw.sys.singlesku=false

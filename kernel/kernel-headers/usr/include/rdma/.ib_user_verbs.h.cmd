@@ -1,1 +1,0 @@
-cmd_usr/include/rdma/ib_user_verbs.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/rdma/ib_user_verbs.h usr/include/rdma/ib_user_verbs.h

@@ -1,1 +1,0 @@
-cmd_usr/include/linux/ptrace.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/ptrace.h usr/include/linux/ptrace.h

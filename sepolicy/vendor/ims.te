@@ -1,0 +1,3 @@
+# Allow MTK IMS/RCS userspace to read the radio control properties.
+get_prop(volte_rcs_ua, radio_control_prop)
+

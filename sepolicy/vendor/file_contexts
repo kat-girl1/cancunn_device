@@ -2,6 +2,7 @@
 # Kat_Nekosby Was Here!
 # Cancunn Vendor Sepolicy
 # 10/15/26 19:56 > dolby hardware dms from 2.0 to 2.1
+# 11/25/26 > Added Sensors @2.1
 # ==================================
 
 # Camera
@@ -18,3 +19,5 @@
 # Lights
 /vendor/bin/hw/android\.hardware\.lights-service\.cancunn    u:object_r:hal_light_default_exec:s0
 
+# Sensors
+/vendor/bin/hw/android\.hardware\.sensors@2\.1-service\.cancunn-multihal    u:object_r:hal_sensors_default_exec:s0

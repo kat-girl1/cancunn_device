@@ -1,1 +1,0 @@
-cmd_usr/include/asm-generic/shmbuf.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/asm-generic/shmbuf.h usr/include/asm-generic/shmbuf.h

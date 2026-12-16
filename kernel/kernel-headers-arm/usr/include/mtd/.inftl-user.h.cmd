@@ -1,1 +1,0 @@
-cmd_usr/include/mtd/inftl-user.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/mtd/inftl-user.h usr/include/mtd/inftl-user.h

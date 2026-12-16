@@ -1,1 +1,0 @@
-cmd_usr/include/linux/nfsd/debug.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/nfsd/debug.h usr/include/linux/nfsd/debug.h

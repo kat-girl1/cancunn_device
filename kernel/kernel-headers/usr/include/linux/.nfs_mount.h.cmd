@@ -1,1 +1,0 @@
-cmd_usr/include/linux/nfs_mount.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/nfs_mount.h usr/include/linux/nfs_mount.h

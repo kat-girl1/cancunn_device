@@ -1,1 +1,0 @@
-cmd_usr/include/linux/map_to_7segment.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/map_to_7segment.h usr/include/linux/map_to_7segment.h

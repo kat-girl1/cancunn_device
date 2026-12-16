@@ -1,1 +1,0 @@
-cmd_usr/include/linux/matroxfb.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/matroxfb.h usr/include/linux/matroxfb.h

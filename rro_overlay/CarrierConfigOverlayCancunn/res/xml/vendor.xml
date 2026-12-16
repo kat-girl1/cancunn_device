@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<carrier_config_list>
+    <carrier_config mcc="311" mnc="480" gid1="BA01270000000000">
+        <boolean name="carrier_allow_deflect_ims_call_bool" value="false" />
+        <boolean name="carrier_allow_transfer_ims_call_bool" value="true" />
+        <boolean name="carrier_allow_turnoff_ims_bool" value="false" />
+        <boolean name="carrier_cross_sim_ims_available_bool" value="true" />
+        <boolean name="carrier_volte_available_bool" value="true" />
+        <boolean name="carrier_wfc_ims_available_bool" value="true" />
+        <boolean name="config_update_volte_icon" value="false" />
+        <boolean name="hide_ims_apn_bool" value="true" />
+        <boolean name="support_emergency_sms_over_ims_bool" value="true" />
+        <boolean name="use_sms_callback_mode_bool" value="true" />
+    </carrier_config>
+</carrier_config_list>

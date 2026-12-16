@@ -1,3 +1,13 @@
-# system.prop — Radio  
-vendor.rild.libargs=-d /dev/ttyC0  
-vendor.rild.libpath=mtk-ril.so
+# Kat_Nekosby was here!
+# file: system.prop
+
+# AOSP ImsManager availability overrides
+persist.dbg.ims_volte_enable=1
+persist.dbg.volte_avail_ovr=1
+persist.dbg.vt_avail_ovr=1
+persist.dbg.wfc_avail_ovr=1
+
+# System Radio / Multi-SIM
+persist.radio.multisim.config=dsds
+persist.radio.mode_pref_nv10=1
+persist.radio.call_type=1

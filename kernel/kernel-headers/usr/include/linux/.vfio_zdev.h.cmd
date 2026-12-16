@@ -1,1 +1,0 @@
-cmd_usr/include/linux/vfio_zdev.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/vfio_zdev.h usr/include/linux/vfio_zdev.h

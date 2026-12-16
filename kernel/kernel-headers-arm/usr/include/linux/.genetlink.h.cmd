@@ -1,1 +1,0 @@
-cmd_usr/include/linux/genetlink.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/genetlink.h usr/include/linux/genetlink.h

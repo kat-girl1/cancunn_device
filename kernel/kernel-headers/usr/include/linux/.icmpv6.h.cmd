@@ -1,1 +1,0 @@
-cmd_usr/include/linux/icmpv6.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/icmpv6.h usr/include/linux/icmpv6.h

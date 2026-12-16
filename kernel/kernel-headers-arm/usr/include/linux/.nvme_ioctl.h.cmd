@@ -1,1 +1,0 @@
-cmd_usr/include/linux/nvme_ioctl.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/nvme_ioctl.h usr/include/linux/nvme_ioctl.h

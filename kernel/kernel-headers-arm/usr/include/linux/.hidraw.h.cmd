@@ -1,1 +1,0 @@
-cmd_usr/include/linux/hidraw.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/hidraw.h usr/include/linux/hidraw.h

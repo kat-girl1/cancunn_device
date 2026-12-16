@@ -1,1 +1,0 @@
-cmd_usr/include/linux/dm-log-userspace.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/dm-log-userspace.h usr/include/linux/dm-log-userspace.h

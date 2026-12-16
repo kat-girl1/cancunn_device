@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- Kat_Nekosby was here! -->
+
+<injection package="com.motorola.android.internal.telephony.MtkTelephonyComponentFactory"
+        jar="/system/framework/mtk-telephony-common.jar:/system/framework/mtk-moto-telephony-ext.jar">
+    <components>
+        <component>com.android.internal.telephony.RIL</component>
+        <component>com.android.internal.telephony.GsmCdmaPhone</component>
+        <component>com.android.internal.telephony.ServiceStateTracker</component>
+        <component>com.android.internal.telephony.data.DataConfigManager</component>
+        <component>com.android.internal.telephony.data.DataNetworkController</component>
+        <component>com.android.internal.telephony.data.DataProfileManager</component>
+        <component>com.android.internal.telephony.data.DataRetryManager</component>
+        <component>com.android.internal.telephony.data.DataSettingsManager</component>
+        <component>com.android.internal.telephony.data.PhoneSwitcher</component>
+        <component>com.android.internal.telephony.data.TelephonyNetworkAgent</component>
+    </components>
+</injection>

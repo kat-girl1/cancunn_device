@@ -1,1 +1,0 @@
-cmd_usr/include/linux/tc_act/tc_gate.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/tc_act/tc_gate.h usr/include/linux/tc_act/tc_gate.h

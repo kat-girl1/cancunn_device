@@ -1,1 +1,0 @@
-cmd_usr/include/linux/usb/midi.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/usb/midi.h usr/include/linux/usb/midi.h

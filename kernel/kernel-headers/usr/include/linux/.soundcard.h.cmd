@@ -1,1 +1,0 @@
-cmd_usr/include/linux/soundcard.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/soundcard.h usr/include/linux/soundcard.h

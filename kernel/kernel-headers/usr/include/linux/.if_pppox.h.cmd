@@ -1,1 +1,0 @@
-cmd_usr/include/linux/if_pppox.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/if_pppox.h usr/include/linux/if_pppox.h

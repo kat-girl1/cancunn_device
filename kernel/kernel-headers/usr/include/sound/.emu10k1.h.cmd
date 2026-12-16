@@ -1,1 +1,0 @@
-cmd_usr/include/sound/emu10k1.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/sound/emu10k1.h usr/include/sound/emu10k1.h

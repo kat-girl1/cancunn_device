@@ -56,6 +56,8 @@ DEVICE_MANIFEST_FILE += \
 	$(DEVICE_PATH)/configs/vintf/manifest/manifest_android.hardware.drm@1.4-service.widevine.xml \
 	$(DEVICE_PATH)/configs/vintf/manifest/manifest_clientapi.xml \
 	$(DEVICE_PATH)/configs/vintf/manifest/manifest_media_c2_V1_1_dolbydax39.xml \
+	$(DEVICE_PATH)/configs/vintf/manifest/manifest_cameraprovider.xml \
+	$(DEVICE_PATH)/configs/vintf/manifest/manifest_IMoto_Fingerprint.xml \
 	$(DEVICE_PATH)/configs/vintf/manifest/vendor.dolby.hardware.dms.xml
 
 DEVICE_MATRIX_FILE := $(DEVICE_PATH)/configs/vintf/compatibility_matrix.xml
@@ -120,7 +122,7 @@ AB_OTA_PARTITIONS += \
     vendor \
     vendor_boot \
     vendor_dlkm
-	
+
 BOARD_FLASH_BLOCK_SIZE := 262144
 
 BOARD_BOOTIMAGE_PARTITION_SIZE := 67108864
@@ -154,10 +156,10 @@ TARGET_PRODUCT_PROP += $(DEVICE_PATH)/configs/properties/product.prop
 TARGET_SYSTEM_PROP += $(DEVICE_PATH)/configs/properties/system.prop
 TARGET_VENDOR_PROP += $(DEVICE_PATH)/configs/properties/vendor.prop
 
-# Recovery 
+# Recovery
 BOARD_MOVE_RECOVERY_RESOURCES_TO_VENDOR_BOOT := true
 BOARD_INCLUDE_RECOVERY_RAMDISK_IN_VENDOR_BOOT := true
-TARGET_RECOVERY_FSTAB := $(DEVICE_PATH)/rootdir/etc/fstab.mt6855
+TARGET_RECOVERY_FSTAB := $(DEVICE_PATH)/init/fstab.mt6855
 TARGET_RECOVERY_PIXEL_FORMAT := BGRA_8888
 TARGET_RECOVERY_UI_MARGIN_HEIGHT := 165
 TARGET_USERIMAGES_USE_F2FS := true
@@ -185,14 +187,17 @@ BOARD_AVB_ENABLE := true
 BOARD_AVB_ALGORITHM := SHA256_RSA2048
 BOARD_AVB_KEY_PATH := external/avb/test/data/testkey_rsa2048.pem
 BOARD_AVB_MAKE_VBMETA_IMAGE_ARGS += --set_hashtree_disabled_flag
-BOARD_AVB_ROLLBACK_INDEX := 10
+BOARD_AVB_ROLLBACK_INDEX := 32
+BOARD_AVB_MAKE_VBMETA_IMAGE_ARGS += --prop HAB_META:cancunn_50
 BOARD_MOVE_GSI_AVB_KEYS_TO_VENDOR_BOOT := true
 
 BOARD_AVB_VBMETA_SYSTEM := system product system_ext
 BOARD_AVB_VBMETA_SYSTEM_ALGORITHM := $(BOARD_AVB_ALGORITHM)
 BOARD_AVB_VBMETA_SYSTEM_KEY_PATH := $(BOARD_AVB_KEY_PATH)
-BOARD_AVB_VBMETA_SYSTEM_ROLLBACK_INDEX := 10
+BOARD_AVB_MAKE_VBMETA_SYSTEM_IMAGE_ARGS += --prop HAB_META:cancunn_50
+BOARD_AVB_VBMETA_SYSTEM_ROLLBACK_INDEX := 32
 BOARD_AVB_VBMETA_SYSTEM_ROLLBACK_INDEX_LOCATION := 2
+# Changed ROLLBACK_INDEX from 10 > 32 to match stock
 
 # Proprietary blobs
 include vendor/motorola/cancunn/BoardConfigVendor.mk

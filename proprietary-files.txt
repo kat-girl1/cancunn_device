@@ -263,7 +263,7 @@ vendor/lib64/vendor.mediatek.hardware.bluetooth.audio@2.2.so
 
 # Camera
 
--vendor/lib64/mt6855/libmtkcam_imem.so;SYMLINK=vendor/lib64/libmtkcam_imem.so
+vendor/lib64/mt6855/libmtkcam_imem.so;SYMLINK=vendor/lib64/libmtkcam_imem.so
 vendor/bin/hw/com.motorola.hardware.display.panel@1.2-service
 vendor/bin/hw/mt6855/camerahalserver;SYMLINK=vendor/bin/hw/camerahalserver
 vendor/bin/mt6855/jpegtool;SYMLINK=vendor/bin/jpegtool
@@ -879,8 +879,8 @@ vendor/lib64/vendor.mediatek.hardware.netdagent@1.0.so
 
 # Display
 
--vendor/lib/mt6855/libdpframework.so;SYMLINK=vendor/lib/libdpframework.so
--vendor/lib64/mt6855/libdpframework.so;SYMLINK=vendor/lib64/libdpframework.so
+vendor/lib/mt6855/libdpframework.so;SYMLINK=vendor/lib/libdpframework.so
+vendor/lib64/mt6855/libdpframework.so;SYMLINK=vendor/lib64/libdpframework.so
 vendor/bin/hw/mt6855/android.hardware.graphics.allocator@4.0-service-mediatek.mt6855;SYMLINK=vendor/bin/hw/android.hardware.graphics.allocator@4.0-service-mediatek
 vendor/bin/hw/vendor.mediatek.hardware.pq@2.2-service
 vendor/etc/cust_color_0.xml
@@ -1000,7 +1000,7 @@ vendor/lib64/vendor.trustonic.alps.alps_device@1.1.so
 vendor/lib64/vendor.trustonic.tee.tui@1.0.so
 vendor/lib64/vendor.trustonic.tee@1.0.so
 vendor/lib64/vendor.trustonic.tee@1.1.so
-# vendor/lib64/com.motorola.hardware.biometric.fingerprint@1.0.so
+vendor/lib64/com.motorola.hardware.biometric.fingerprint@1.0.so;MODULE=moto_fingerprint_impl
 
 # Firmware
 
@@ -1242,6 +1242,9 @@ vendor/lib64/libtrm.so
 
 # IMS / RIL / Telephony
 
+product/priv-app/vzwPhoneExt/vzwPhoneExt.apk;PRESIGNED
+product/etc/permissions/privapp-permissions-com.motorola.vzw.phone.extensions.xml
+product/etc/motorola/bgintents/com.motorola.vzw.phone.extensions.bgintents.xml
 product/etc/CarrierSettings/carrier_list.pb
 vendor/bin/ccci_fsd
 vendor/bin/ccci_mdinit
@@ -1295,6 +1298,7 @@ vendor/lib64/hw/vendor.mediatek.hardware.mms@1.6-impl.so
 vendor/lib64/hw/vendor.mediatek.hardware.nvram@1.1-impl.so
 vendor/lib64/libcarrierconfig.so
 vendor/lib64/libccci_util.so
+system_ext/lib64/libccci_util_sys.so
 vendor/lib64/libcustom_nvram.so
 vendor/lib64/libgwsd-ril.so
 vendor/lib64/libgwsdv2-ril.so
@@ -1332,6 +1336,13 @@ vendor/lib64/vendor.mediatek.hardware.mtkradioex@3.0.so
 vendor/lib64/vendor.mediatek.hardware.nvram@1.0.so
 vendor/lib64/vendor.mediatek.hardware.nvram@1.1.so
 vendor/lib64/vendor.mediatek.hardware.radio_op@3.0.so
+system_ext/lib/vendor.mediatek.hardware.mtkradioex.rsu-V1-ndk.so
+system_ext/lib/vendor.mediatek.hardware.mtkradioex.se-V1-ndk.so
+system_ext/lib/vendor.mediatek.hardware.mtkradioex.sim-V1-ndk.so
+system_ext/lib64/vendor.mediatek.hardware.mtkradioex.rsu-V1-ndk.so
+system_ext/lib64/vendor.mediatek.hardware.mtkradioex.se-V1-ndk.so
+system_ext/lib64/vendor.mediatek.hardware.mtkradioex.sim-V1-ndk.so
+
 
 # Media
 
@@ -1451,6 +1462,93 @@ vendor/lib64/vendor.mediatek.hardware.apuware.hmp@1.0.so
 vendor/lib64/vendor.mediatek.hardware.apuware.utils@2.0.so
 vendor/lib64/VP9SecureVdecCA.so
 
+# Modem certificates
+
+vendor/etc/md/cacerts/ikev2/DigiCertGlobalRootCA.crt
+vendor/etc/md/cacerts/ikev2/DigiCertGlobalRootG2.crt
+vendor/etc/md/cacerts/ikev2/DigiCertGlobalRootG3.crt
+vendor/etc/md/cacerts/ikev2/Entrust.net_Certification_Authority_2048.cer
+vendor/etc/md/cacerts/ikev2/EntrustRootCertificationAuthorityG2_root.crt
+vendor/etc/md/cacerts/ikev2/GeoTrust_PCA_G3_Root.der
+vendor/etc/md/cacerts/ikev2/GeoTrust_Primary_CA.der
+vendor/etc/md/cacerts/ikev2/GeoTrust_Primary_CA_G2_ECC.der
+vendor/etc/md/cacerts/ikev2/GlobalSign_root_CA.crt
+vendor/etc/md/cacerts/ikev2/GoDaddyRootCertificateAuthorityG2.crt
+vendor/etc/md/cacerts/ikev2/IdenTrustCommercialRootCA1.cer
+vendor/etc/md/cacerts/ikev2/LibertyGlobalEnterprise-Root-CA-G1.crt
+vendor/etc/md/cacerts/ikev2/Root_CA_1003.crt
+vendor/etc/md/cacerts/ikev2/Root-R3.cer
+vendor/etc/md/cacerts/ikev2/thawte.der
+vendor/etc/md/cacerts/ikev2/USERTrustRSACertificationAuthority.crt
+vendor/etc/md/cacerts/ikev2/VeriSignClass3G4.der
+vendor/etc/md/cacerts/ikev2/VeriSignClass3G5.der
+vendor/etc/md/cacerts/ikev2/VeriSignUniversalRootCertification.der
+vendor/etc/md/cacerts/tls/AAACertificateServices.crt
+vendor/etc/md/cacerts/tls/certSIGN_ROOT_CA.crt
+vendor/etc/md/cacerts/tls/certSIGNROOTCA.crt
+vendor/etc/md/cacerts/tls/CertumCA.crt
+vendor/etc/md/cacerts/tls/CertumOrganizationValidationCASHA2.crt
+vendor/etc/md/cacerts/tls/CertumTrustedNetworkCA.crt
+vendor/etc/md/cacerts/tls/CyberTrustJapanPublicCAG3.crt
+vendor/etc/md/cacerts/tls/DigiCertGlobalRootCA.crt
+vendor/etc/md/cacerts/tls/DigiCertGlobalRootG2.crt
+vendor/etc/md/cacerts/tls/DigiCertSHA2SecureServerCA.crt
+vendor/etc/md/cacerts/tls/DomenySslDvCertificationAuthority.crt
+vendor/etc/md/cacerts/tls/EntrustCertificationAuthorityL1K.cer
+vendor/etc/md/cacerts/tls/EntrustRootCertificationAuthority.crt
+vendor/etc/md/cacerts/tls/EntrustRootCertificationAuthorityG2.crt
+vendor/etc/md/cacerts/tls/EntrustRootCertificationAuthorityG2_root.crt
+vendor/etc/md/cacerts/tls/GoDaddyRootCertificateAuthorityG2.crt
+vendor/etc/md/cacerts/tls/GoDaddySecureCertificateAuthorityG2.crt
+vendor/etc/md/cacerts/tls/KPN_BV_PKIoverheid_Organisatie_Server_CA-G3_2019.cer
+vendor/etc/md/cacerts/tls/StaatDerNederlandenEVRootCA.crt
+vendor/etc/md/cacerts/tls/StaatderNederlandenOrganisatieServicesCA-G3.cer
+vendor/etc/md/cacerts/tls/StaatderNederlandenRootCA-G3.cer
+
+# SUPL certificates
+
+vendor/etc/security/cacerts_supl/111e6273.0
+vendor/etc/security/cacerts_supl/1a700a7f.0
+vendor/etc/security/cacerts_supl/1e8e7201.0
+vendor/etc/security/cacerts_supl/245cc582.0
+vendor/etc/security/cacerts_supl/399e7759.0
+vendor/etc/security/cacerts_supl/399e7759.1
+vendor/etc/security/cacerts_supl/399e7759.2
+vendor/etc/security/cacerts_supl/3ad48a91.0
+vendor/etc/security/cacerts_supl/455f1b52.0
+vendor/etc/security/cacerts_supl/4bcd7fc4.0
+vendor/etc/security/cacerts_supl/4bcd7fc4.1
+vendor/etc/security/cacerts_supl/524d9b43.0
+vendor/etc/security/cacerts_supl/594f1775.0
+vendor/etc/security/cacerts_supl/608d335b.0
+vendor/etc/security/cacerts_supl/6d4bcacf.0
+vendor/etc/security/cacerts_supl/75680d2e.0
+vendor/etc/security/cacerts_supl/7651b327.0
+vendor/etc/security/cacerts_supl/79701ca5.0
+vendor/etc/security/cacerts_supl/7d453d8f.0
+vendor/etc/security/cacerts_supl/876bdba8.0
+vendor/etc/security/cacerts_supl/876bdba8.1
+vendor/etc/security/cacerts_supl/a2c66da8.0
+vendor/etc/security/cacerts_supl/b0f3e76e.0
+vendor/etc/security/cacerts_supl/c542733d.0
+vendor/etc/security/cacerts_supl/c90bc37d.0
+vendor/etc/security/cacerts_supl/ed39abd0.0
+vendor/etc/security/cacerts_supl/f336e3d1.0
+vendor/etc/security/cacerts_supl/facacbc6.0
+vendor/etc/security/cacerts_supl/lab/18dc3a8d.0
+vendor/etc/security/cacerts_supl/lab/1bc5ca0c.0
+vendor/etc/security/cacerts_supl/lab/1bc5ca0c.1
+vendor/etc/security/cacerts_supl/lab/2cbfcc3a.0
+vendor/etc/security/cacerts_supl/lab/35ef1c14.0
+vendor/etc/security/cacerts_supl/lab/399e7759.0
+vendor/etc/security/cacerts_supl/lab/586933d9.0
+vendor/etc/security/cacerts_supl/lab/66272d0d.0
+vendor/etc/security/cacerts_supl/lab/6f1dbe5e.0
+vendor/etc/security/cacerts_supl/lab/b5805141.0
+vendor/etc/security/cacerts_supl/lab/b805b58a.0
+vendor/etc/security/cacerts_supl/lab/ed7b215e.0
+vendor/etc/security/cacerts_supl/lab/ef4b31e6.0
+
 # NFC
 
 vendor/bin/hw/android.hardware.secure_element@1.2-service-mediatek
@@ -1536,7 +1634,7 @@ vendor/lib64/vendor.mediatek.hardware.power@2.0.so
 
 # Sensors
 
--vendor/etc/vintf/manifest/memtrack-mediatek.xml
+vendor/etc/vintf/manifest/memtrack-mediatek.xml
 vendor/bin/hw/android.hardware.memtrack-service.mediatek
 vendor/etc/motorola/sensors/mot_sensor_settings.json
 vendor/lib/librgbwlightsensor.so
@@ -1551,7 +1649,7 @@ vendor/lib64/mt6855/libcam.halsensor.hwintegration.so;SYMLINK=vendor/lib64/libca
 vendor/lib64/mt6855/libcam.halsensor.so;SYMLINK=vendor/lib64/libcam.halsensor.so
 vendor/lib64/mt6855/libcam.utils.sensorprovider.so;SYMLINK=vendor/lib64/libcam.utils.sensorprovider.so
 vendor/lib64/mt6855/libmemtrack_GL.so;SYMLINK=vendor/lib64/libmemtrack_GL.so
-vendor/lib64/sensors.moto.so;DISABLE_DEPS
+vendor/lib64/sensors.moto.so:vendor/lib64/hw/sensors.moto.so;DISABLE_DEPS
 
 # Wi-Fi
 
@@ -1696,7 +1794,7 @@ vendor/bin/init.mmi.shutdown.sh
 vendor/bin/init.mmi.touch.sh
 vendor/bin/motobox;SYMLINK=vendor/bin/expat
 vendor/bin/sns_mot_client
-vendor/bin/vendor.mmi.cxp.sh
+# vendor/bin/vendor.mmi.cxp.sh
 vendor/etc/mot_spn_table
 vendor/etc/mtk_vext_info
 vendor/etc/public.libraries.txt
@@ -1704,6 +1802,7 @@ vendor/etc/special_pws_channel.xml
 vendor/etc/vhw.xml
 vendor/lib64/libstfactory-vendor.so
 vendor/lib64/vendor.mediatek.hardware.atci@1.0.so
+product/priv-app/CarrierSettingsExt/CarrierSettingsExt.apk
 
 # Other / Review
 

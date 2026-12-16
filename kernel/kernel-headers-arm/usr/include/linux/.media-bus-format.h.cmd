@@ -1,1 +1,0 @@
-cmd_usr/include/linux/media-bus-format.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/media-bus-format.h usr/include/linux/media-bus-format.h

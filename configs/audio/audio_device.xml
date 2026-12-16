@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <root>
     <card name="mt6855mt6369" />
+   <!-- <outputdevice name="RCV_OUT" path="I2S3"/>-->
     <mixercontrol>
         <versioncontrol value="1.01">
         </versioncontrol>

@@ -1,1 +1,0 @@
-cmd_usr/include/sound/skl-tplg-interface.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/sound/skl-tplg-interface.h usr/include/sound/skl-tplg-interface.h

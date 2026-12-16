@@ -1,1 +1,0 @@
-cmd_usr/include/linux/spi/spidev.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/spi/spidev.h usr/include/linux/spi/spidev.h

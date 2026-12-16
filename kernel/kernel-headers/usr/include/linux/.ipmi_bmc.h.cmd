@@ -1,1 +1,0 @@
-cmd_usr/include/linux/ipmi_bmc.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/ipmi_bmc.h usr/include/linux/ipmi_bmc.h

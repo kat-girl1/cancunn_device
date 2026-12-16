@@ -1,1 +1,0 @@
-cmd_usr/include/linux/dma-heap.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/dma-heap.h usr/include/linux/dma-heap.h

@@ -4,8 +4,8 @@
 # Motorola Camera Applications
 # -----------------------------------------------------------------------------
 
--product/app/MotCamera3AI/MotCamera3AI.apk;PRESIGNED
--product/priv-app/MotCamera4/MotCamera4.apk;OVERRIDES=Aperture,Camera,Camera2,GoogleCameraGo,GCamGOPrebuilt;PRESIGNED
+product/app/MotCamera3AI/MotCamera3AI.apk;PRESIGNED
+product/priv-app/MotCamera4/MotCamera4.apk;OVERRIDES=Aperture,Camera,Camera2,GoogleCameraGo,GCamGOPrebuilt;PRESIGNED
 
 
 # -----------------------------------------------------------------------------
@@ -26,23 +26,23 @@
 # Motorola Camera / Signature Framework
 # -----------------------------------------------------------------------------
 
--system/app/MotoSignatureApp/MotoSignatureApp.apk;PRESIGNED
+system/app/MotoSignatureApp/MotoSignatureApp.apk;PRESIGNED
 
 -system/etc/permissions/com.motorola.motosignature.xml
 -system/etc/permissions/moto-core_services.xml
 -system/etc/permissions/moto-settings.xml
 
--system/framework/com.motorola.motosignature.jar
--system/framework/moto-core_services.jar
--system/framework/moto-settings.jar
+system/framework/com.motorola.motosignature.jar
+# -system/framework/moto-core_services.jar
+system/framework/moto-settings.jar
 
 
 # -----------------------------------------------------------------------------
 # Motorola Settings Integration
 # -----------------------------------------------------------------------------
 
--system_ext/bin/motsettings
--system_ext/priv-app/MotorolaSettingsProvider/MotorolaSettingsProvider.apk
+system_ext/bin/motsettings
+system_ext/priv-app/MotorolaSettingsProvider/MotorolaSettingsProvider.apk
 
 
 # -----------------------------------------------------------------------------
@@ -95,3 +95,4 @@ vendor/lib64/libmpbase.so
 # Face detection accelerator:
 # HAL dependency not currently confirmed
 vendor/lib64/mt6855/libmtkcam_fdvt.so
+# vendor/lib64/libmtkcam_fdvt.so

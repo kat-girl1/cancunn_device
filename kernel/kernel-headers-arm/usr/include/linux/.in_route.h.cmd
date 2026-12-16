@@ -1,1 +1,0 @@
-cmd_usr/include/linux/in_route.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/in_route.h usr/include/linux/in_route.h

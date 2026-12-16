@@ -1,1 +1,0 @@
-cmd_usr/include/linux/udmabuf.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/udmabuf.h usr/include/linux/udmabuf.h

@@ -1,1 +1,0 @@
-cmd_usr/include/linux/mtk_ccd_controls.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/mtk_ccd_controls.h usr/include/linux/mtk_ccd_controls.h

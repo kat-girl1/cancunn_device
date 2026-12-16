@@ -1,1 +1,0 @@
-cmd_usr/include/linux/aspeed-lpc-ctrl.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/aspeed-lpc-ctrl.h usr/include/linux/aspeed-lpc-ctrl.h

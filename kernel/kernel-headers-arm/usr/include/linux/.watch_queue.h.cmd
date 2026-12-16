@@ -1,1 +1,0 @@
-cmd_usr/include/linux/watch_queue.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/watch_queue.h usr/include/linux/watch_queue.h

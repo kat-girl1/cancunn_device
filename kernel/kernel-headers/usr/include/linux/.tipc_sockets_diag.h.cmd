@@ -1,1 +1,0 @@
-cmd_usr/include/linux/tipc_sockets_diag.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/tipc_sockets_diag.h usr/include/linux/tipc_sockets_diag.h

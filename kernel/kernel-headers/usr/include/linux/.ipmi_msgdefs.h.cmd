@@ -1,1 +1,0 @@
-cmd_usr/include/linux/ipmi_msgdefs.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/ipmi_msgdefs.h usr/include/linux/ipmi_msgdefs.h

@@ -1,1 +1,0 @@
-cmd_usr/include/asm-generic/param.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/asm-generic/param.h usr/include/asm-generic/param.h

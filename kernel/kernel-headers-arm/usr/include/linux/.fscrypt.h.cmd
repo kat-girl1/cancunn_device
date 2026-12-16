@@ -1,1 +1,0 @@
-cmd_usr/include/linux/fscrypt.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/fscrypt.h usr/include/linux/fscrypt.h

@@ -1,1 +1,0 @@
-cmd_usr/include/linux/random.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/random.h usr/include/linux/random.h

@@ -1,1 +1,0 @@
-cmd_usr/include/linux/caif/if_caif.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/caif/if_caif.h usr/include/linux/caif/if_caif.h

@@ -1,1 +1,0 @@
-cmd_usr/include/linux/efs_fs_sb.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/efs_fs_sb.h usr/include/linux/efs_fs_sb.h

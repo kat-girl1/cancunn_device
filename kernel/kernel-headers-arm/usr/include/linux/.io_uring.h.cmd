@@ -1,1 +1,0 @@
-cmd_usr/include/linux/io_uring.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/io_uring.h usr/include/linux/io_uring.h

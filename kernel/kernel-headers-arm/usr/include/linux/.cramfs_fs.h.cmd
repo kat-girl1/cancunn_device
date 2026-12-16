@@ -1,1 +1,0 @@
-cmd_usr/include/linux/cramfs_fs.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/cramfs_fs.h usr/include/linux/cramfs_fs.h

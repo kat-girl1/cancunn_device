@@ -1,1 +1,0 @@
-cmd_usr/include/linux/hsi/hsi_char.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/hsi/hsi_char.h usr/include/linux/hsi/hsi_char.h

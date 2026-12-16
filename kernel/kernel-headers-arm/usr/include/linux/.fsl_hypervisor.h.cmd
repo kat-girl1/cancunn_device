@@ -1,1 +1,0 @@
-cmd_usr/include/linux/fsl_hypervisor.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/fsl_hypervisor.h usr/include/linux/fsl_hypervisor.h

@@ -1,1 +1,0 @@
-cmd_usr/include/linux/stddef.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/stddef.h usr/include/linux/stddef.h

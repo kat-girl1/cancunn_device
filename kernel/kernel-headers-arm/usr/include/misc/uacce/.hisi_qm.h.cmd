@@ -1,1 +1,0 @@
-cmd_usr/include/misc/uacce/hisi_qm.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/misc/uacce/hisi_qm.h usr/include/misc/uacce/hisi_qm.h

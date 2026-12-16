@@ -1,1 +1,0 @@
-cmd_usr/include/linux/usb/ch11.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/usb/ch11.h usr/include/linux/usb/ch11.h

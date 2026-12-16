@@ -1,1 +1,0 @@
-cmd_usr/include/linux/pcitest.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/pcitest.h usr/include/linux/pcitest.h

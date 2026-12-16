@@ -1,1 +1,0 @@
-cmd_usr/include/linux/netfilter_bridge/ebt_mark_t.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/netfilter_bridge/ebt_mark_t.h usr/include/linux/netfilter_bridge/ebt_mark_t.h

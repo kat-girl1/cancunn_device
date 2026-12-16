@@ -1,1 +1,0 @@
-cmd_usr/include/linux/watchdog.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/watchdog.h usr/include/linux/watchdog.h

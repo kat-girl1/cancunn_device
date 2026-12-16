@@ -1,1 +1,0 @@
-cmd_usr/include/linux/netfilter/xt_NFLOG.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/netfilter/xt_NFLOG.h usr/include/linux/netfilter/xt_NFLOG.h

@@ -1,1 +1,0 @@
-cmd_usr/include/linux/seg6_hmac.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/seg6_hmac.h usr/include/linux/seg6_hmac.h

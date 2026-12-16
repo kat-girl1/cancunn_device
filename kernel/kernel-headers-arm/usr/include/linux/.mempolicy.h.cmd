@@ -1,1 +1,0 @@
-cmd_usr/include/linux/mempolicy.h := sh /home/kat/android/kernel/motorola/cancunn/scripts/headers_install.sh /home/kat/android/kernel/motorola/cancunn/include/uapi/linux/mempolicy.h usr/include/linux/mempolicy.h

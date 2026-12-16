@@ -6,6 +6,11 @@
 // 09/14/26 20:46 > Removed product_specific: true from moto-telephony 
 // 09/14/26 21:11 > added system_specific: true to moto-telephony
 // 09/14/26 21:13 > removed system_specific: true (unrecognized property)
+// 11/18/26 23:58 > mtk-telephony-common -product_specific: true, + system_ext_specific: true,
+// 11/18/26 23:58 > mtk-moto-telephony-ext -product_specific: true, + system_ext_specific: true,
+// 11/18/26 23:58 > mediatek-services -system_ext_specific: true,
+// 11/27/26 19:50 > cut system_ext_specific: true, from mtk-telephony-common and mtk-moto-telephony-ext
+// 11/28/26 > Uncommented moto-core_services and removed product_specific
 // ==============================================================================
 // GROUP A: MEDIATEK TELEPHONY & IMS PREBUILTS
 // ==============================================================================
@@ -14,14 +19,12 @@ dex_import {
     name: "mtk-telephony-common",
     owner: "mtk",
     jars: ["mtk-telephony-common.jar"],
-    product_specific: true,
 }
 
 dex_import {
     name: "mtk-moto-telephony-ext",
     owner: "motorola",
     jars: ["mtk-moto-telephony-ext.jar"],
-    product_specific: true,
 }
 
 // ==============================================================================
@@ -34,12 +37,11 @@ dex_import {
     jars: ["moto-telephony.jar"],
 }
 
-/*dex_import {
+dex_import {
     name: "moto-core_services",
     owner: "motorola",
     jars: ["moto-core_services.jar"],
-    product_specific: true,
-}*/
+}
 
 dex_import {
     name: "com.motorola.frameworks.core.addon",
@@ -105,5 +107,4 @@ dex_import {
     name: "mediatek-services",
     owner: "mtk",
     jars: ["mediatek-services.jar"],
-    system_ext_specific: true,
 }
