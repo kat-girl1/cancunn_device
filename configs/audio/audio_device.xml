@@ -25,14 +25,19 @@
             <kctl name="HPL Mux" value="Open" />
         </path>
         <!--receiver output-->
-        <path name="receiver_output" value="turnon">
-            <kctl name="DAC In Mux" value="Normal Path" />
-            <kctl name="RCV Mux" value="Voice Playback" />
-            <kctl name="aw87xxx_profile_switch_0" value="Receiver" />
-        </path>
-        <path name="receiver_output" value="turnoff">
-            <kctl name="aw87xxx_profile_switch_0" value="Off" />
-            <kctl name="RCV Mux" value="Open" />
+         <path name="receiver_output" value="turnon">
+             <kctl name="DAC In Mux" value="Normal Path" />
+             <kctl name="RCV Mux" value="Voice Playback" />
+             <kctl name="I2S3_CH1 DL2_CH1" value="1" />
+             <kctl name="I2S3_CH2 DL2_CH2" value="1" />
+             <kctl name="aw_dev_0_prof" value="Receiver" />
+             <kctl name="aw_dev_0_switch" value="Enable" />
+         </path>
+         <path name="receiver_output" value="turnoff">
+             <kctl name="aw_dev_0_switch" value="Disable" />
+             <kctl name="RCV Mux" value="Open" />
+            <kctl name="I2S3_CH1 DL2_CH1" value="0" />
+            <kctl name="I2S3_CH2 DL2_CH2" value="0" />
         </path>
         <!-- 2-in-1 speaker output-->
         <path name="two_in_one_speaker_output" value="turnon">
@@ -44,48 +49,72 @@
             <kctl name="DAC In Mux" value="Normal Path" />
             <kctl name="LOL Mux" value="Playback" />
             <kctl name="RCV Mux" value="Voice Playback" />
+            <kctl name="I2S3_CH1 DL2_CH1" value="1" />
+            <kctl name="I2S3_CH2 DL2_CH2" value="1" />
+            <kctl name="aw_dev_0_switch" value="Enable" />
+            <kctl name="aw_dev_1_switch" value="Enable" />
         </path>
         <path name="dual_speaker_output" value="turnoff">
-            <kctl name="aw87xxx_profile_switch_0" value="Off" />
+            <kctl name="aw_dev_0_switch" value="Disable" />
             <kctl name="Ext_Speaker_Amp Switch" value="0" />
             <kctl name="RCV Mux" value="Open" />
-            <kctl name="aw87xxx_profile_switch_1" value="Off" />
+            <kctl name="aw_dev_1_switch" value="Disable" />
             <kctl name="LOL Mux" value="Open" />
+            <kctl name="I2S3_CH1 DL2_CH1" value="0" />
+            <kctl name="I2S3_CH2 DL2_CH2" value="0" />
         </path>
         <path name="speaker_output_mode_music" value="setting">
-            <kctl name="aw87xxx_profile_switch_0" value="Off" />
-            <kctl name="aw87xxx_profile_switch_1" value="Off" />
-            <kctl name="aw87xxx_profile_switch_0" value="Music" />
-            <kctl name="aw87xxx_profile_switch_1" value="Music" />
+            <kctl name="aw_dev_0_switch" value="Disable" />
+            <kctl name="aw_dev_1_switch" value="Disable" />
+            <kctl name="aw_dev_0_prof" value="Music" />
+            <kctl name="aw_dev_1_prof" value="Music" />
+            <kctl name="aw_dev_0_switch" value="Enable" />
+            <kctl name="aw_dev_1_switch" value="Enable" />
         </path>
         <path name="speaker_output_mode_voice" value="setting">
-            <kctl name="aw87xxx_profile_switch_0" value="Off" />
-            <kctl name="aw87xxx_profile_switch_1" value="Off" />
-            <kctl name="aw87xxx_profile_switch_0" value="Voice" />
-            <kctl name="aw87xxx_profile_switch_1" value="Voice" />
+            <kctl name="aw_dev_0_switch" value="Disable" />
+            <kctl name="aw_dev_1_switch" value="Disable" />
+            <kctl name="aw_dev_0_prof" value="Voice" />
+            <kctl name="aw_dev_1_prof" value="Voice" />
+            <kctl name="aw_dev_0_switch" value="Enable" />
+            <kctl name="aw_dev_1_switch" value="Enable" />
         </path>
          <!--speaker output-->
         <path name="speaker_output" value="turnon">
             <kctl name="DAC In Mux" value="Normal Path" />
             <kctl name="LOL Mux" value="Playback" />
+            <kctl name="I2S3_CH1 DL2_CH1" value="1" />
+            <kctl name="I2S3_CH2 DL2_CH2" value="1" />
+            <kctl name="aw_dev_0_switch" value="Enable" />
+            <kctl name="aw_dev_1_switch" value="Enable" />
         </path>
         <path name="speaker_output" value="turnoff">
+            <kctl name="aw_dev_0_switch" value="Disable" />
+            <kctl name="aw_dev_1_switch" value="Disable" />
             <kctl name="LOL Mux" value="Open" />
+            <kctl name="I2S3_CH1 DL2_CH1" value="0" />
+            <kctl name="I2S3_CH2 DL2_CH2" value="0" />
         </path>
         <!--headhpone dual analogPA speaker output-->
         <path name="headphoneDualSpeaker_output" value="turnon">
             <kctl name="DAC In Mux" value="Normal Path" />
             <kctl name="HPL Mux" value="Loud DualSPK Playback" />
             <kctl name="HPR Mux" value="Loud DualSPK Playback" />
-            <kctl name="aw87xxx_profile_switch_0" value="Music" />
-            <kctl name="aw87xxx_profile_switch_1" value="Music" />
+            <kctl name="I2S3_CH1 DL2_CH1" value="1" />
+            <kctl name="I2S3_CH2 DL2_CH2" value="1" />
+            <kctl name="aw_dev_0_prof" value="Music" />
+            <kctl name="aw_dev_1_prof" value="Music" />
+            <kctl name="aw_dev_0_switch" value="Enable" />
+            <kctl name="aw_dev_1_switch" value="Enable" />
         </path>
         <path name="headphoneDualSpeaker_output" value="turnoff">
-            <kctl name="aw87xxx_profile_switch_0" value="Off" />
+            <kctl name="aw_dev_0_switch" value="Disable" />
             <kctl name="Ext_Speaker_Amp Switch" value="0" />
-            <kctl name="aw87xxx_profile_switch_1" value="Off" />
+            <kctl name="aw_dev_1_switch" value="Disable" />
             <kctl name="HPL Mux" value="Open" />
             <kctl name="HPR Mux" value="Open" />
+            <kctl name="I2S3_CH1 DL2_CH1" value="0" />
+            <kctl name="I2S3_CH2 DL2_CH2" value="0" />
         </path>
         <!--headhpone_speaker output-->
         <path name="headphoneSpeaker_output" value="turnon">
@@ -1111,12 +1140,16 @@
             <kctl name="HW_SRC_3_IN_CH2 PCM_2_CAP_CH1" value="1" />
             <kctl name="ADDA_DL_CH1 HW_SRC_3_OUT_CH1" value="1" />
             <kctl name="ADDA_DL_CH2 HW_SRC_3_OUT_CH2" value="1" />
+            <kctl name="I2S3_CH1 HW_SRC_3_OUT_CH1" value="1" />
+            <kctl name="I2S3_CH2 HW_SRC_3_OUT_CH2" value="1" />
         </path>
         <path name="MD1_TO_HW_SRC3_TO_ADDA_DL" value="turnoff">
             <kctl name="HW_SRC_3_IN_CH1 PCM_2_CAP_CH1" value="0" />
             <kctl name="HW_SRC_3_IN_CH2 PCM_2_CAP_CH1" value="0" />
             <kctl name="ADDA_DL_CH1 HW_SRC_3_OUT_CH1" value="0" />
             <kctl name="ADDA_DL_CH2 HW_SRC_3_OUT_CH2" value="0" />
+            <kctl name="I2S3_CH1 HW_SRC_3_OUT_CH1" value="0" />
+            <kctl name="I2S3_CH2 HW_SRC_3_OUT_CH2" value="0" />
         </path>
         <path name="MD1_TO_I2S1" value="turnon">
             <kctl name="I2S1_CH1 PCM_2_CAP_CH1" value="1" />

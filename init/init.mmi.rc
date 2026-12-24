@@ -236,15 +236,15 @@ on property:persist.vendor.log.aplogd.enable=0
      stop vendor.aplogd
 
 on property:ro.vendor.hw.dualsim=true
-   setprop persist.radio.multisim.config dsds
-   setprop persist.vendor.radio.msimmode dsds
-   setprop telephony.active_modems.max_count 2
-   setprop ro.vendor.radio.max.multisim dsds
-   setprop ro.telephony.sim.count 2
-   setprop persist.vendor.mims_support 2
-   setprop persist.vendor.radio.smart.data.switch 1
-   setprop ro.vendor.mtk_disable_cap_switch 0
-   setprop ro.vendor.mtk_data_config 1
+    setprop persist.radio.multisim.config dsds
+    setprop persist.vendor.radio.msimmode dsds
+    setprop telephony.active_modems.max_count 2
+    setprop ro.vendor.radio.max.multisim dsds
+    setprop ro.telephony.sim.count 2
+    setprop persist.vendor.mims_support 2
+    setprop persist.vendor.radio.smart.data.switch 1
+    setprop ro.vendor.mtk_disable_cap_switch 0
+    setprop ro.vendor.mtk_data_config 1
 
 on property:ro.vendor.hw.dualsim=false
    setprop persist.radio.multisim.config ss

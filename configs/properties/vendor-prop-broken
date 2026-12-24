@@ -1,0 +1,155 @@
+# Kat_Nekosby was here!
+# file: vendor.prop
+
+# Audio > from stock-15 vendor.prop
+aaudio.mmap_policy=0
+aaudio.mmap_exclusive_policy=0
+ro.config.vc_call_vol_steps=8
+ro.vendor.audio.crystal_talk.supported=true
+ro.vendor.mtk_audio_alac_support=1
+ro.vendor.mtk_audio_ape_support=1
+ro.vendor.mtk_audio_tuning_tool_ver=V1
+ro.vendor.mtk_hifiaudio_support=1
+vendor.audio.powerhal.power.dl=true
+vendor.audio.powerhal.power.ul=true
+
+# Bluetooth
+ro.vendor.bt.platform=connac1x
+
+# Camera > From stock-15
+camera.disable_zsl_mode=1
+persist.vendor.camera.p1.streamBufCnt.imgo=10
+persist.vendor.camera.p1.streamBufCnt.lcso=10
+persist.vendor.camera.p1.streamBufCnt.rrzo=10
+persist.vendor.camera.physical.num=4
+persist.vendor.camera3.pipeline.bufnum.base.imgo=4
+persist.vendor.camera3.pipeline.bufnum.base.lcso=4
+persist.vendor.camera3.pipeline.bufnum.base.rrzo=4
+persist.vendor.camera3.pipeline.bufnum.base.rsso=5
+persist.vendor.camera3.pipeline.bufnum.min.high_ram.fdyuv=6
+persist.vendor.camera3.pipeline.bufnum.min.high_ram.imgo=7
+persist.vendor.camera3.pipeline.bufnum.min.high_ram.lcso=7
+persist.vendor.camera3.pipeline.bufnum.min.high_ram.rrzo=7
+persist.vendor.camera3.pipeline.bufnum.min.high_ram.rsso=7
+persist.vendor.camera3.pipeline.bufnum.min.low_ram.fdyuv=6
+persist.vendor.camera3.pipeline.bufnum.min.low_ram.imgo=6
+persist.vendor.camera3.pipeline.bufnum.min.low_ram.lcso=6
+persist.vendor.camera3.pipeline.bufnum.min.low_ram.rrzo=6
+persist.vendor.camera3.pipeline.bufnum.min.low_ram.rsso=6
+ro.vendor.camera.directfdyuv.support=1
+ro.vendor.camera.isp.support.colorspace=0
+ro.vendor.camera3.zsl.default=220
+ro.vendor.mtk_cam_security_support=0
+ro.vendor.mtk_camera_app_version=3
+ro.vendor.mtk_slow_motion_support=1
+vendor.camera.mdp.cz.enable=1
+vendor.camera.mdp.dre.enable=1
+vendor.camera.mot.jpegmaxscaleratio=2.5
+vendor.mtk.camera.app.fd.video=1
+
+# Sensors Fix 11/26/26
+ro.vendor.rc=/vendor/etc/init/hw/
+ro.vendor.init.sensor.rc=init.sensor_2_0.rc
+
+# Graphics
+ro.hardware.egl=meow
+
+# hwcomposer
+ro.hardware.hwcomposer=mtk_common
+
+# Platform Identifiers
+ro.vendor.mediatek.platform=MT6855
+ro.vendor.mediatek.version.branch=alps-mp-s0.mp1.tc2sp2
+ro.vendor.mediatek.version.release=alps-mp-s0.mp1.tc2sp2-V3
+
+# All we hear is RADIO ga-ga
+persist.vendor.connsys.chipid=-1
+persist.vendor.connsys.dynamic.dump=0
+persist.vendor.connsys.patch.version=-1
+persist.vendor.factory.GB2312=yes
+persist.vendor.ims_support=1
+persist.vendor.log.tel_log_ctrl=1
+persist.vendor.lte.pco_supported=true
+persist.vendor.md_c2k_cap_dep_check=0
+persist.vendor.mims_support=2
+persist.vendor.mtk.vilte.enable=1
+persist.vendor.mtk.volte.enable=1
+persist.vendor.mtk_ct_volte_support=3
+persist.vendor.mtk_dynamic_ims_switch=1
+persist.vendor.mtk_rcs_single_reg_support=0
+persist.vendor.mtk_sim_switch_policy=2
+persist.vendor.radio.fd.counter=150
+persist.vendor.radio.fd.off.counter=50
+persist.vendor.radio.fd.off.r8.counter=50
+persist.vendor.radio.fd.r8.counter=150
+persist.vendor.radio.msimmode=dsds
+persist.vendor.radio.mtk_dsbp_support=3
+persist.vendor.radio.mtk_ps2_rat=N/L/W/G
+persist.vendor.radio.mtk_ps3_rat=G
+persist.vendor.radio.smart.data.switch=1
+persist.vendor.vilte_support=1
+persist.vendor.viwifi_support=1
+persist.vendor.volte_support=1
+persist.vendor.vonr_setting_support=1
+persist.vendor.vt.RTPInfo=1
+persist.vendor.vt.supported=1
+ro.telephony.iwlan_operation_mode=AP-assisted
+ro.vendor.mtk_carrierexpress_pack=na
+ro.vendor.ap_info_monitor=0
+ro.vendor.md_auto_setup_ims=1
+ro.vendor.md_prop_ver=1
+ro.vendor.mml.mtk_mml_support=0
+ro.vendor.mtk_blulight_def_support=1
+ro.vendor.mtk_c2k_lte_mode=0
+ro.vendor.mtk_data_config=1
+ro.vendor.mtk_dmc_support=1
+ro.vendor.mtk_eccci_c2k=1
+ro.vendor.mtk_external_sim_only_slots=0
+ro.vendor.mtk_fd_support=1
+ro.vendor.mtk_femto_cell_support=1
+ro.vendor.mtk_lte_support=1
+ro.vendor.mtk_md_world_mode_support=1
+ro.vendor.mtk_mdmi_support=1
+ro.vendor.mtk_mvpu_security_support=0
+ro.vendor.mtk_ovl_bringup=0
+ro.vendor.mtk_prefer_64bit_proc=0
+ro.vendor.mtk_protocol1_rat_config=N/Lf/Lt/W/G
+ro.vendor.mtk_ps1_rat=N/Lf/Lt/W/G
+ro.vendor.mtk_ril_mode=c6m_1rild
+ro.vendor.mtk_rild_read_imsi=1
+ro.vendor.mtk_sec_video_path_support=1
+ro.vendor.mtk_sim_card_onoff=3
+ro.vendor.mtk_single_bin_modem_support=1
+ro.vendor.mtk_uicc_clf=1
+ro.vendor.mtk_wappush_support=1
+ro.vendor.mtk_world_phone_policy=0
+ro.vendor.num_md_protocol=2
+ro.vendor.radio.imei.sv=1
+ro.vendor.ril.carrierexpress_slim=yes
+ro.vendor.ril.set_sbp_place=2
+persist.vendor.clientapi_support=1
+
+# Worked when set to 0
+ro.vendor.sim_me_lock_mode=3
+ro.vendor.smvr.p2batch.hd=4
+telephony.active_modems.max_count=2
+vendor.connsys.driver.ready=no
+
+# persist.vendor.mtk_usp_md_sbp_code=12
+# Worked when set to 12
+ro.vendor.mtk_md_sbp_custom_value=0
+
+# Wifi
+persist.vendor.mtk_wfc_support=1
+ro.vendor.wfd.dummy.enable=0
+ro.vendor.wfd.iframesize.level=0
+ro.vendor.wifi.sap.concurrent.iface=ap1
+ro.vendor.wifi.sap.interface=ap0
+ro.vendor.wlan.chrdev=wmt_chrdev_wifi
+ro.vendor.wlan.gen=gen4m_6855
+ro.vendor.wlan.standalone.log=y
+# Connsys / Combo chip (Wi-Fi/BT/GPS/FM)
+# ro.vendor.connsys.dedicated.log=1
+# ro.vendor.connsys.dedicated.log.port=bt,wifi,gps,mcu
+# persist.vendor.connsys.fm_chipid=mt6631_6635
+# ro.vendor.fm.platform=mt6631_6635

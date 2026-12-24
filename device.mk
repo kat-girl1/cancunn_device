@@ -601,5 +601,6 @@ PRODUCT_COPY_FILES += \
 $(call inherit-product, vendor/motorola/cancunn/cancunn-vendor.mk)
 $(call inherit-product, vendor/motorola/cancunn-motcamera/cancunn-motcamera-vendor.mk)
 $(call inherit-product, vendor/motorola/cancunn-ims/cancunn-ims-vendor.mk)
+$(call inherit-product-if-exists, vendor/microg/microg.mk)
 
 # include hardware/mediatek/aidl/power-mediatek/Android.mk

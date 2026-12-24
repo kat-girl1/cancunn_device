@@ -5,14 +5,10 @@
 # Date Created: 8/30/2021, Set CXP properties according to carrier channel
 #
 # Kat_Nekosby was here!
-# Shift tracfone|retus from OP08 to OP12
+# Shift tracfone|retus from OP08 to OP12 and preserve SBP without CarrierExpress
 
 set_properties()
 {
-        # do not set SPB ID for M80 modem
-        if [ $set_sbp_place ] && [ $set_sbp_place -ge 2 ]; then
-                sbp=0
-        fi
         setprop ro.vendor.mtk_md_sbp_custom_value $sbp
         setprop ro.vendor.operator.optr $1
         setprop ro.vendor.operator.spec $2
@@ -28,7 +24,6 @@ set_properties()
 
 boot_carrier=`getprop ro.boot.carrier`
 optr=`getprop persist.vendor.operator.optr`
-set_sbp_place=`getprop ro.vendor.ril.set_sbp_place`
 
 
 case $boot_carrier in

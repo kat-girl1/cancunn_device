@@ -1,6 +1,7 @@
 # NFC ST21NFC
 import /vendor/etc/init/hw/init.vendor.st21nfc.rc
 
+# Changed dsds > ""
 on property:ro.vendor.hw.dualsim=true
     setprop persist.vendor.radio.multisim.config dsds
 
