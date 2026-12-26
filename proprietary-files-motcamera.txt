@@ -84,6 +84,17 @@ vendor/lib64/libarcsoft_super_night_se_raw.so
 
 vendor/lib64/libmpbase.so
 
+# ---------------------------------
+# 12/24/26 Camera Adventure
+# F3MBOY and Rafay Examples
+# ---------------------------------
+vendor/lib/mt6855/mot_cancunn_hi1634q_mipi_raw_tuning.so
+vendor/lib/mt6855/mot_cancunn_ov50d_mipi_raw_tuning.so
+vendor/lib/mt6855/mot_cancunn_s5k4h7_mipi_raw_tuning.so
+vendor/lib64/mt6855/mot_cancunn_hi1634q_mipi_raw_tuning.so;SYMLINK=vendor/lib64/mot_cancunn_hi1634q_mipi_raw_tuning.so
+vendor/lib64/mt6855/mot_cancunn_ov50d_mipi_raw_tuning.so;SYMLINK=vendor/lib64/mot_cancunn_ov50d_mipi_raw_tuning.so
+vendor/lib64/mt6855/mot_cancunn_s5k4h7_mipi_raw_tuning.so;SYMLINK=vendor/lib64/mot_cancunn_s5k4h7_mipi_raw_tuning.so
+
 
 # -----------------------------------------------------------------------------
 # Disabled / Not Required Camera Blobs
@@ -94,5 +105,6 @@ vendor/lib64/libmpbase.so
 
 # Face detection accelerator:
 # HAL dependency not currently confirmed
-vendor/lib64/mt6855/libmtkcam_fdvt.so
+# vendor/lib64/mt6855/libmtkcam_fdvt.so
 # vendor/lib64/libmtkcam_fdvt.so
+vendor/lib64/mt6855/libmtkcam_fdvt.so;SYMLINK=vendor/lib64/libmtkcam_fdvt.so

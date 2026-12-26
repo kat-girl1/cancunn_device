@@ -28,6 +28,9 @@
 # 10/10/26 16:53 > Shim libsysenv.so
 # 10/11/26 11:59 > Adjust shim for hwcomposer
 #
+# Camera Bring Up
+# 12/25/2026 18:29 
+#
 # SPDX-FileCopyrightText: 2024 The LineageOS Project
 # SPDX-License-Identifier: Apache-2.0
 #
@@ -438,6 +441,15 @@ blob_fixups: blob_fixups_user_type = {
         blob_fixup()
         .add_needed('libprocessgroup_shim.so')
         .add_needed('libnativewindow_shim.so'),
+
+    (
+        'vendor/lib64/mt6855/libmtkcam_device3_app.so',
+        'vendor/bin/hw/mt6855/camerahalserver',
+        'vendor/lib64/hw/mt6855/android.hardware.camera.provider@2.6-impl-mediatek.so',
+        'vendor/lib64/mt6855/libmtkcam_device3_hal.so',
+    ):
+            blob_fixup()
+            .replace_needed('libutils.so', 'libutils-v32.so'),
 
     #
     # MTK Vulkan 32-bit
