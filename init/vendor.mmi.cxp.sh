@@ -1,32 +1,24 @@
 #!/vendor/bin/sh
 
-# Copyright (c) 2021, Motorola Mobility LLC, All Rights Reserved.
-#
-# Date Created: 8/30/2021, Set CXP properties according to carrier channel
-#
-# Kat_Nekosby was here!
-# Shift tracfone|retus from OP08 to OP12 and preserve SBP without CarrierExpress
-
+# Set CXP properties according to carrier channel
 set_properties()
 {
-        setprop ro.vendor.mtk_md_sbp_custom_value $sbp
-        setprop ro.vendor.operator.optr $1
-        setprop ro.vendor.operator.spec $2
-        setprop ro.vendor.operator.seg $3
-        if [ ! $optr ]; then
-                setprop persist.vendor.mtk_usp_md_sbp_code $sbp
-                setprop persist.vendor.operator.optr $1
-                setprop persist.vendor.operator.spec $2
-                setprop persist.vendor.operator.seg $3
+        setprop ro.vendor.mtk_md_sbp_custom_value "$sbp"
+        setprop ro.vendor.operator.optr "$1"
+        setprop ro.vendor.operator.spec "$2"
+        setprop ro.vendor.operator.seg "$3"
+        if [ -z "$optr" ] || [ "$optr" != "$1" ]; then
+                setprop persist.vendor.mtk_usp_md_sbp_code "$sbp"
+                setprop persist.vendor.operator.optr "$1"
+                setprop persist.vendor.operator.spec "$2"
+                setprop persist.vendor.operator.seg "$3"
         fi
 }
 
+boot_carrier=$(getprop ro.boot.carrier)
+optr=$(getprop persist.vendor.operator.optr)
 
-boot_carrier=`getprop ro.boot.carrier`
-optr=`getprop persist.vendor.operator.optr`
-
-
-case $boot_carrier in
+case "$boot_carrier" in
         att|attpre )
                 sbp=7
                 set_properties OP07 SPEC0407 SEGDEFAULT
@@ -57,7 +49,7 @@ case $boot_carrier in
                 setprop ro.vendor.mtk_md_sbp_custom_value 1
                 set_properties OP01 SPEC0200 SEGC
         ;;
-- )
+        * )
                 sbp=0
                 set_properties "" "" ""
         ;;

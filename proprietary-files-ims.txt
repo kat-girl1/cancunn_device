@@ -1,5 +1,6 @@
 # Kat Nekosby was here!
 # 10/10/26 23:59 > Commented out MotoFaceUnlock
+# 12/26/26 19:39 > Added MtkTelephonyAssist.apk
 
 # Camera
 
@@ -22,6 +23,8 @@ product/etc/permissions/com.vzw.apnlib.xml
 
 # IMS / RIL / Telephony
 
+system_ext/priv-app/MtkTelephonyAssist/MtkTelephonyAssist.apk
+system_ext/etc/permissions/system-ext-permissions-mediatek.xml
 vendor/bin/hw/vendor.mediatek.hardware.nwk_opt@1.0-service
 vendor/etc/init/vendor.mediatek.hardware.nwk_opt@1.0-service.rc
 vendor/lib/vendor.mediatek.hardware.nwk_opt@1.0.so

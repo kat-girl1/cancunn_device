@@ -88,8 +88,12 @@ ro.vendor.sim_me_lock_mode=0
 ro.vendor.smvr.p2batch.hd=4
 telephony.active_modems.max_count=2
 vendor.connsys.driver.ready=no
-persist.vendor.mtk_usp_md_sbp_code=12
-ro.vendor.mtk_md_sbp_custom_value=12
+
+# 12/25/26 22:59 - Commented this section
+# Have call and text but no data with these set
+# persist.vendor.mtk_usp_md_sbp_code=12
+# ro.vendor.mtk_md_sbp_custom_value=12
+ro.vendor.mtk_md_sbp_custom_value=0
 
 # Camera (From Stock-15)
 camera.disable_zsl_mode=1
@@ -122,6 +126,14 @@ persist.vendor.camera3.pipeline.bufnum.min.low_ram.lcso=6
 persist.vendor.camera3.pipeline.bufnum.min.low_ram.rrzo=6
 persist.vendor.camera3.pipeline.bufnum.min.low_ram.rsso=6
 
+# Sensors
+# 12/25/26 12:21 (Added from Stock-15)
+ro.vendor.init.sensor.rc=init.sensor_2_0.rc
+ro.vendor.mtk.sensor.support=yes
+ro.vendor.sensors.prox_for_call=true
+ro.vendor.sensors.mot_ltv=true
+ro.vendor.mag.calibration.in.sensorhub=yes
+ro.vendor.fusion.algorithm.in.sensorhub=yes
 
 # Wifi
 persist.vendor.mtk_wfc_support=1

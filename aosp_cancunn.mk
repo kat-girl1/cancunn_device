@@ -7,6 +7,8 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 $(call inherit-product, device/motorola/cancunn/device.mk)
 
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+# 12/25/2026 23:36 > Added as part of switching AOSP to Stock APN
+# PRODUCT_PACKAGES := $(filter-out apns-conf.xml,$(PRODUCT_PACKAGES))
 
 PRODUCT_PACKAGES += \
     moto-telephony
