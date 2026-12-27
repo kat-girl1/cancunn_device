@@ -1,0 +1,17 @@
+type vendor_power_sh, domain;
+type vendor_power_sh_exec, exec_type, vendor_file_type, file_type;
+
+init_daemon_domain(vendor_power_sh)
+
+allow vendor_power_sh vendor_shell_exec:file rx_file_perms;
+allow vendor_power_sh vendor_toolbox_exec:file rx_file_perms;
+# allow vendor_power_sh self:capability sys_ptrace;
+
+# Quiet down now
+dontaudit vendor_power_sh init:file read;
+dontaudit vendor_power_sh { init kernel vendor_init }:dir search;
+dontaudit vendor_power_sh { init kernel vendor_init }:file { open read };
+dontaudit vendor_power_sh self:capability sys_ptrace;
+dontaudit vendor_power_sh domain:dir search;
+dontaudit vendor_power_sh domain:file { open read };
+dontaudit vendor_power_sh kernel:process { getsched setsched };

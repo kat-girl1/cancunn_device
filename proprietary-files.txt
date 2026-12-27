@@ -1002,6 +1002,15 @@ vendor/lib64/vendor.trustonic.tee@1.0.so
 vendor/lib64/vendor.trustonic.tee@1.1.so
 vendor/lib64/com.motorola.hardware.biometric.fingerprint@1.0.so;MODULE=moto_fingerprint_impl
 
+# Fingerprint 12/27/2026  missing from proprietary-files.txt 
+vendor/lib64/android.hardware.biometrics.fingerprint@2.1.so
+vendor/usr/keylayout/uinput-fpc.kl
+vendor/usr/idc/uinput-goodix.idc
+vendor/usr/idc/uinput-fpc.idc
+vendor/framework/com.fingerprints.extension.jar
+vendor/etc/permissions/android.hardware.fingerprint.xml
+vendor/etc/vintf/manifest/manifest_IMoto_Fingerprint.xml
+
 # Firmware
 
 vendor/bin/init.insmod.sh
@@ -1097,6 +1106,11 @@ vendor/firmware/WIFI_RAM_CODE_soc2_2_1b_1.bin
 vendor/firmware/WIFI_RAM_CODE_soc2_2_1c_1.bin
 
 # GNSS
+
+# 12/26/2026 21:16
+vendor/etc/init/android.hardware.gnss-service.mediatek.rc
+vendor/lib/hw/gps.default.so
+vendor/etc/vintf/manifest/lbs_hidl_service@1.0.xml
 
 vendor/bin/hw/android.hardware.gnss-service.mediatek
 vendor/bin/lbs_hidl_service
@@ -1556,6 +1570,15 @@ vendor/etc/libnfc-hal-st.conf
 vendor/etc/libnfc-nci-st.conf
 vendor/etc/st21nfc_conf_ds.txt
 vendor/etc/st21nfc_conf_ss.txt
+
+# NFC - ST21NFC HAL
+vendor/bin/hw/android.hardware.nfc@1.2-service.st
+vendor/etc/init/android.hardware.nfc@1.2-service.st.rc
+vendor/etc/vintf/manifest/android.hardware.nfc@1.2-service.st.xml
+vendor/lib/nfc_nci.st21nfc.st.so
+vendor/lib64/nfc_nci.st21nfc.st.so
+system_ext/lib/vendor.nxp.hardware.nfc@2.0.so
+system_ext/lib64/vendor.nxp.hardware.nfc@2.0.so
 
 # Neural Networks
 

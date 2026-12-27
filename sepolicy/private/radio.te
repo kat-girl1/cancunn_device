@@ -1,0 +1,1 @@
+allow radio motoexttelephony_service:service_manager find;

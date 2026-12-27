@@ -3,6 +3,7 @@
 # Cancunn Vendor Sepolicy
 # 10/15/26 19:56 > dolby hardware dms from 2.0 to 2.1
 # 11/25/26 > Added Sensors @2.1
+# 12/26/2026 > Added batt_health, screenoff, fingerprint
 # ==================================
 
 # Camera
@@ -16,8 +17,27 @@
 /data/vendor/dolby(/.*)?    u:object_r:vendor_data_file:s0
 /vendor/bin/hw/vendor\.dolby\.hardware\.dms\@2\.1-service    u:object_r:hal_dms_default_exec:s0
 
+# Fingerprint
+/vendor/bin/hw/android\.hardware\.biometrics\.fingerprint@2\.1-goodixservice    u:object_r:hal_fingerprint_default_exec:s0
+/vendor/bin/hw/android\.hardware\.biometrics\.fingerprint@2\.1-service-fpc      u:object_r:hal_fingerprint_default_exec:s0
+/vendor/bin/init\.mmi\.backup\.trustlet\.sh                                     u:object_r:vendor_mmi_backup_trustlet_sh_exec:s0
+
 # Lights
 /vendor/bin/hw/android\.hardware\.lights-service\.cancunn    u:object_r:hal_light_default_exec:s0
 
+# MediaServer
+/vendor/bin/hw/vendor\.dolby\.media\.c2@1\.0-service    u:object_r:mediacodec_exec:s0
+
+# NFC
+/vendor/bin/hw/android\.hardware\.nfc@1\.2-service\.st    u:object_r:hal_nfc_default_exec:s0
+
+# Power
+/vendor/bin/batt_health    u:object_r:batt_health_exec:s0
+/vendor/bin/screenoff\.state\.power\.sh    u:object_r:vendor_power_sh_exec:s0
+
 # Sensors
 /vendor/bin/hw/android\.hardware\.sensors@2\.1-service\.cancunn-multihal    u:object_r:hal_sensors_default_exec:s0
+
+# Other > 12/26/26 22:00
+/dev/socket/vendor\.bip_ap    u:object_r:vendor_bip_ap_socket:s0
+/vendor/bin/bip_ap            u:object_r:vendor_bip_ap_exec:s0

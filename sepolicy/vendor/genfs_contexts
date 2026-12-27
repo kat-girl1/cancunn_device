@@ -1,0 +1,18 @@
+# Power
+genfscon sysfs /devices/platform/11ed4000.i2c/i2c-9/9-0065/power_supply/cp-standalone u:object_r:sysfs_batteryinfo:s0
+genfscon sysfs /devices/platform/11db0000.i2c/i2c-3/3-0038/power_supply/wireless u:object_r:sysfs_batteryinfo:s0
+genfscon sysfs /devices/platform/soc/soc:extcon_usb/extcon/extcon0/cable.1/name u:object_r:sysfs_extcon:s0
+genfscon sysfs /devices/platform/soc/11011000.spi1/spi_master/spi1/spi1.1/wakeup/wakeup184 u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/virtual/power_supply/mtk-gauge/wakeup38 u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/11b20000.i2c/i2c-5/5-0034/11b20000.i2c:mt6375@34:adc/wakeup/wakeup18 u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/1c804000.spmi/spmi-0/0-05/wakeup/wakeup2 u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/charger/power_supply/mtk-slv-div-chg/wakeup32 u:object_r:sysfs_wakeup:s0
+
+
+# Fingerprint
+genfscon sysfs /devices/virtual/fingerprint/fpc_spi u:object_r:sysfs_fingerprint:s0
+
+# Other
+genfscon sysfs /devices/platform/soc/soc:extcon_usb/extcon/extcon0/cable.0/name u:object_r:sysfs_extcon:s0
+genfscon sysfs /devices/platform/charge_leds/leds/charging/brightness u:object_r:sysfs_leds:s0
+genfscon sysfs /devices/platform/soc/1e990000.gce/wakeup/wakeup4 u:object_r:sysfs_wakeup:s0

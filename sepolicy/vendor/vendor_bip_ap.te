@@ -1,0 +1,7 @@
+type vendor_bip_ap, domain;
+type vendor_bip_ap_exec, exec_type, vendor_file_type, file_type;
+
+init_daemon_domain(vendor_bip_ap)
+
+allow vendor_bip_ap vendor_bip_ap_socket:sock_file rw_file_perms;
+allow vendor_bip_ap ccci_device:chr_file rw_file_perms;

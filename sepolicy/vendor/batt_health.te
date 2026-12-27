@@ -1,0 +1,15 @@
+type batt_health, domain;
+type batt_health_exec, exec_type, vendor_file_type, file_type;
+
+init_daemon_domain(batt_health)
+
+allow batt_health self:netlink_kobject_uevent_socket create_socket_perms_no_ioctl;
+allow batt_health sysfs_batteryinfo:dir r_dir_perms;
+allow batt_health sysfs_batteryinfo:file r_file_perms;
+
+allow batt_health mnt_vendor_file:dir search;
+allow batt_health persist_data_file:dir search;
+allow batt_health persist_data_file:file r_file_perms;
+allow batt_health sysfs:dir r_dir_perms;
+
+dontaudit batt_health default_prop:file { getattr map open read };
