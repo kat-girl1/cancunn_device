@@ -32,7 +32,7 @@ On a cold boot, it is possible that IMS won't register. It should come back on a
 ## Special Thanks
 - [crDroid](https://crDroid.net) - Without which, none of this would be possible
 - [@hanthor](https://github.com/hanthor) - Whose repo started this madness
-- [@cyberknight777](https://github.com/cyberknight777) and [@sarthakroy_2002](https://github.com/sarkathroy_2002) - Their cancunf work provided an awesome reference
+- [@cyberknight777](https://github.com/cyberknight777) and [@sarthakroy_2002](https://github.com/sarthakroy_2002) - Their cancunf work provided an awesome reference
 - [@RafayGhafoor](https://github.com/RafayGhafoor) and [@URFAVF3MBOY](https://github.com/URFAVF3MBOY) - Finally! Cancunn references to work from
 - Gemini and ChatGPT - for rubberducking and logcat debugging
 - Teachers of America
