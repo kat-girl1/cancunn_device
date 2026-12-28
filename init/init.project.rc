@@ -59,3 +59,15 @@ on property:sys.boot_completed=1
     write /sys/kernel/tracing/instances/mmstat/buffer_size_kb 16
     write /sys/kernel/tracing/instances/mmstat/events/mmstat/enable 1
     write /sys/kernel/tracing/instances/mmstat/tracing_on 1
+
+# Workaround cold-boot race where mtkfusionrild sends AT+EIMSCFG before
+# SIM/CarrierConfig is ready, leaving vendor.ims.eims.pdn.info empty.
+service ims_pdn_check /vendor/bin/sh -c 'sleep 10; if [ -z "$(getprop vendor.ims.eims.pdn.info)" ]; then setprop ctl.restart vendor.ril-daemon-mtk; fi'
+    class late_start
+    user root
+    group root
+    oneshot
+    disabled
+
+on property:sys.boot_completed=1
+    start ims_pdn_check

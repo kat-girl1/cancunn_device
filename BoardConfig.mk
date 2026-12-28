@@ -58,6 +58,7 @@ DEVICE_MANIFEST_FILE += \
 	$(DEVICE_PATH)/configs/vintf/manifest/manifest_media_c2_V1_1_dolbydax39.xml \
 	$(DEVICE_PATH)/configs/vintf/manifest/manifest_cameraprovider.xml \
 	$(DEVICE_PATH)/configs/vintf/manifest/manifest_IMoto_Fingerprint.xml \
+    $(DEVICE_PATH)/configs/vintf/manifest/android.hardware.nfc@1.2-service.st.xml \
 	$(DEVICE_PATH)/configs/vintf/manifest/vendor.dolby.hardware.dms.xml
 
 DEVICE_MATRIX_FILE := $(DEVICE_PATH)/configs/vintf/compatibility_matrix.xml
@@ -73,7 +74,7 @@ BOARD_RAMDISK_USE_LZ4 := true
 
 BOARD_KERNEL_CMDLINE += \
     bootopt=64S3,32N2,64N2
-    androidboot.selinux=permissive
+    # androidboot.selinux=permissive
 
 BOARD_MKBOOTIMG_ARGS += \
     --dtb_offset $(BOARD_TAGS_OFFSET) \
